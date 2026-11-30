@@ -1,9 +1,9 @@
 {
-  "versionCode": 583,
-  "versionName": "1.4.39",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.39/ai-launcher-v1.4.39.apk",
-  "sha256": "7c2ff5223895b1013483edf722a95f43ecc5d3b7382a39a6156759e9c774c874",
-  "changelog": "应用中心打开时首页 Hero 与智能卡片藏起来：半透明抽屉下只剩壁纸，不再叠字；系统上滑回首页时 D3 退出改回下滑＋淡出，与返回键一致（581 的瞬时退出已删）。",
+  "versionCode": 584,
+  "versionName": "1.4.40",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.40/ai-launcher-v1.4.40.apk",
+  "sha256": "8491760ff5a6470b04d689f4703ec7cd047773c980d069a1fc855c5be2515632",
+  "changelog": "Hero 瞬时藏显：应用中心开关时 Hero 与智能卡片不再淡入淡出，修 583 的闪。",
   "forceUpdate": false,
   "prerelease": true
 }
