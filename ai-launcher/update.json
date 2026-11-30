@@ -1,9 +1,9 @@
 {
-  "versionCode": 585,
-  "versionName": "1.4.41",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.41/ai-launcher-v1.4.41.apk",
-  "sha256": "3561a430a8d6b19e3790a53afc04a0445ee7a01898837111aebf9b998a3e2b41",
-  "changelog": "每日代码循环精简批：删掉 LlmRouter 里 6 周无人调用的 httpErrorText（与 extractHttpError 重复）；应用中心 rail 字母分组两处实现合为一处；五处 rail 图标描边共用同一份描边。无功能变化。",
+  "versionCode": 586,
+  "versionName": "1.4.42",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.42/ai-launcher-v1.4.42.apk",
+  "sha256": "184648bb50447c588fb616d8e07b10e0e4850c926d524c5077c17abbac000316",
+  "changelog": "未读行左右划松手回弹不反弹：白卡片一次淡出，不再闪回来。",
   "forceUpdate": false,
   "prerelease": true
 }
