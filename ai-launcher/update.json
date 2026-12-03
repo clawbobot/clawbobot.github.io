@@ -1,9 +1,9 @@
 {
-  "versionCode": 595,
-  "versionName": "1.4.51",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.51/ai-launcher-v1.4.51.apk",
-  "sha256": "00cf3caca376a79f55d0aae8dc80d9b7540bfaa25d287f520b32614bc3f1623d",
-  "changelog": "横屏应用中心 rail 选字母后网格跟手了：气泡到哪，应用区就落到哪；有卡片时卡片区域右侧长按也能唤起字母导航。",
+  "versionCode": 596,
+  "versionName": "1.4.52",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.52/ai-launcher-v1.4.52.apk",
+  "sha256": "d761b1ab0bffb782087441b2377c605541866dd1cb1a2b00014faa4d8e0b57af",
+  "changelog": "横屏从主页长按选字母打开应用中心，网格也跟着落到对应字母了。",
   "forceUpdate": false,
   "prerelease": true
 }
