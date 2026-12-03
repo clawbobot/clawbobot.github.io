@@ -1,9 +1,9 @@
 {
-  "versionCode": 593,
-  "versionName": "1.4.49",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.49/ai-launcher-v1.4.49.apk",
-  "sha256": "bb405d5c0c7ddb17263de725f74068aa36bf875b9513832d2126a24efd11d8e8",
-  "changelog": "每日代码循环精简（7 项 refactor，无功能变化）：设置页来源行／版本区按钮／状态行三处去重；MainScreen 记住档位、GlassPolicy 残差、证据解析、代码围栏清洗四处合一。",
+  "versionCode": 594,
+  "versionName": "1.4.50",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.50/ai-launcher-v1.4.50.apk",
+  "sha256": "38b8cc0c3d9b439c3869668eb870fc05d9875ee7c904ef7b325c00da6770011c",
+  "changelog": "首页 picker 按点与气泡对齐：分段触摸层 y 加段顶偏移，中/下段长按滑动时字母与气泡跟手。",
   "forceUpdate": false,
   "prerelease": true
 }
