@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="100%" font-family="'Noto Sans CJK SC', sans-serif" role="img">
+<text x="360" y="30" font-size="17" fill="#26221c" font-weight="700" text-anchor="middle">AI 释放的产能有四种去向</text>
+<text x="360" y="52" font-size="12" fill="#77776f" text-anchor="middle">客服代表岗位，% 为现有岗位产能（示意）</text>
+<rect x="250" y="70" width="12" height="12" fill="#4e8fd0"/><text x="266" y="80" font-size="12" fill="#26221c">核心服务</text>
+<rect x="350" y="70" width="12" height="12" fill="#dd7a4d"/><text x="366" y="80" font-size="12" fill="#26221c">释放产能</text>
+<rect x="450" y="70" width="12" height="12" fill="#5b8c5a"/><text x="466" y="80" font-size="12" fill="#26221c">客户互动</text>
+<rect x="546" y="70" width="12" height="12" fill="#7a6fb0"/><text x="562" y="80" font-size="12" fill="#26221c">知识与持续改进</text>
+<text x="8" y="118" font-size="13" fill="#26221c" font-weight="700">照旧但减人</text>
+<text x="8" y="136" font-size="11.5" fill="#77776f">维持服务水平，减人</text>
+<rect x="250" y="102" width="258" height="34" fill="#4e8fd0"/><text x="379" y="124" font-size="12" fill="#ffffff" font-weight="700" text-anchor="middle">60%</text>
+<rect x="508" y="102" width="172" height="34" fill="#dd7a4d"/><text x="594" y="124" font-size="12" fill="#ffffff" font-weight="700" text-anchor="middle">40%</text>
+<text x="8" y="180" font-size="13" fill="#26221c" font-weight="700">多做同样的事</text>
+<text x="8" y="198" font-size="11.5" fill="#77776f">同一团队服务更多客户</text>
+<rect x="250" y="164" width="258" height="34" fill="#4e8fd0"/><text x="379" y="186" font-size="12" fill="#ffffff" font-weight="700" text-anchor="middle">60%</text>
+<rect x="508" y="164" width="172" height="34" fill="#dd7a4d"/><text x="594" y="186" font-size="12" fill="#ffffff" font-weight="700" text-anchor="middle">40%</text>
+<text x="8" y="242" font-size="13" fill="#26221c" font-weight="700">转向高价值工作</text>
+<text x="8" y="260" font-size="11.5" fill="#77776f">客户成功：解决复发需求、消除摩擦</text>
+<rect x="250" y="226" width="258" height="34" fill="#4e8fd0"/><text x="379" y="248" font-size="12" fill="#ffffff" font-weight="700" text-anchor="middle">60%</text>
+<rect x="508" y="226" width="172" height="34" fill="#dd7a4d"/><text x="594" y="248" font-size="12" fill="#ffffff" font-weight="700" text-anchor="middle">40%</text>
+<text x="8" y="304" font-size="13" fill="#26221c" font-weight="700">重组任务再造岗位</text>
+<text x="8" y="322" font-size="11.5" fill="#77776f">服务质量与知识专员</text>
+<rect x="250" y="288" width="129" height="34" fill="#4e8fd0"/><text x="314" y="310" font-size="12" fill="#ffffff" font-weight="700" text-anchor="middle">30%</text>
+<rect x="379" y="288" width="172" height="34" fill="#5b8c5a"/><text x="465" y="310" font-size="12" fill="#ffffff" font-weight="700" text-anchor="middle">40%</text>
+<rect x="551" y="288" width="129" height="34" fill="#7a6fb0"/><text x="615" y="310" font-size="12" fill="#ffffff" font-weight="700" text-anchor="middle">30%</text>
+<text x="360" y="366" font-size="13.5" fill="#26221c" font-weight="700" text-anchor="middle">约 40% 的现有产能被 AI 释放 —— 去向由企业主动选择，不会自动变成价值</text>
+<text x="8" y="404" font-size="11.5" fill="#77776f">注：客服代表岗位示意；占比为示意分配，非实测值。在「多做同样的事」中，释放的产能留在核心服务里，</text>
+<text x="8" y="422" font-size="11.5" fill="#77776f">同一团队服务更多客户。来源：麦肯锡分析。</text>
+</svg>

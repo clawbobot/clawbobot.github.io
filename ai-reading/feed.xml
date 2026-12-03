@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI 落地精读</title>
+    <link>https://bobot.is-a.dev/ai-reading/</link>
+    <description>权威机构和大厂的一手 AI 落地内容，翻成中文、讲清对中国企业怎么用。给企业 CTO 与 AI 负责人。</description>
+    <language>zh-CN</language>
+    <managingEditor>Bob Pan</managingEditor>
+    <atom:link href="https://bobot.is-a.dev/ai-reading/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 04 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>企业正在把用量转向大推理模型</title>
+      <link>https://bobot.is-a.dev/ai-reading/demand-for-frontier-intelligence/</link>
+      <guid isPermaLink="true">https://bobot.is-a.dev/ai-reading/demand-for-frontier-intelligence/</guid>
+      <pubDate>Thu, 04 Dec 2026 00:00:00 +0800</pubDate>
+      <description>企业正在把用量转向大推理模型：7 个月涨 3.5 倍，技术岗最先行。</description>
+      <author>Bob Pan</author>
+      <category>模型采购</category>
+      <category>推理模型</category>
+    </item>
+    <item>
+      <title>组织 AI 鸿沟：个人快了 10–100 倍，组织却跟不上</title>
+      <link>https://bobot.is-a.dev/ai-reading/organizational-ai-gap/</link>
+      <guid isPermaLink="true">https://bobot.is-a.dev/ai-reading/organizational-ai-gap/</guid>
+      <pubDate>Thu, 04 Dec 2026 00:00:00 +0800</pubDate>
+      <description>个人效率涨 10–100 倍、组织却内耗：2×2 框架回答怎么把少数人的 AI 红利变成全公司的组织能力。</description>
+      <author>Bob Pan</author>
+      <category>多人 AI</category>
+      <category>组织变革</category>
+    </item>
+    <item>
+      <title>与 AI 一起工作：AI 落地的分水岭不是技术，是组织</title>
+      <link>https://bobot.is-a.dev/ai-reading/working-with-ai/</link>
+      <guid isPermaLink="true">https://bobot.is-a.dev/ai-reading/working-with-ai/</guid>
+      <pubDate>Thu, 04 Dec 2026 00:00:00 +0800</pubDate>
+      <description>58 家企业客户、66 场访谈：AI 价值主要来自产出增加；价值最高的用法都伴随着组织重组。</description>
+      <author>Bob Pan</author>
+      <category>企业 AI 采用</category>
+      <category>组织变革</category>
+    </item>
+    <item>
+      <title>企业人工智能的 ROI 算账时刻：快了，但没变</title>
+      <link>https://bobot.is-a.dev/ai-reading/state-of-ai-2026/</link>
+      <guid isPermaLink="true">https://bobot.is-a.dev/ai-reading/state-of-ai-2026/</guid>
+      <pubDate>Thu, 04 Dec 2026 00:00:00 +0800</pubDate>
+      <description>81% 的企业决策更快了，只有 25% 在深度转型——ROI 正在分化，卡在工作重组与问责治理。</description>
+      <author>Bob Pan</author>
+      <category>ROI</category>
+      <category>治理</category>
+    </item>
+    <item>
+      <title>AI 改变了工作，现在轮到组织改变</title>
+      <link>https://bobot.is-a.dev/ai-reading/ai-changing-work/</link>
+      <guid isPermaLink="true">https://bobot.is-a.dev/ai-reading/ai-changing-work/</guid>
+      <pubDate>Thu, 04 Dec 2026 00:00:00 +0800</pubDate>
+      <description>个人生产力涨了、利润表没动：智能体松动了组织的三约束，四个转变把组织本身重想一遍。</description>
+      <author>Bob Pan</author>
+      <category>组织重组</category>
+      <category>人才</category>
+    </item>
+    <item>
+      <title>赢得企业 AI 落地的公式：战略清晰度 + 落地应用</title>
+      <link>https://bobot.is-a.dev/ai-reading/winning-enterprise-ai/</link>
+      <guid isPermaLink="true">https://bobot.is-a.dev/ai-reading/winning-enterprise-ai/</guid>
+      <pubDate>Thu, 04 Dec 2026 00:00:00 +0800</pubDate>
+      <description>战略清晰度 + 落地应用，AI 价值是其余公司的 5 倍；42% 的企业想给智能体自主权，只有 5% 备齐了管控。</description>
+      <author>Bob Pan</author>
+      <category>智能体</category>
+      <category>管控</category>
+    </item>
+  </channel>
+</rss>

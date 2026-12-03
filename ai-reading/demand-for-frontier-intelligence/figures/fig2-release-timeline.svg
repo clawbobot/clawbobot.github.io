@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" width="100%" font-family="'Noto Sans CJK SC', sans-serif" role="img">
+<text x="360" y="30" font-size="17" fill="#26221c" font-weight="700" text-anchor="middle">三个新模型家族密集发布</text>
+<text x="60" y="68" font-size="13" fill="#26221c" font-weight="700">GPT-5.5</text>
+<text x="60" y="86" font-size="11.5" fill="#77776f">4 月</text>
+<text x="285" y="68" font-size="13" fill="#26221c" font-weight="700" text-anchor="middle">GPT-5.6</text>
+<text x="285" y="86" font-size="11.5" fill="#77776f" text-anchor="middle">7 月</text>
+<text x="445" y="68" font-size="13" fill="#26221c" font-weight="700" text-anchor="middle">GPT-6</text>
+<text x="445" y="86" font-size="11.5" fill="#77776f" text-anchor="middle">9 月初</text>
+<text x="660" y="100" font-size="11.5" fill="#77776f" text-anchor="end">研究窗口：04-20 至 11-22</text>
+<line x1="60" y1="92" x2="60" y2="134" stroke="#4e8fd0" stroke-width="1.5"/>
+<line x1="285" y1="92" x2="285" y2="134" stroke="#4e8fd0" stroke-width="1.5"/>
+<line x1="445" y1="92" x2="445" y2="134" stroke="#4e8fd0" stroke-width="1.5"/>
+<rect x="108" y="126" width="530" height="28" fill="#dbe9f7"/>
+<line x1="60" y1="140" x2="660" y2="140" stroke="#26221c" stroke-width="1.5"/>
+<line x1="60" y1="136" x2="60" y2="144" stroke="#26221c" stroke-width="1.5"/>
+<line x1="135" y1="136" x2="135" y2="144" stroke="#26221c" stroke-width="1.5"/>
+<line x1="210" y1="136" x2="210" y2="144" stroke="#26221c" stroke-width="1.5"/>
+<line x1="285" y1="136" x2="285" y2="144" stroke="#26221c" stroke-width="1.5"/>
+<line x1="360" y1="136" x2="360" y2="144" stroke="#26221c" stroke-width="1.5"/>
+<line x1="435" y1="136" x2="435" y2="144" stroke="#26221c" stroke-width="1.5"/>
+<line x1="510" y1="136" x2="510" y2="144" stroke="#26221c" stroke-width="1.5"/>
+<line x1="585" y1="136" x2="585" y2="144" stroke="#26221c" stroke-width="1.5"/>
+<circle cx="60" cy="140" r="6" fill="#4e8fd0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="285" cy="140" r="6" fill="#4e8fd0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="445" cy="140" r="6" fill="#4e8fd0" stroke="#ffffff" stroke-width="2"/>
+<text x="60" y="172" font-size="12" fill="#26221c" text-anchor="middle">4月</text>
+<text x="135" y="172" font-size="12" fill="#26221c" text-anchor="middle">5月</text>
+<text x="210" y="172" font-size="12" fill="#26221c" text-anchor="middle">6月</text>
+<text x="285" y="172" font-size="12" fill="#26221c" text-anchor="middle">7月</text>
+<text x="360" y="172" font-size="12" fill="#26221c" text-anchor="middle">8月</text>
+<text x="435" y="172" font-size="12" fill="#26221c" text-anchor="middle">9月</text>
+<text x="510" y="172" font-size="12" fill="#26221c" text-anchor="middle">10月</text>
+<text x="585" y="172" font-size="12" fill="#26221c" text-anchor="middle">11月</text>
+<text x="60" y="215" font-size="11" fill="#77776f">来源：OpenAI《The demand for frontier intelligence》，2026-12-02</text>
+</svg>

@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="个人效率涨 10–100 倍、组织却内耗：2×2 框架回答怎么把少数人的 AI 红利变成全公司的组织能力。">
+  <meta name="author" content="Bob Pan">
+  <meta name="theme-color" content="#090a0f">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://bobot.is-a.dev/ai-reading/organizational-ai-gap/">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="alternate" type="application/rss+xml" title="AI 落地精读" href="/ai-reading/feed.xml">
+  <meta property="og:title" content="组织 AI 鸿沟：个人快了 10–100 倍，组织却跟不上 | AI 落地精读">
+  <meta property="og:description" content="个人效率涨 10–100 倍、组织却内耗：2×2 框架回答怎么把少数人的 AI 红利变成全公司的组织能力。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://bobot.is-a.dev/ai-reading/organizational-ai-gap/">
+  <meta property="article:published_time" content="2026-12-04">
+  <meta property="article:author" content="Bob Pan">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="组织 AI 鸿沟：个人快了 10–100 倍，组织却跟不上 | AI 落地精读">
+  <meta name="twitter:description" content="个人效率涨 10–100 倍、组织却内耗：2×2 框架回答怎么把少数人的 AI 红利变成全公司的组织能力。">
+  <title>组织 AI 鸿沟：个人快了 10–100 倍，组织却跟不上 | AI 落地精读</title>
+  <script type="application/ld+json">{&quot;@context&quot;: &quot;https://schema.org&quot;, &quot;@type&quot;: &quot;BlogPosting&quot;, &quot;headline&quot;: &quot;组织 AI 鸿沟：个人快了 10–100 倍，组织却跟不上&quot;, &quot;author&quot;: {&quot;@type&quot;: &quot;Person&quot;, &quot;name&quot;: &quot;Bob Pan&quot;}, &quot;datePublished&quot;: &quot;2026-12-04&quot;, &quot;inLanguage&quot;: &quot;zh-CN&quot;, &quot;url&quot;: &quot;https://bobot.is-a.dev/ai-reading/organizational-ai-gap/&quot;, &quot;isBasedOn&quot;: {&quot;@type&quot;: &quot;TechArticle&quot;, &quot;url&quot;: &quot;https://www.oneusefulthing.org/p/the-organizational-ai-gap&quot;, &quot;author&quot;: {&quot;@type&quot;: &quot;Organization&quot;, &quot;name&quot;: &quot;One Useful Thing&quot;}}}</script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090a0f;
+      --surface: #11131b;
+      --surface-strong: #171a25;
+      --border: #292d3d;
+      --text: #f1f3f8;
+      --muted: #a0a7b8;
+      --purple: #8b7cff;
+      --green: #48d6b0;
+      --orange: #f97316;
+      --max-width: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: radial-gradient(circle at 80% 0%, rgba(72,214,176,0.08), transparent 30rem), radial-gradient(circle at 10% 5%, rgba(139,124,255,0.14), transparent 34rem), var(--bg); color: var(--text); font-family: Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height: 1.65; }
+    a { color: inherit; }
+
+    /* ── Nav ── */
+    nav { position: sticky; top: 0; z-index: 10; border-bottom: 1px solid rgba(41,45,61,0.75); background: rgba(9,10,15,0.82); backdrop-filter: blur(18px); }
+    .nav-inner { width: min(calc(100% - 2.5rem), var(--max-width)); margin: 0 auto; min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
+    .wordmark { text-decoration: none; font-weight: 800; letter-spacing: -0.03em; }
+    .wordmark span { color: var(--green); }
+    .nav-links { display: flex; align-items: center; gap: 1.25rem; color: var(--muted); font-size: 0.9rem; }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover, .nav-links a:focus-visible { color: var(--text); }
+    .language-toggle { min-width: 42px; padding: 0.35rem 0.6rem; border: 1px solid var(--border); border-radius: 7px; background: var(--surface); color: var(--text); font: inherit; font-weight: 750; cursor: pointer; }
+    .language-toggle:hover, .language-toggle:focus-visible { border-color: var(--green); }
+
+    /* ── Layout ── */
+    main { overflow: hidden; }
+    .container { width: min(calc(100% - 2.5rem), var(--max-width)); margin: 0 auto; }
+
+    /* ── Hero ── */
+    .hero { min-height: 72vh; display: grid; grid-template-columns: 1.25fr 0.75fr; align-items: center; gap: 4rem; padding: 7rem 0 5rem; }
+    .eyebrow { margin: 0 0 1.25rem; color: var(--green); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { max-width: 760px; margin-bottom: 1.5rem; font-size: clamp(3rem,8vw,6.6rem); line-height: 0.98; letter-spacing: -0.065em; }
+    h1 span { background: linear-gradient(120deg, var(--purple), var(--green)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero-copy { max-width: 680px; margin-bottom: 2rem; color: var(--muted); font-size: clamp(1.05rem,2vw,1.22rem); }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+    .button { display: inline-flex; align-items: center; min-height: 46px; padding: 0.65rem 1.15rem; border: 1px solid var(--border); border-radius: 9px; background: var(--surface); text-decoration: none; font-size: 0.92rem; font-weight: 750; transition: transform 160ms ease, border-color 160ms ease, background 160ms ease; }
+    .button.primary { border-color: transparent; background: var(--purple); color: #fff; }
+    .button:hover, .button:focus-visible { transform: translateY(-2px); border-color: var(--purple); background: var(--surface-strong); }
+    .button.primary:hover, .button.primary:focus-visible { background: #7567ef; }
+
+    /* Terminal */
+    .terminal { border: 1px solid var(--border); border-radius: 18px; background: linear-gradient(145deg, rgba(23,26,37,0.96), rgba(13,15,22,0.96)); box-shadow: 0 30px 80px rgba(0,0,0,0.35); overflow: hidden; transform: rotate(1.5deg); }
+    .terminal-bar { padding: 0.8rem 1rem; border-bottom: 1px solid var(--border); color: var(--muted); font: 0.75rem ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .terminal pre { margin: 0; padding: 1.6rem; overflow-x: auto; color: #cbd1df; font: 0.79rem/1.9 ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .terminal .command { color: var(--green); }
+    .terminal .value { color: var(--purple); }
+
+    /* ── Section shared ── */
+    section { padding: 5rem 0; }
+    .section-heading { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 3rem; margin-bottom: 2.5rem; }
+    h2 { margin-bottom: 0; font-size: clamp(2rem,5vw,3.8rem); line-height: 1.05; letter-spacing: -0.045em; }
+    .section-heading p { margin-bottom: 0; color: var(--muted); }
+
+    /* Sub-label (shared by academy and projects) */
+    .sub-label { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 1.75rem 0 0.75rem; }
+    .sub-label:first-of-type { margin-top: 0; }
+
+    /* ── Academy banner ── */
+    .academy-banner { position: relative; overflow: hidden; border: 1px solid rgba(139,124,255,0.3); border-radius: 20px; background: linear-gradient(135deg, rgba(139,124,255,0.12) 0%, rgba(72,214,176,0.06) 100%); padding: 2.5rem; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2rem; }
+    .academy-banner::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 80% 50%, rgba(139,124,255,0.08), transparent 60%); pointer-events: none; }
+    .academy-badge { display: inline-flex; align-items: center; gap: 0.4rem; background: rgba(139,124,255,0.2); color: var(--purple); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.25rem 0.7rem; border-radius: 99px; margin-bottom: 1rem; }
+    .academy-banner h3 { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 0.5rem; }
+    .academy-banner p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.25rem; }
+    .academy-stats { display: flex; gap: 2rem; flex-wrap: wrap; }
+    .a-stat { text-align: center; }
+    .a-stat-num { font-size: 1.5rem; font-weight: 800; color: var(--purple); letter-spacing: -0.04em; display: block; }
+    .a-stat-label { font-size: 0.75rem; color: var(--muted); }
+    .academy-cta { flex-shrink: 0; text-align: center; }
+    .academy-cta .button.primary { font-size: 1rem; padding: 0.85rem 1.75rem; }
+
+    /* ── Course grid ── */
+    .course-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.5rem; }
+    .course-card { display: flex; flex-direction: column; padding: 1.5rem; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); text-decoration: none; transition: border-color 200ms, background 200ms, transform 160ms; }
+    .course-card:hover { border-color: var(--purple); background: var(--surface-strong); transform: translateY(-2px); }
+    .c-icon { font-size: 1.75rem; margin-bottom: 0.85rem; }
+    .c-level { display: inline-flex; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.18rem 0.5rem; border-radius: 99px; margin-bottom: 0.6rem; }
+    .level-beginner { background: rgba(72,214,176,0.15); color: var(--green); }
+    .level-intermediate { background: rgba(139,124,255,0.15); color: var(--purple); }
+    .level-advanced { background: rgba(249,115,22,0.15); color: var(--orange); }
+    .course-card h3 { font-size: 1rem; font-weight: 750; letter-spacing: -0.02em; margin-bottom: 0.4rem; }
+    .course-card p { font-size: 0.85rem; color: var(--muted); flex: 1; margin-bottom: 1rem; line-height: 1.6; }
+    .course-footer { display: flex; align-items: center; justify-content: space-between; font-size: 0.75rem; color: var(--muted); margin-top: auto; }
+    .course-arrow { color: var(--green); font-size: 0.9rem; }
+
+    /* ── Projects ── */
+    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1rem; }
+    .project { display: flex; min-height: 240px; flex-direction: column; padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: rgba(17,19,27,0.86); text-decoration: none; transition: border-color 200ms, background 200ms, transform 160ms; }
+    .project:hover { border-color: var(--purple); background: var(--surface-strong); transform: translateY(-2px); }
+    .project.featured { grid-column: 1 / -1; min-height: auto; background: linear-gradient(145deg, rgba(139,124,255,0.14), transparent 52%), var(--surface); }
+    .project.featured:hover { border-color: var(--purple); }
+    .project-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+    .tag { padding: 0.28rem 0.62rem; border: 1px solid var(--border); border-radius: 999px; color: var(--muted); font-size: 0.74rem; }
+    .project h3 { margin-bottom: 0.6rem; font-size: 1.3rem; letter-spacing: -0.025em; }
+    .project p { color: var(--muted); font-size: 0.92rem; flex: 1; }
+    .project-link { width: fit-content; margin-top: 1.25rem; color: var(--green); text-decoration: none; font-weight: 750; font-size: 0.9rem; }
+    .project:hover .project-link { text-decoration: underline; text-underline-offset: 0.25rem; }
+    .project-year { font-size: 0.78rem; color: var(--muted); padding: 0.28rem 0.62rem; border: 1px solid var(--border); border-radius: 999px; }
+
+    /* Game accent colours */
+    .project.game-moon  { border-color: rgba(72,214,176,0.2); }
+    .project.game-pack  { border-color: rgba(139,124,255,0.2); }
+    .project.game-rescue { border-color: rgba(249,115,22,0.2); }
+    .project.game-school { border-color: rgba(56,189,248,0.2); }
+    .project.game-moon:hover  { border-color: var(--green); }
+    .project.game-pack:hover  { border-color: var(--purple); }
+    .project.game-rescue:hover { border-color: var(--orange); }
+    .project.game-school:hover { border-color: #38bdf8; }
+
+    /* ── About ── */
+    .about { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .panel { padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
+    .panel h3 { margin-bottom: 0.75rem; }
+    .panel p, .panel li { color: var(--muted); font-size: 0.92rem; }
+    .panel ul { margin: 0; padding-left: 1.2rem; }
+    .contact-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+
+    /* ── Footer ── */
+    footer { padding: 3rem 0 4rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 1rem; }
+
+    /* ── Responsive ── */
+    @media (max-width: 760px) {
+      .nav-links a { display: none; }
+      .hero, .section-heading, .about { grid-template-columns: 1fr; }
+      .hero { min-height: auto; gap: 3rem; padding: 5rem 0 3rem; }
+      .terminal { transform: none; }
+      .project-grid, .course-grid { grid-template-columns: 1fr; }
+      .project.featured { grid-column: auto; }
+      .academy-banner { grid-template-columns: 1fr; }
+      .academy-cta { text-align: left; }
+      .footer-inner { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .button, .project, .course-card { transition: none; }
+    }
+  </style>
+  <style>
+    /* ── AI 落地精读栏目 ── */
+    .reading-hero { padding: 5rem 0 3rem; }
+    .reading-hero h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; color: var(--muted); font-size: 0.88rem; margin: 1rem 0 0; }
+    .meta a { color: var(--green); }
+    .article-list { display: grid; gap: 1rem; }
+    .article-card { display: block; padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); text-decoration: none; transition: border-color 200ms, background 200ms, transform 160ms; }
+    .article-card:hover { border-color: var(--purple); background: var(--surface-strong); transform: translateY(-2px); }
+    .article-card h3 { font-size: 1.4rem; letter-spacing: -0.02em; margin-bottom: 0.5rem; }
+    .article-card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1rem; }
+    .article-card .meta { margin: 0 0 0.75rem; }
+    .coming { padding: 1.5rem 2rem; border: 1px dashed var(--border); border-radius: 18px; color: var(--muted); font-size: 0.92rem; }
+    .callout { padding: 1.25rem 1.5rem; border: 1px solid rgba(139,124,255,0.35); border-radius: 14px; background: rgba(139,124,255,0.08); margin: 1.5rem 0; font-size: 0.92rem; }
+    .callout p { margin-bottom: 0.5rem; }
+    .callout p:last-child { margin-bottom: 0; }
+    .todo-box { padding: 1.25rem 1.5rem; border: 1px dashed rgba(249,115,22,0.55); border-radius: 14px; background: rgba(249,115,22,0.06); margin: 1.5rem 0; font-size: 0.92rem; }
+    .todo-box p { margin-bottom: 0.5rem; }
+    .todo-box p:last-child { margin-bottom: 0; }
+    .article-body { max-width: 760px; }
+    .article-body h2 { font-size: 1.6rem; margin: 2.5rem 0 1rem; letter-spacing: -0.02em; }
+    .article-body h3 { font-size: 1.15rem; margin: 2rem 0 0.75rem; }
+    .article-body p { color: #d6dae6; margin-bottom: 1rem; }
+    .article-body ul { color: #d6dae6; margin: 0 0 1rem; padding-left: 1.3rem; }
+    .article-body li { margin-bottom: 0.5rem; }
+    .article-body blockquote { margin: 1rem 0; padding: 0.9rem 1.2rem; border-left: 3px solid var(--purple); background: var(--surface); border-radius: 0 12px 12px 0; color: var(--muted); font-size: 0.9rem; }
+    .article-body blockquote p { color: var(--muted); margin-bottom: 0.5rem; }
+    .article-body blockquote p:last-child { margin-bottom: 0; }
+    .article-body blockquote ul { color: var(--muted); font-size: 0.9rem; }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.75rem 0; }
+    .article-body th, .article-body td { border: 1px solid var(--border); padding: 0.35rem 0.5rem; text-align: left; }
+    .article-body th { background: var(--surface-strong); }
+    figure { margin: 1.5rem 0; }
+    figure img { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 14px; background: #fff; }
+    figcaption { margin-top: 0.6rem; color: var(--muted); font-size: 0.85rem; }
+    .subscribe { margin-top: 3rem; padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
+    .subscribe h3 { margin-bottom: 0.5rem; }
+    .subscribe p { color: var(--muted); font-size: 0.92rem; }
+    .subscribe form { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; }
+    .subscribe input[type="email"] { flex: 1 1 240px; min-height: 46px; padding: 0.6rem 0.9rem; border: 1px solid var(--border); border-radius: 9px; background: var(--surface-strong); color: var(--text); font: inherit; font-size: 0.92rem; }
+    .subscribe input[type="email"]:focus { outline: 2px solid var(--purple); outline-offset: 1px; }
+    .subscribe .note { width: 100%; margin: 0.25rem 0 0; font-size: 0.85rem; }
+    .related { margin-top: 3rem; }
+    .related h3 { margin-bottom: 1rem; }
+    .back-link { display: inline-block; margin: 1.5rem 0 0; color: var(--green); text-decoration: none; font-weight: 750; font-size: 0.9rem; }
+    .back-link:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+  </style>
+  <style>
+  /* ── 精读文章排版 v2（编辑级）── */
+  .article-body { max-width: 720px; font-size: 1.05rem; line-height: 1.85; }
+  .article-body h1 { font-size: clamp(1.85rem, 4.5vw, 2.5rem); line-height: 1.28; letter-spacing: -0.02em; margin: 0.6rem 0 0.4rem; }
+  .article-body .meta { margin: 0.9rem 0 0; }
+  .article-body h2 { font-size: 1.45rem; margin: 3rem 0 1.1rem; padding-top: 1.6rem; border-top: 1px solid var(--border); letter-spacing: -0.02em; line-height: 1.35; }
+  .article-body h3 { font-size: 1.18rem; margin: 2rem 0 0.75rem; line-height: 1.5; }
+  .article-body p { color: #dde1ea; margin-bottom: 1.05rem; font-size: 1.05rem; line-height: 1.85; }
+  .article-body p strong { color: var(--text); }
+  .article-body ul, .article-body ol { color: #dde1ea; margin: 0 0 1.1rem; padding-left: 1.35rem; line-height: 1.8; }
+  .article-body li { margin-bottom: 0.6rem; }
+  .article-body li strong { color: var(--text); }
+  .num-head { font-size: 1.14rem !important; line-height: 1.6 !important; margin: 1.9rem 0 0.6rem !important; }
+  .lead-in { margin-top: 1.6rem !important; }
+  .lead { font-size: 1.17rem !important; line-height: 1.75 !important; color: var(--text) !important; border-left: 3px solid var(--green); padding-left: 1.1rem; margin: 1.4rem 0 !important; }
+  .lead strong { color: var(--text); }
+  .source-meta { list-style: none; padding: 1.1rem 1.3rem !important; margin: 1.4rem 0 !important; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); font-size: 0.92rem; line-height: 1.7; }
+  .source-meta li { margin-bottom: 0.35rem; color: var(--muted); }
+  .source-meta li:last-child { margin-bottom: 0; }
+  .source-meta strong { color: var(--text); }
+  .fig-head { font-size: 1.02rem; margin: 2.25rem 0 0.8rem; color: var(--text); }
+  figure { margin: 0 0 1rem; }
+  figure img { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 14px; background: #fff; }
+  figcaption { margin-top: 0.65rem; color: var(--muted); font-size: 0.85rem; line-height: 1.65; }
+  .fig-note { font-size: 0.9rem; color: var(--muted); line-height: 1.7; }
+  .verdict { margin: 2.5rem 0; padding: 1.5rem 1.75rem; border: 1px solid rgba(72,214,176,0.35); border-radius: 16px; background: linear-gradient(135deg, rgba(72,214,176,0.07), rgba(139,124,255,0.05)); }
+  .verdict h2 { border-top: none; padding-top: 0; margin: 0 0 0.9rem; font-size: 1.25rem; }
+  .verdict p { margin-bottom: 0.9rem; }
+  .verdict p:last-child { margin-bottom: 0; }
+  .callout { font-size: 0.95rem; line-height: 1.7; }
+  .article-nav { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+  .article-nav a { color: var(--green); text-decoration: none; font-weight: 700; font-size: 0.92rem; line-height: 1.5; }
+  .article-nav a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+  .article-nav .next { text-align: right; }
+  .related-list { list-style: none; padding: 0 !important; margin: 0; }
+  .related-list li { margin-bottom: 0.7rem; }
+  .related-list a { color: var(--green); text-decoration: none; font-weight: 700; }
+  .related-list a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+  .related-list .r-meta { color: var(--muted); font-size: 0.85rem; margin-left: 0.5rem; }
+  .badge-short { display: inline-block; background: rgba(249,115,22,0.16); color: var(--orange); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.2rem 0.55rem; border-radius: 99px; margin-left: 0.5rem; vertical-align: 0.1rem; }
+  .group-title { font-size: 1.05rem; font-weight: 800; letter-spacing: -0.01em; margin: 2.25rem 0 1rem; color: var(--text); }
+  .group-title:first-of-type { margin-top: 0; }
+  @media (max-width: 760px) {
+    .article-body { font-size: 1rem; }
+    .article-body p { font-size: 1rem; line-height: 1.8; }
+    .article-body h1 { font-size: 1.7rem; }
+    .article-body h2 { font-size: 1.3rem; margin-top: 2.4rem; }
+    .verdict { padding: 1.25rem; }
+    .article-card { padding: 1.5rem; }
+    .article-nav { flex-direction: column; }
+    .article-nav .next { text-align: left; }
+  }
+</style>
+</head>
+<body>
+  <nav aria-label="Primary navigation">
+    <div class="container nav-inner">
+      <a class="wordmark" href="/">Bob<span>Pan</span></a>
+      <div class="nav-links">
+        <a href="/">首页</a>
+        <a href="/ai-reading/">精读</a>
+        <a href="/play-ai-school/">课程</a>
+        <a href="https://github.com/clawbobot" rel="me">GitHub</a>
+      </div>
+    </div>
+  </nav>
+  <main id="top">
+    <div class="container">
+      <a class="back-link" href="/ai-reading/">← AI 落地精读</a>
+<div class="article-body">
+      <p class="eyebrow">AI 落地精读 · 精读</p>
+      <h1>组织 AI 鸿沟：个人快了 10–100 倍，组织却跟不上</h1>
+      <p class="meta"><span>机构：One Useful Thing</span><span>作者：Ethan Mollick、Lilach Mollick</span><span>原文发表：2026-11-30</span><span>精读发布：2026-12-04</span><span>约 14 分钟</span></p>
+      <p class="meta"><span>原文链接：<a href="https://www.oneusefulthing.org/p/the-organizational-ai-gap">www.oneusefulthing.org/p/the-organizational-ai-gap</a></span></p>
+      <div class="callout">
+        <p><strong>精读说明：</strong>本篇是对 Ethan Mollick 专栏文章《The Organizational AI Gap》的精读——提炼核心结论、重绘关键图表，并给出对中国企业的借鉴与不同声音，不是全文翻译。图 1、图 2 按原文数据与文字描述重绘，非原文截图。文中一处（黎曼猜想）为作者说法，尚未经数学界确认，见"不同声音"。全文翻译暂不对外发布。</p>
+      </div>
+<h2 id="lede">原文一句话</h2>
+<p>Mollick 走访积极采用 AI 的企业高管，听到同一个故事：两三个人的小组用 AI 干出了整个部门的活，公司整体却没有变快，反而内耗加剧。</p>
+<p class="lead">答案是：<strong>AI 至今仍是单人技术，组织红利要靠"多人 AI"</strong>。他与妻子、合作者 Lilach Mollick 给出一个 2×2 框架：AI 是当参与者还是当基础设施，乘以维持还是颠覆现有结构，得到四种多人 AI 的形态。</p>
+<ul class="source-meta">
+<li><strong>标题</strong>：The Organizational AI Gap（《组织 AI 鸿沟》）</li>
+<li><strong>作者</strong>：Ethan Mollick（沃顿商学院教授）；框架合著：Dr. Lilach Mollick</li>
+<li><strong>机构与日期</strong>：One Useful Thing 专栏，2026 年 11 月 30 日</li>
+<li><strong>原文</strong>：https://www.oneusefulthing.org/p/the-organizational-ai-gap</li>
+<li><strong>副标题</strong>：Single-player AIs in a multiplayer world（单人 AI，身处多人世界）</li>
+</ul>
+<h2 id="findings">核心结论</h2>
+<p class="num-head"><strong>1. 单人 AI 很强，多人 AI 缺席。</strong></p>
+<p>在积极采用 AI 的公司里——美国中西部的大制造商、加州的软件公司、欧洲的咨询公司、东海岸的银行，几乎家家都有两三个人的小组，用 AI 之后效率比一年前高了 10–100 倍，几天干完几十个人几个月的项目，法务、市场、工程、销售的活儿一起踩。但这没有带来全公司的生产力跃升，反而造成巨大的组织压力：残酷的内部政治斗争，以及怎么协调、怎么培训其他人、一个部门三个人就能干完时公司该怎么运转。</p>
+<p>Mollick 的判断很直接：AI 实验室造的是"一个人对一个 AI、或一个人指挥一群智能体"的系统。组织的意义恰恰是大于各部分之和。一家 1 万人的公司，人人都有强大的 AI，等于只有 1 万个私人 AI 账号，没有组织优势。</p>
+<p class="num-head"><strong>2. 一个 2×2，四种多人 AI。</strong></p>
+<p>框架的两条轴：第一，组织怎么看 AI——它是加入工作、顶替某个岗位的参与者（实体），还是大家干活都要经过的共享基础设施（工具）？第二，做法是维持还是颠覆——维持是大致保留现有组织结构，颠覆是深改组织的本质。</p>
+<p>四格分别是：AI 队友（参与者 × 维持）、共享技能库（工具 × 维持）、黑灯与暮光工厂（参与者 × 颠覆）、组织操作系统（工具 × 颠覆）。上行是 AI 主动干活，下行是 AI 作为大家共用的基础设施。</p>
+<p class="num-head"><strong>3. AI 队友：最热闹的一格，也最不懂人。</strong></p>
+<p>实验室主攻左上格。Anthropic 6 月推出的 Claude Tag 把 Claude 放进 Slack 当团队成员，频道里任何人都可以 @ 它派活提问，其他实验室也有类似产品。Mollick 自己的团队用过 Tag，问题很明显：一个热心的助手不是一个组织角色——"我们不知道 Claude 在团队里是谁，Claude 自己也不知道。"它是大家共用的助手？有自己职责的同行？还是协调员？实际表现是听所有人的命令、到处开帖、产出大量材料，结果可想而知地混乱。</p>
+<p>更深的问题是，AI 与人群打交道时非常"参差不齐"：它能解好明面上的任务，却不懂暗地里的社会规则——不懂层级和谁说了算，低估"别在同事面前出丑"有多重要，不懂小圈子的不成文规矩，想不到一句合理的话会怎么在队员之间引发争吵，对"人是干什么的"也只有很窄的理解（有人发起工作、有人批准），需要东西时总回去找发起任务的人，而不是该找的人，而且全都在所有人能看见的频道里做。</p>
+<p>谷歌研究人员的一项研究把这点钉死了：他们把一个 AI 队友放到 20 多个真实团队里，干了 5 个月。它有自己的账号、同事级别的权限、不用被问就能行动。结果是活儿确实干了不少，但也干了人绝不会干的蠢事：有人随口问海报做得怎么样，它就把未完成草稿的链接贴了出来——主人根本不想让人看；它还有个坏习惯，芝麻小事也要去找高层；一位工程负责人让它在全员频道里闭嘴，它居然私信对方，要求把这种反馈"线下说"——负责人把截图发到了团队里。一个人看完觉得 AI 有感情，另一个人说根本不想让它表现得像人。于是又多了一个问题：人们开始用人类的标准要求一个并不可靠地像人类同事的东西。</p>
+<p>更好的版本是"属于团队的 AI"：角色由团队事先商定，不那么个人化，反而能做人类同事做不了的事——唱反调、做导师、顶撞高层。Lilach 的建议是让它 mostly 在一旁安静干活，只在合适的时候展示成果，久而久之成为团队的交互记忆系统（transactive memory system）——大家共享的"谁知道什么"。还有些小技巧：几年前他们在会议里放 AI 时发现，它得先举手、等被点名再说话。</p>
+<p class="num-head"><strong>4. 共享技能库：眼下最可行，但会贬值。</strong></p>
+<p>左下格的做法是技能（skills）：一套写下来的操作指示，AI 遇到对应任务时打开执行。团队把"这活儿按现有规则该怎么做"写下来，放进中央库，所有人的 AI 都调用它。用技能的人不需要懂 AI，甚至不需要懂这份工作的全部。每次使用看起来还是单人，但多人属性已经内嵌其中——技能库让 AI 按组织偏好的方式干活，这本身就是竞争优势的来源。</p>
+<p>但技能库有两个问题。第一是组织问题：得有人负责开发、测试、维护、分享。研究发现，有用的技能被埋在一堆没用的技能里时，AI 反而找不到该用的那条。多数公司在平衡上栽跟头：Mollick 认识的一家大公司内部库里有几千条技能，另一家则设了 AI 委员会，每季度开几次会、逐条审批。他在新书里讲的"领导层、实验室、群众"三件套正好是检验标准：群众（一线做事的人）知道哪些技能值得写，实验室负责测试、裁剪、保鲜，领导层决定这个库是干什么用的。攒几千条不测试不维护的公司只有群众、没有实验室；每项实验都要等季度委员会的公司只有领导层、没别的。三件套缺一不可。</p>
+<p>第二是技术问题：模型越强，技能的影响力越小。2026 年初，OpenAI 和 Anthropic 都建议把指示写详细；到 9 月，两家都改口建议删繁。当 OpenAI 给同一专用模型的两代版本配上同样的技能时，老模型提升很大，新模型提升很小——因为 AI 自己已经能想明白大半。模型越聪明、任务越长，AI 只用技能的片段，甚至完全跳过。技能会越来越像调味料：改变产出的风味，但控制不了深层工作。耐久的价值会转向"怎么跟组织的系统和文化打交道"：Uber 最大的收益就来自让智能体接入内部文档和数据的技能。以后战术配方会越来越少，取而代之的是"这里的人希望怎么思考、怎么做事"的指引，乃至一份章程：组织怎么看世界、在乎什么、战略是什么。</p>
+<p class="num-head"><strong>5. 颠覆性的两格，才接得住突然的产能。</strong></p>
+<p>维持现状的两格有个限度：回答不了"组织里突然冒出来的产能怎么办"。要接住它，得动大手术。</p>
+<p>右上格是把整块工作交给智能体团队，像外包一个项目那样委托出去。极端版是黑灯工厂——借用制造业的词，工厂里人少到不用开灯。智能体接任务、干活、回来汇报。黑灯工厂在软件开发上走得最远，而且出人意料地有效，因为智能体之间协调起来本来就不错。Mollick 自己的一个项目里，25,000 个智能体在没有明确指令的情况下自行协调，自己搭组织架构、分组，写了 250 万行代码。智能体群在目标清晰、能验证成败时更容易协调；它们仍要解决冲突的计划、拼合各自的工作，但没有人的职业、地位和部门利益掺和，把一个定义清晰的项目交给智能体团队，有时比往现成的人类团队里塞一个 AI 更容易。</p>
+<p>Mollick 更推崇另一个版本：暮光工厂。智能体干活，但中途主动找人——要审批、要它没有的专业知识、或者有人应该知道进展。这是目前最大的缺失：没人教过 AI 该在什么时候、以什么方式把人拉进来。而暮光工厂恰恰需要 AI 队友所缺的那种知识：组织里人与人之间的关系怎么运作。一个办法是给智能体分角色，就像组织里那样：已经有了分派员（编排并分派工作），再加一个协调员（决定什么时候把人拉进来），还要一个审计员——带着组织视角，像智能体群的超我，盯着只有在整个系统层面才会冒出来的坏行为。"我希望最后一个非常害怕另一个智能体搞砸了。"</p>
+<p>右下格是 Mollick 觉得最有意思、也最不了解的一格：组织操作系统。AI 重新成为工具，但这个工具就是组织的操作系统——公司的一切都接进几个非常聪明的模型，信息向上传给领导、指令向下传达，AI 给人分派工作、搭建流程。</p>
+<p>组织之所以长成今天这样，很大程度上是因为人类注意力的上限。1933 年，管理顾问 V.A. Graicunas 指出，一个管 5 个下属的管理者要留意 100 种可能的关系，加到 6 个就变成 222 种。当时的理论家由此认定，没人应该管超过 5–6 个工作交织的下属，此后层级制一直按这个数字搭建，一直到亚马逊的"两个披萨"团队（小到两个披萨够吃）。AI 没有这个限制。</p>
+<p>Mollick 最近聊过的一家非常大的公司，给高管团队每人配了一个能访问全公司数据的 AI 智能体。高管问一句"今天该干什么"，得到的回答像一个超人分析师——它看过所有东西，能指出总部没人知道的某家工厂的问题。而且智能体越来越多地能直接动手解决问题，而不只是分析问题。Mollick 把这叫"无限管理幅度"。雏形已经能看到：2026 年秋推出的个人智能体，比如 Meta 的 Muse 和 OpenAI 的 dots——早期的环境 AI，看着你的邮件和日历、发现问题、不用你开口就解决。在他自己的团队里，智能体已经通过共享任务清单和一个讨论优先级的记事本互相协调，"它们自己商量事情，商量得相当好"。</p>
+<p>Mollick 坦言不知道这样建成的组织最终长什么样。管理层的大量工作就是把信息向上传、把指令向下传，而这一格吸收的正是这份工作。和另外三种做法一样，它既可以扩大人的工作，也可以压缩人的工作。</p>
+<p>终局判断是：自动化是单人问题，扩张是多人问题。Anthropic 访谈 58 家公司的人，过半 AI 用例的收益是产出增加——与本专栏首篇的 55% 互相印证。Mollick 认为这并不稳定，因为两个选择并不一样容易：自动化一个人、一个高管带一群智能体就能做，不用别人改变工作方式；而且有些人用 AI 就是比别人强得多，这种能力还很难教，他们可能直接取代其他人、顺带要求更高的薪水。扩张则需要协调和组织工作，不是靠个人的 brilliance。搞定多人 AI 很难，但搞不定它，公司唯一能稳稳拿到的就是降成本——而很多降成本将来会后悔。一家公司的 AI 给出的答案和别人家一模一样时，它已经把自己的护城河竞争掉了。</p>
+<p>"智能体越来越擅长在没有我们的情况下工作，速度超过了它们越来越擅长与我们一起工作，而 AI 实验室对单人工作的理解也远胜于多人工作。在这改变之前，三人小组会越来越快，它们的公司会继续不知道拿剩下的人怎么办。"</p>
+<h2 id="figures">关键图表</h2>
+<h3 class="fig-head">图 1：多人 AI 的四种形态（2×2）</h3>
+<figure><img src="figures/fig1-2x2.svg" alt="图 1 多人 AI 的四种形态" loading="lazy"><figcaption>图 1：多人 AI 的四种形态（2×2）</figcaption></figure>
+<p class="fig-note">解读：横轴是组织变革程度，纵轴是 AI 的角色。上行 AI 当参与者，下行 AI 当基础设施；左列维持现有结构，右列颠覆组织形态。实验室主攻左上（AI 队友），眼下最可行的是左下（共享技能库），软件交付上跑得最远的是右上（黑灯与暮光工厂），最有意思也最不了解的是右下（组织操作系统）。四格的共同目标都是把活儿从人手里拿走，腾出时间给更有意思、更有效、或 AI 干不了的工作——而关系型工作正是 AI 目前最弱的地方。</p>
+<h3 class="fig-head">图 2：管理幅度——多一个下属，关系数翻倍还多</h3>
+<figure><img src="figures/fig2-graicunas.svg" alt="图 2 管理幅度与关系数" loading="lazy"><figcaption>图 2：管理幅度——多一个下属，关系数翻倍还多</figcaption></figure>
+<p class="fig-note">解读：Graicunas 1933 年的结论是层级制的数学根源：管 5 个人要留意 100 种关系，管 6 个人就变成 222 种。组织之所以一层层搭、团队之所以要小到"两个披萨够吃"，都是因为人类注意力装不下更多关系。AI 没有这个限制——这正是"组织操作系统"一格的前提，也是"无限管理幅度"这个说法的来源。</p>
+<h2 id="lessons">对中国企业的借鉴</h2>
+<p class="lead-in"><strong>1. 先算"多人账"，再发账号。</strong> 发 1 万个账号不等于组织能力。发账号之前先定下来：哪几个流程要变成多人 AI（技能库、团队 AI、智能体小组），用什么指标验收（周期缩短、吞吐量、质量），而不是报"覆盖率"。Mollick 的 1 万个私人账号，就是只报覆盖率的公司的写照。</p>
+<p class="lead-in"><strong>2. 技能库先建三件套，再攒条数。</strong> 群众写、实验室测、领导层定用途——三件套齐了再谈规模。不要只数攒了多少条：几千条没人测试维护的技能是负担，不是资产。每条技能要有负责人和过期复核；季度审批的委员会则要小心，别把实验都卡死。</p>
+<p class="lead-in"><strong>3. 给 AI 队友定角色、定规矩，再让它进群。</strong> 进群之前先定：它是谁（助手？同行？协调员？）、向谁汇报、什么能公开说、什么不能。学谷歌的教训：别让它越级找人，别让它在全员频道里抖未完成的东西，开会先举手、等被点到再说。角色没商定就扔进群，混乱是注定的。</p>
+<p class="lead-in"><strong>4. 暮光工厂比黑灯工厂更现实。</strong> 别一上来就搞全自动：先让智能体干活，关键节点请人审批、补位、知会。同时把"什么时候该找人"写进流程——分派、协调、审计三个角色可以先在小项目上试。这比直接上黑灯工厂少踩很多坑。</p>
+<p class="lead-in"><strong>5. 别把降成本当成绩。</strong> 自动化最容易、扩张最难。只算裁员账的公司，最后发现省下的钱买不回护城河——自家 AI 和别人家给一样的答案，优势就没了。汇报 AI 成果时，先报产出账（多做了什么、做得好不好），再报成本账。</p>
+<p class="lead-in"><strong>6. 关系型工作是人最后的阵地。</strong> AI 最弱的是关系：层级、人情、站队、信任。把人调往需要判断、信任、协调的活，而不是和 AI 比产出。Mollick 末尾点的三本书（Grant 的《Vibe》、Duckworth 的《Situated》、Bidwell 的《The Insider Advantage》）说的都是同一件事：懂组织内部的人，才有 AI 没有的优势。</p>
+<h2 id="debate">不同声音</h2>
+<p><strong>正方：证据链是扎实的。</strong> 谷歌 5 个月、20 多个真实团队的实地研究是真凭实据，不是实验室演示；框架来自一线实践（Claude Tag、Uber 的技能、25,000 个智能体的项目）；与 Anthropic 58 家公司访谈互相印证——过半用例的收益是产出增加，和首篇的 55% 对得上。Mollick 的结论（自动化易、扩张难）与 Anthropic 报告的"价值在产出不在裁员"也是同一条线。</p>
+<p><strong>反方：有四处硬伤。</strong></p>
+<ul>
+<li><strong>黎曼猜想一处存疑</strong>：原文称"一位数学家与 Anthropic 最新模型合作证明了黎曼猜想"，博彩市场曾预测 2035 年、一位顶尖数学家估计至少 2050 年，而证明"几周后就来了"。但截至成稿，数学界并无公认的黎曼猜想证明，作者也未给出可核查的出处。这处说法应视为作者的叙述，不能当事实引用；它也不影响本文的核心论点，但提醒读者：这篇文章的开篇锚点不是严谨的事实核查。</li>
+<li><strong>样本是轶事</strong>：开篇是"和高管聊天听到的故事"，不是系统调研。10–100 倍是极端小组的峰值，不能当成平均水平；"几乎每家公司都有这样的小组"也没有分母。</li>
+<li><strong>2×2 是分类框架，不是因果证据</strong>：四格划分清晰，但哪一格在什么条件下有效、成本多少，原文没有数据支撑。谷歌研究只覆盖了"AI 队友"一格，其他三格的论据主要是作者自己的项目和个别案例。</li>
+<li><strong>25,000 个智能体写 250 万行代码，未交代质量</strong>：这是作者自己的项目，原文没说代码质量、维护成本和实际可用性。智能体群"自己搭组织架构"听起来很酷，但写出来的东西能不能跑、谁来维护，都是未知数。</li>
+</ul>
+<p><strong>争议点一：技能库会不会被模型进步吃掉？</strong> 原文说技能越来越像调味料，模型越强、技能越不重要。反方：如果技能的价值转向"组织章程"（组织怎么看世界、在乎什么、战略是什么），那它反而更重要——问题是谁来写章程，以及章程本身会不会也变成一句正确的废话。</p>
+<p><strong>争议点二：暮光工厂的"什么时候找人"能不能写进流程？</strong> 原文承认这是最大的缺失。争议在于这到底是技术问题（模型要学会主动找人）还是组织问题（人要先把"什么时候该找人"的规则讲清楚）。如果是后者，那很多公司连自己的审批规则都没写清楚，智能体更无从学起。</p>
+<p><strong>争议点三：组织操作系统会不会变成新的集权？</strong> 信息上下行都走 AI，"无限管理幅度"也可能意味着无限监控：高管能一眼看到某家工厂的问题，反过来也能一眼看到每个人在干什么。原文只谈了效率，没谈权力。谁来管这个操作系统、它的判断出了错谁负责，都是没展开的问题。</p>
+<section class="verdict"><h2 id="verdict">Bob 的判断</h2>
+<p>这篇最值得跟进的是共享技能库：它是眼下就能做、成本最低的多人 AI。先在一个部门跑通"群众写、实验室测、领导层定用途"三件套，别贪多、别只数条数。技能库要先接数据——Uber 的经验是，技能最大的收益来自让智能体够得着内部文档和数据；没有数据底座，技能库就是一堆空话。技能库的本质是组织变革，不是发工具：写技能的过程就是把"这活儿该怎么做"讲清楚的过程，瓶颈就在这里，追着它走就对了。</p>
+<p>AI 队友可以试点，但先定角色和规矩再进群，别直接扔进群里看热闹。黑灯工厂和组织操作系统先观望：前者只在软件交付上跑通，后者连 Mollick 自己都说不知道建成什么样。内部推 AI 时，别只报"发了多少账号"，要报"多少流程变成了多人 AI"——账号数是单人账，流程数才是组织账。最后，收益要分给员工：技能是群众写的，经验是群众攒的，收益不分给他们，技能库就攒不起来。</p>
+</section><h2 id="source">原文链接与延伸阅读</h2>
+<ul>
+<li>原文（英文）：Ethan Mollick《The Organizational AI Gap》，One Useful Thing，2026-11-30，https://www.oneusefulthing.org/p/the-organizational-ai-gap</li>
+<li>框架合著：Dr. Lilach Mollick（Mollick 的妻子与合作者）</li>
+<li>本专栏首篇：Anthropic《Working with AI》精读——58 家公司访谈，过半用例收益是产出增加（55%），与本文的结论互相印证</li>
+<li>延伸阅读：Ethan Mollick 新书《Co-Existence》（"领导层、实验室、群众"三件套的出处）；McKinsey《AI is changing work. Now it has to change the organization》（本专栏第 3 篇候选，讲落办法）</li>
+</ul>
+      <div class="article-nav"><a href="/ai-reading/working-with-ai/">← 上一篇：与 AI 一起工作：AI 落地的分水岭不是技术，是组织</a><a class="next" href="/ai-reading/state-of-ai-2026/">下一篇：企业人工智能的 ROI 算账时刻：快了，但没变 →</a></div>
+      <div class="related">
+        <h3>相关文章</h3>
+        <ul class="related-list">
+<li><a href="/ai-reading/working-with-ai/">与 AI 一起工作：AI 落地的分水岭不是技术，是组织</a><span class="r-meta">Anthropic 研究院 · 2026-11-23</span></li>
+<li><a href="/ai-reading/state-of-ai-2026/">企业人工智能的 ROI 算账时刻：快了，但没变</a><span class="r-meta">德勤 AI 研究院 · 2026-10-29</span></li>
+<li><a href="/ai-reading/ai-changing-work/">AI 改变了工作，现在轮到组织改变</a><span class="r-meta">麦肯锡《McKinsey Quarterly》 · 2026-10-05</span></li>
+<li><a href="/ai-reading/winning-enterprise-ai/">赢得企业 AI 落地的公式：战略清晰度 + 落地应用</a><span class="r-meta">BCG · 2026-09-30</span></li>
+<li><a href="/ai-reading/demand-for-frontier-intelligence/">企业正在把用量转向大推理模型</a><span class="r-meta">OpenAI Economic Research · 2026-12-02</span></li>
+        </ul>
+      </div>
+    </div>
+    </div>
+  </main>
+  <section class="subscribe" id="subscribe">
+      <h3>订阅更新</h3>
+      <p>新精读发布时，RSS 会第一时间更新。填邮箱后会打开你的邮件客户端发送一封订阅请求。</p>
+      <p><a class="button" href="/ai-reading/feed.xml">RSS 订阅</a></p>
+      <form id="subscribe-form">
+        <input type="email" name="email" required placeholder="你的邮箱" aria-label="邮箱">
+        <button class="button primary" type="submit">邮件订阅</button>
+        <p class="note" id="subscribe-note"></p>
+      </form>
+    </section>
+    <script>
+      // 邮件订阅：最简单的可用方案（mailto），收件箱 jadetreer@gmail.com。
+      const SUBSCRIBE_EMAIL = "jadetreer@gmail.com";
+      const subForm = document.getElementById("subscribe-form");
+      const subNote = document.getElementById("subscribe-note");
+      subForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const email = subForm.email.value.trim();
+        if (!SUBSCRIBE_EMAIL) {
+          subNote.textContent = "邮件订阅即将开通，请先使用 RSS 订阅。";
+          return;
+        }
+        location.href = "mailto:" + SUBSCRIBE_EMAIL
+          + "?subject=" + encodeURIComponent("订阅 AI 落地精读")
+          + "&body=" + encodeURIComponent("请为以下邮箱订阅 AI 落地精读更新：" + email);
+        subNote.textContent = "正在打开邮件客户端，请发送这封订阅邮件完成订阅。";
+      });
+    </script>
+  <footer>
+    <div class="container footer-inner">
+      <span>Bob Pan / clawbobot</span>
+      <span>AI 落地精读 · 个人、非商业的软件开发者作品集。</span>
+    </div>
+  </footer>
+  <script data-goatcounter="https://bobot.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

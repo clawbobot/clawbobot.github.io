@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="100%" font-family="'Noto Sans CJK SC', sans-serif" role="img">
+<text x="360" y="30" font-size="17" fill="#26221c" font-weight="700" text-anchor="middle">智能体占 AI 总价值的份额</text>
+<text x="360" y="54" font-size="12" fill="#77776f" text-anchor="middle">智能体创造的价值占 AI 总价值的比例</text>
+<rect x="180" y="165" width="90" height="85" rx="2.5" fill="#4e8fd0"/>
+<text x="225" y="155" font-size="13" fill="#26221c" font-weight="700" text-anchor="middle">17%</text>
+<text x="225" y="272" font-size="12" fill="#26221c" text-anchor="middle">2025</text>
+<rect x="330" y="140" width="90" height="110" rx="2.5" fill="#4e8fd0"/>
+<text x="375" y="130" font-size="13" fill="#26221c" font-weight="700" text-anchor="middle">22%</text>
+<text x="375" y="272" font-size="12" fill="#26221c" text-anchor="middle">2026</text>
+<rect x="480" y="55" width="90" height="195" rx="2.5" fill="#8fb4dd"/>
+<text x="525" y="45" font-size="13" fill="#26221c" font-weight="700" text-anchor="middle">39%</text>
+<text x="525" y="272" font-size="12" fill="#26221c" text-anchor="middle">2030</text>
+<text x="525" y="292" font-size="12" fill="#77776f" text-anchor="middle">（预计）</text>
+<line x1="60" y1="250" x2="660" y2="250" stroke="#77776f" stroke-width="1"/>
+<text x="360" y="322" font-size="12" fill="#77776f" text-anchor="middle">2025、2026 年为样本实测；2030 年为报告预测（on track to reach 39%）</text>
+</svg>

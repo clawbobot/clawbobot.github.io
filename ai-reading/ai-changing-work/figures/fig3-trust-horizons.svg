@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" width="100%" font-family="'Noto Sans CJK SC', sans-serif" role="img">
+<text x="360" y="30" font-size="17" fill="#26221c" font-weight="700" text-anchor="middle">信任是唯一贯穿三个阶段的价值预测因素</text>
+<text x="8" y="58" font-size="12.5" fill="#77776f" font-weight="700">阶段</text>
+<text x="140" y="58" font-size="12.5" fill="#77776f" font-weight="700">组织准备度因素</text>
+<text x="430" y="58" font-size="12.5" fill="#77776f" font-weight="700">个人准备度因素</text>
+<line x1="8" y1="66" x2="712" y2="66" stroke="#26221c" stroke-width="1.5"/>
+<text x="8" y="92" font-size="13" fill="#26221c" font-weight="700">阶段 1 · 赋能</text>
+<text x="140" y="92" font-size="11.5" fill="#26221c">向员工提供通用 AI 工具，</text>
+<text x="140" y="110" font-size="11.5" fill="#26221c">支持并增强工作</text>
+<text x="430" y="92" font-size="11.5" fill="#26221c">重新设计工作流程，把 AI 融入业务</text>
+<text x="430" y="110" font-size="11.5" fill="#26221c">个人行为转变：以不同方式工作</text>
+<text x="430" y="128" font-size="11.5" fill="#26221c">日常工作调整：用 AI 重新思考工作怎么做</text>
+<line x1="8" y1="142" x2="712" y2="142" stroke="#ddd6c9" stroke-width="1"/>
+<text x="8" y="168" font-size="13" fill="#26221c" font-weight="700">阶段 2 · 自动化</text>
+<text x="140" y="168" font-size="11.5" fill="#26221c">用 AI 自动化并改进现有流程</text>
+<text x="140" y="186" font-size="11.5" fill="#26221c">领导者精通技术与 AI</text>
+<text x="140" y="204" font-size="11.5" fill="#26221c">路线图与业务价值挂钩、由业务而非 IT 主导</text>
+<text x="140" y="222" font-size="11.5" fill="#26221c">组织再造，反映人机新角色</text>
+<text x="140" y="240" font-size="11.5" fill="#26221c">资源投向价值潜力最高的 AI 机会</text>
+<text x="140" y="258" font-size="11.5" fill="#26221c">提供支持与培训，让员工有效使用 AI</text>
+<text x="430" y="168" font-size="11.5" fill="#26221c">沿用阶段 1 的个人因素</text>
+<text x="430" y="186" font-size="11.5" fill="#26221c">（逐级累积）</text>
+<line x1="8" y1="272" x2="712" y2="272" stroke="#ddd6c9" stroke-width="1"/>
+<text x="8" y="298" font-size="13" fill="#26221c" font-weight="700">阶段 3 · 再造</text>
+<text x="140" y="298" font-size="11.5" fill="#26221c">创造性地重新想象工作方式</text>
+<text x="140" y="316" font-size="11.5" fill="#26221c">与价值创造方式，由 AI 赋能</text>
+<text x="430" y="298" font-size="11.5" fill="#26221c">行为转变在全组织落地，推动文化变革</text>
+<text x="430" y="316" font-size="11.5" fill="#26221c">与新的工作方式（制度化，不只是个人行为）</text>
+<line x1="8" y1="330" x2="712" y2="330" stroke="#ddd6c9" stroke-width="1"/>
+<rect x="8" y="344" width="704" height="58" fill="#f7ecd4"/>
+<text x="20" y="368" font-size="13" fill="#26221c" font-weight="700">基础层 · 信任</text>
+<text x="20" y="390" font-size="11.5" fill="#26221c">相信组织会在 AI 改变工作时支持员工 —— 唯一贯穿三个阶段的因素</text>
+<text x="8" y="436" font-size="11.5" fill="#77776f">注：各阶段内对企业价值影响有统计显著正向预测作用的因素，基于组织准备度与个人准备度概念</text>
+<text x="8" y="454" font-size="11.5" fill="#77776f">的独立回归模型；每个阶段都建立在前一阶段之上，前面阶段的挑战依然适用。信任在三个阶段中</text>
+<text x="8" y="472" font-size="11.5" fill="#77776f">均显著预测企业价值影响。来源：麦肯锡 AI 个人与组织准备度评估面板调查，2026 年 2–4 月，</text>
+<text x="8" y="490" font-size="11.5" fill="#77776f">750 名英语员工；结果基于可归入三阶段的 582 名领导者子样本（赋能 267 人、自动化 252 人、再造 63 人）。</text>
+</svg>

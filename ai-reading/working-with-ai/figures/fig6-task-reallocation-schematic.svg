@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 575" width="100%" font-family="'Noto Sans CJK SC', sans-serif" role="img">
+<text x="440" y="30" font-size="17" fill="#26221c" font-weight="700" text-anchor="middle">任务再分配</text>
+<text x="220" y="58" font-size="14" fill="#26221c" font-weight="700" text-anchor="middle">采用前（合计 175）</text>
+<text x="660" y="58" font-size="14" fill="#26221c" font-weight="700" text-anchor="middle">采用后（合计 175）</text>
+<text x="185" y="105" font-size="12" fill="#26221c" text-anchor="end">无人承担的新工作</text>
+<rect x="195" y="92" width="200.0" height="16" rx="2.5" fill="#8a8378"/>
+<text x="402.0" y="105" font-size="12" fill="#26221c" font-weight="700">68</text>
+<text x="655" y="105" font-size="12" fill="#26221c" font-weight="700" text-anchor="end">37</text>
+<rect x="665" y="92" width="108.8" height="16" rx="2.5" fill="#8a8378"/>
+<text x="780.8" y="105" font-size="12" fill="#26221c">无人（已自动化）</text>
+<text x="185" y="147" font-size="12" fill="#26221c" text-anchor="end">工程师</text>
+<rect x="195" y="134" width="91.2" height="16" rx="2.5" fill="#c96a45"/>
+<text x="293.2" y="147" font-size="12" fill="#26221c" font-weight="700">31</text>
+<text x="655" y="147" font-size="12" fill="#26221c" font-weight="700" text-anchor="end">29</text>
+<rect x="665" y="134" width="85.3" height="16" rx="2.5" fill="#c96a45"/>
+<text x="757.3" y="147" font-size="12" fill="#26221c">工程师</text>
+<text x="185" y="189" font-size="12" fill="#26221c" text-anchor="end">IT 与安全</text>
+<rect x="195" y="176" width="32.4" height="16" rx="2.5" fill="#5b8fd0"/>
+<text x="234.4" y="189" font-size="12" fill="#26221c" font-weight="700">11</text>
+<text x="655" y="189" font-size="12" fill="#26221c" font-weight="700" text-anchor="end">8</text>
+<rect x="665" y="176" width="23.5" height="16" rx="2.5" fill="#5b8fd0"/>
+<text x="695.5" y="189" font-size="12" fill="#26221c">IT 与安全</text>
+<text x="185" y="231" font-size="12" fill="#26221c" text-anchor="end">数据分析师</text>
+<rect x="195" y="218" width="23.5" height="16" rx="2.5" fill="#5b8fd0"/>
+<text x="225.5" y="231" font-size="12" fill="#26221c" font-weight="700">8</text>
+<text x="655" y="231" font-size="12" fill="#26221c" font-weight="700" text-anchor="end">7</text>
+<rect x="665" y="218" width="20.6" height="16" rx="2.5" fill="#5b8fd0"/>
+<text x="692.6" y="231" font-size="12" fill="#26221c">数据分析师</text>
+<text x="185" y="273" font-size="12" fill="#26221c" text-anchor="end">产品经理</text>
+<rect x="195" y="260" width="17.6" height="16" rx="2.5" fill="#5b8fd0"/>
+<text x="219.6" y="273" font-size="12" fill="#26221c" font-weight="700">6</text>
+<text x="655" y="273" font-size="12" fill="#26221c" font-weight="700" text-anchor="end">9</text>
+<rect x="665" y="260" width="26.5" height="16" rx="2.5" fill="#5b8fd0"/>
+<text x="698.5" y="273" font-size="12" fill="#26221c">产品经理</text>
+<text x="185" y="315" font-size="12" fill="#26221c" text-anchor="end">设计师</text>
+<rect x="195" y="302" width="20.6" height="16" rx="2.5" fill="#5b8fd0"/>
+<text x="222.6" y="315" font-size="12" fill="#26221c" font-weight="700">7</text>
+<text x="655" y="315" font-size="12" fill="#26221c" font-weight="700" text-anchor="end">6</text>
+<rect x="665" y="302" width="17.6" height="16" rx="2.5" fill="#5b8fd0"/>
+<text x="689.6" y="315" font-size="12" fill="#26221c">设计师</text>
+<text x="185" y="357" font-size="12" fill="#26221c" text-anchor="end">业务职能</text>
+<rect x="195" y="344" width="73.5" height="16" rx="2.5" fill="#5b8fd0"/>
+<text x="275.5" y="357" font-size="12" fill="#26221c" font-weight="700">25</text>
+<text x="655" y="357" font-size="12" fill="#26221c" font-weight="700" text-anchor="end">32</text>
+<rect x="665" y="344" width="94.1" height="16" rx="2.5" fill="#5b8fd0"/>
+<text x="766.1" y="357" font-size="12" fill="#26221c">业务职能</text>
+<text x="185" y="399" font-size="12" fill="#26221c" text-anchor="end">领域专家</text>
+<rect x="195" y="386" width="23.5" height="16" rx="2.5" fill="#5b8fd0"/>
+<text x="225.5" y="399" font-size="12" fill="#26221c" font-weight="700">8</text>
+<text x="655" y="399" font-size="12" fill="#26221c" font-weight="700" text-anchor="end">20</text>
+<rect x="665" y="386" width="58.8" height="16" rx="2.5" fill="#5b8fd0"/>
+<text x="730.8" y="399" font-size="12" fill="#26221c">领域专家</text>
+<text x="185" y="441" font-size="12" fill="#26221c" text-anchor="end">高管</text>
+<rect x="195" y="428" width="5.9" height="16" rx="2.5" fill="#5b8fd0"/>
+<text x="207.9" y="441" font-size="12" fill="#26221c" font-weight="700">2</text>
+<text x="655" y="441" font-size="12" fill="#26221c" font-weight="700" text-anchor="end">25</text>
+<rect x="665" y="428" width="73.5" height="16" rx="2.5" fill="#5b8fd0"/>
+<text x="745.5" y="441" font-size="12" fill="#26221c">高管</text>
+<text x="185" y="483" font-size="12" fill="#26221c" text-anchor="end">海外外包</text>
+<rect x="195" y="470" width="26.5" height="16" rx="2.5" fill="#5b8fd0"/>
+<text x="228.5" y="483" font-size="12" fill="#26221c" font-weight="700">9</text>
+<text x="655" y="483" font-size="12" fill="#26221c" font-weight="700" text-anchor="end">2</text>
+<rect x="665" y="470" width="5.9" height="16" rx="2.5" fill="#5b8fd0"/>
+<text x="677.9" y="483" font-size="12" fill="#26221c">海外外包</text>
+<rect x="275.4" y="522" width="13" height="13" rx="2" fill="#c96a45"/>
+<text x="294.4" y="533" font-size="12" fill="#26221c">工程技术类</text>
+<rect x="379.4" y="522" width="13" height="13" rx="2" fill="#5b8fd0"/>
+<text x="398.4" y="533" font-size="12" fill="#26221c">非技术类</text>
+<rect x="471.4" y="522" width="13" height="13" rx="2" fill="#8a8378"/>
+<text x="490.4" y="533" font-size="12" fill="#26221c">AI 引入的新任务</text>
+<text x="440" y="560" font-size="11.5" fill="#6b6257" text-anchor="middle">个体流向未按精确数值绘制</text>
+</svg>

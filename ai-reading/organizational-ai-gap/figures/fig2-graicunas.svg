@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="100%" font-family="'Noto Sans CJK SC', sans-serif" role="img">
+<text x="360" y="30" font-size="17" fill="#26221c" font-weight="700" text-anchor="middle">管理幅度：多一个下属，关系数翻倍还多</text>
+<text x="360" y="54" font-size="12.5" fill="#77776f" text-anchor="middle">V.A. Graicunas，1933 年</text>
+<text x="170" y="113" font-size="13" fill="#26221c" text-anchor="end">5 个下属</text>
+<rect x="180" y="100" width="180" height="26" rx="2.5" fill="#4e8fd0"/>
+<text x="368" y="118" font-size="13" fill="#26221c" font-weight="700">100 种关系</text>
+<text x="170" y="173" font-size="13" fill="#26221c" text-anchor="end">6 个下属</text>
+<rect x="180" y="160" width="400" height="26" rx="2.5" fill="#c45f7d"/>
+<text x="588" y="178" font-size="13" fill="#26221c" font-weight="700">222 种关系</text>
+<text x="360" y="238" font-size="12.5" fill="#26221c" text-anchor="middle">结论：没人能管超过 5–6 个工作交织的下属——层级制由此而来；AI 没有这个限制。</text>
+<text x="360" y="266" font-size="11.5" fill="#77776f" text-anchor="middle">数据来源：Ethan Mollick《The Organizational AI Gap》，2026-11-30（原文引述 Graicunas 1933 年的结论）</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" width="100%" font-family="'Noto Sans CJK SC', sans-serif" role="img">
+<text x="360" y="30" font-size="17" fill="#26221c" font-weight="700" text-anchor="middle">企业 AI 成熟度四档分布</text>
+<text x="360" y="54" font-size="12" fill="#77776f" text-anchor="middle">BCG 2026 Applied AI Index：1,300+ 名 CxO，20+ 行业</text>
+<text x="150" y="96" font-size="12" fill="#26221c" text-anchor="end">未来已建成</text>
+<rect x="170" y="83" width="67.5" height="18" rx="2.5" fill="#4e8fd0"/>
+<text x="245.5" y="96" font-size="12" fill="#26221c" font-weight="700">7.5%</text>
+<text x="150" y="134" font-size="12" fill="#26221c" text-anchor="end">规模化</text>
+<rect x="170" y="121" width="369.0" height="18" rx="2.5" fill="#8fb4dd"/>
+<text x="547.0" y="134" font-size="12" fill="#26221c" font-weight="700">41%</text>
+<text x="150" y="172" font-size="12" fill="#26221c" text-anchor="end">萌芽</text>
+<rect x="170" y="159" width="423.0" height="18" rx="2.5" fill="#c9c9c2"/>
+<text x="601.0" y="172" font-size="12" fill="#26221c" font-weight="700">47%</text>
+<text x="150" y="210" font-size="12" fill="#26221c" text-anchor="end">停滞</text>
+<rect x="170" y="197" width="40.5" height="18" rx="2.5" fill="#77776f"/>
+<text x="218.5" y="210" font-size="12" fill="#26221c" font-weight="700">4.5%</text>
+<text x="360" y="252" font-size="12" fill="#77776f" text-anchor="middle">近一半企业已从 AI 获得价值（7.5% + 41% = 48.5%）；未来已建成企业顶线增速为样本后一半企业的 2.4 倍</text>
+<text x="360" y="274" font-size="12" fill="#77776f" text-anchor="middle">四档合计 100%（7.5 + 41 + 47 + 4.5）</text>
+</svg>

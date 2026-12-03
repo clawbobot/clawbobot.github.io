@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="个人生产力涨了、利润表没动：智能体松动了组织的三约束，四个转变把组织本身重想一遍。">
+  <meta name="author" content="Bob Pan">
+  <meta name="theme-color" content="#090a0f">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://bobot.is-a.dev/ai-reading/ai-changing-work/">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="alternate" type="application/rss+xml" title="AI 落地精读" href="/ai-reading/feed.xml">
+  <meta property="og:title" content="AI 改变了工作，现在轮到组织改变 | AI 落地精读">
+  <meta property="og:description" content="个人生产力涨了、利润表没动：智能体松动了组织的三约束，四个转变把组织本身重想一遍。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://bobot.is-a.dev/ai-reading/ai-changing-work/">
+  <meta property="article:published_time" content="2026-12-04">
+  <meta property="article:author" content="Bob Pan">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AI 改变了工作，现在轮到组织改变 | AI 落地精读">
+  <meta name="twitter:description" content="个人生产力涨了、利润表没动：智能体松动了组织的三约束，四个转变把组织本身重想一遍。">
+  <title>AI 改变了工作，现在轮到组织改变 | AI 落地精读</title>
+  <script type="application/ld+json">{&quot;@context&quot;: &quot;https://schema.org&quot;, &quot;@type&quot;: &quot;BlogPosting&quot;, &quot;headline&quot;: &quot;AI 改变了工作，现在轮到组织改变&quot;, &quot;author&quot;: {&quot;@type&quot;: &quot;Person&quot;, &quot;name&quot;: &quot;Bob Pan&quot;}, &quot;datePublished&quot;: &quot;2026-12-04&quot;, &quot;inLanguage&quot;: &quot;zh-CN&quot;, &quot;url&quot;: &quot;https://bobot.is-a.dev/ai-reading/ai-changing-work/&quot;, &quot;isBasedOn&quot;: {&quot;@type&quot;: &quot;TechArticle&quot;, &quot;url&quot;: &quot;https://www.mckinsey.com/capabilities/people-and-organization/our-insights/ai-is-changing-work-now-it-has-to-change-the-organization&quot;, &quot;author&quot;: {&quot;@type&quot;: &quot;Organization&quot;, &quot;name&quot;: &quot;麦肯锡《McKinsey Quarterly》&quot;}}}</script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090a0f;
+      --surface: #11131b;
+      --surface-strong: #171a25;
+      --border: #292d3d;
+      --text: #f1f3f8;
+      --muted: #a0a7b8;
+      --purple: #8b7cff;
+      --green: #48d6b0;
+      --orange: #f97316;
+      --max-width: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: radial-gradient(circle at 80% 0%, rgba(72,214,176,0.08), transparent 30rem), radial-gradient(circle at 10% 5%, rgba(139,124,255,0.14), transparent 34rem), var(--bg); color: var(--text); font-family: Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height: 1.65; }
+    a { color: inherit; }
+
+    /* ── Nav ── */
+    nav { position: sticky; top: 0; z-index: 10; border-bottom: 1px solid rgba(41,45,61,0.75); background: rgba(9,10,15,0.82); backdrop-filter: blur(18px); }
+    .nav-inner { width: min(calc(100% - 2.5rem), var(--max-width)); margin: 0 auto; min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
+    .wordmark { text-decoration: none; font-weight: 800; letter-spacing: -0.03em; }
+    .wordmark span { color: var(--green); }
+    .nav-links { display: flex; align-items: center; gap: 1.25rem; color: var(--muted); font-size: 0.9rem; }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover, .nav-links a:focus-visible { color: var(--text); }
+    .language-toggle { min-width: 42px; padding: 0.35rem 0.6rem; border: 1px solid var(--border); border-radius: 7px; background: var(--surface); color: var(--text); font: inherit; font-weight: 750; cursor: pointer; }
+    .language-toggle:hover, .language-toggle:focus-visible { border-color: var(--green); }
+
+    /* ── Layout ── */
+    main { overflow: hidden; }
+    .container { width: min(calc(100% - 2.5rem), var(--max-width)); margin: 0 auto; }
+
+    /* ── Hero ── */
+    .hero { min-height: 72vh; display: grid; grid-template-columns: 1.25fr 0.75fr; align-items: center; gap: 4rem; padding: 7rem 0 5rem; }
+    .eyebrow { margin: 0 0 1.25rem; color: var(--green); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { max-width: 760px; margin-bottom: 1.5rem; font-size: clamp(3rem,8vw,6.6rem); line-height: 0.98; letter-spacing: -0.065em; }
+    h1 span { background: linear-gradient(120deg, var(--purple), var(--green)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero-copy { max-width: 680px; margin-bottom: 2rem; color: var(--muted); font-size: clamp(1.05rem,2vw,1.22rem); }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+    .button { display: inline-flex; align-items: center; min-height: 46px; padding: 0.65rem 1.15rem; border: 1px solid var(--border); border-radius: 9px; background: var(--surface); text-decoration: none; font-size: 0.92rem; font-weight: 750; transition: transform 160ms ease, border-color 160ms ease, background 160ms ease; }
+    .button.primary { border-color: transparent; background: var(--purple); color: #fff; }
+    .button:hover, .button:focus-visible { transform: translateY(-2px); border-color: var(--purple); background: var(--surface-strong); }
+    .button.primary:hover, .button.primary:focus-visible { background: #7567ef; }
+
+    /* Terminal */
+    .terminal { border: 1px solid var(--border); border-radius: 18px; background: linear-gradient(145deg, rgba(23,26,37,0.96), rgba(13,15,22,0.96)); box-shadow: 0 30px 80px rgba(0,0,0,0.35); overflow: hidden; transform: rotate(1.5deg); }
+    .terminal-bar { padding: 0.8rem 1rem; border-bottom: 1px solid var(--border); color: var(--muted); font: 0.75rem ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .terminal pre { margin: 0; padding: 1.6rem; overflow-x: auto; color: #cbd1df; font: 0.79rem/1.9 ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .terminal .command { color: var(--green); }
+    .terminal .value { color: var(--purple); }
+
+    /* ── Section shared ── */
+    section { padding: 5rem 0; }
+    .section-heading { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 3rem; margin-bottom: 2.5rem; }
+    h2 { margin-bottom: 0; font-size: clamp(2rem,5vw,3.8rem); line-height: 1.05; letter-spacing: -0.045em; }
+    .section-heading p { margin-bottom: 0; color: var(--muted); }
+
+    /* Sub-label (shared by academy and projects) */
+    .sub-label { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 1.75rem 0 0.75rem; }
+    .sub-label:first-of-type { margin-top: 0; }
+
+    /* ── Academy banner ── */
+    .academy-banner { position: relative; overflow: hidden; border: 1px solid rgba(139,124,255,0.3); border-radius: 20px; background: linear-gradient(135deg, rgba(139,124,255,0.12) 0%, rgba(72,214,176,0.06) 100%); padding: 2.5rem; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2rem; }
+    .academy-banner::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 80% 50%, rgba(139,124,255,0.08), transparent 60%); pointer-events: none; }
+    .academy-badge { display: inline-flex; align-items: center; gap: 0.4rem; background: rgba(139,124,255,0.2); color: var(--purple); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.25rem 0.7rem; border-radius: 99px; margin-bottom: 1rem; }
+    .academy-banner h3 { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 0.5rem; }
+    .academy-banner p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.25rem; }
+    .academy-stats { display: flex; gap: 2rem; flex-wrap: wrap; }
+    .a-stat { text-align: center; }
+    .a-stat-num { font-size: 1.5rem; font-weight: 800; color: var(--purple); letter-spacing: -0.04em; display: block; }
+    .a-stat-label { font-size: 0.75rem; color: var(--muted); }
+    .academy-cta { flex-shrink: 0; text-align: center; }
+    .academy-cta .button.primary { font-size: 1rem; padding: 0.85rem 1.75rem; }
+
+    /* ── Course grid ── */
+    .course-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.5rem; }
+    .course-card { display: flex; flex-direction: column; padding: 1.5rem; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); text-decoration: none; transition: border-color 200ms, background 200ms, transform 160ms; }
+    .course-card:hover { border-color: var(--purple); background: var(--surface-strong); transform: translateY(-2px); }
+    .c-icon { font-size: 1.75rem; margin-bottom: 0.85rem; }
+    .c-level { display: inline-flex; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.18rem 0.5rem; border-radius: 99px; margin-bottom: 0.6rem; }
+    .level-beginner { background: rgba(72,214,176,0.15); color: var(--green); }
+    .level-intermediate { background: rgba(139,124,255,0.15); color: var(--purple); }
+    .level-advanced { background: rgba(249,115,22,0.15); color: var(--orange); }
+    .course-card h3 { font-size: 1rem; font-weight: 750; letter-spacing: -0.02em; margin-bottom: 0.4rem; }
+    .course-card p { font-size: 0.85rem; color: var(--muted); flex: 1; margin-bottom: 1rem; line-height: 1.6; }
+    .course-footer { display: flex; align-items: center; justify-content: space-between; font-size: 0.75rem; color: var(--muted); margin-top: auto; }
+    .course-arrow { color: var(--green); font-size: 0.9rem; }
+
+    /* ── Projects ── */
+    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1rem; }
+    .project { display: flex; min-height: 240px; flex-direction: column; padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: rgba(17,19,27,0.86); text-decoration: none; transition: border-color 200ms, background 200ms, transform 160ms; }
+    .project:hover { border-color: var(--purple); background: var(--surface-strong); transform: translateY(-2px); }
+    .project.featured { grid-column: 1 / -1; min-height: auto; background: linear-gradient(145deg, rgba(139,124,255,0.14), transparent 52%), var(--surface); }
+    .project.featured:hover { border-color: var(--purple); }
+    .project-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+    .tag { padding: 0.28rem 0.62rem; border: 1px solid var(--border); border-radius: 999px; color: var(--muted); font-size: 0.74rem; }
+    .project h3 { margin-bottom: 0.6rem; font-size: 1.3rem; letter-spacing: -0.025em; }
+    .project p { color: var(--muted); font-size: 0.92rem; flex: 1; }
+    .project-link { width: fit-content; margin-top: 1.25rem; color: var(--green); text-decoration: none; font-weight: 750; font-size: 0.9rem; }
+    .project:hover .project-link { text-decoration: underline; text-underline-offset: 0.25rem; }
+    .project-year { font-size: 0.78rem; color: var(--muted); padding: 0.28rem 0.62rem; border: 1px solid var(--border); border-radius: 999px; }
+
+    /* Game accent colours */
+    .project.game-moon  { border-color: rgba(72,214,176,0.2); }
+    .project.game-pack  { border-color: rgba(139,124,255,0.2); }
+    .project.game-rescue { border-color: rgba(249,115,22,0.2); }
+    .project.game-school { border-color: rgba(56,189,248,0.2); }
+    .project.game-moon:hover  { border-color: var(--green); }
+    .project.game-pack:hover  { border-color: var(--purple); }
+    .project.game-rescue:hover { border-color: var(--orange); }
+    .project.game-school:hover { border-color: #38bdf8; }
+
+    /* ── About ── */
+    .about { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .panel { padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
+    .panel h3 { margin-bottom: 0.75rem; }
+    .panel p, .panel li { color: var(--muted); font-size: 0.92rem; }
+    .panel ul { margin: 0; padding-left: 1.2rem; }
+    .contact-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+
+    /* ── Footer ── */
+    footer { padding: 3rem 0 4rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 1rem; }
+
+    /* ── Responsive ── */
+    @media (max-width: 760px) {
+      .nav-links a { display: none; }
+      .hero, .section-heading, .about { grid-template-columns: 1fr; }
+      .hero { min-height: auto; gap: 3rem; padding: 5rem 0 3rem; }
+      .terminal { transform: none; }
+      .project-grid, .course-grid { grid-template-columns: 1fr; }
+      .project.featured { grid-column: auto; }
+      .academy-banner { grid-template-columns: 1fr; }
+      .academy-cta { text-align: left; }
+      .footer-inner { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .button, .project, .course-card { transition: none; }
+    }
+  </style>
+  <style>
+    /* ── AI 落地精读栏目 ── */
+    .reading-hero { padding: 5rem 0 3rem; }
+    .reading-hero h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; color: var(--muted); font-size: 0.88rem; margin: 1rem 0 0; }
+    .meta a { color: var(--green); }
+    .article-list { display: grid; gap: 1rem; }
+    .article-card { display: block; padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); text-decoration: none; transition: border-color 200ms, background 200ms, transform 160ms; }
+    .article-card:hover { border-color: var(--purple); background: var(--surface-strong); transform: translateY(-2px); }
+    .article-card h3 { font-size: 1.4rem; letter-spacing: -0.02em; margin-bottom: 0.5rem; }
+    .article-card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1rem; }
+    .article-card .meta { margin: 0 0 0.75rem; }
+    .coming { padding: 1.5rem 2rem; border: 1px dashed var(--border); border-radius: 18px; color: var(--muted); font-size: 0.92rem; }
+    .callout { padding: 1.25rem 1.5rem; border: 1px solid rgba(139,124,255,0.35); border-radius: 14px; background: rgba(139,124,255,0.08); margin: 1.5rem 0; font-size: 0.92rem; }
+    .callout p { margin-bottom: 0.5rem; }
+    .callout p:last-child { margin-bottom: 0; }
+    .todo-box { padding: 1.25rem 1.5rem; border: 1px dashed rgba(249,115,22,0.55); border-radius: 14px; background: rgba(249,115,22,0.06); margin: 1.5rem 0; font-size: 0.92rem; }
+    .todo-box p { margin-bottom: 0.5rem; }
+    .todo-box p:last-child { margin-bottom: 0; }
+    .article-body { max-width: 760px; }
+    .article-body h2 { font-size: 1.6rem; margin: 2.5rem 0 1rem; letter-spacing: -0.02em; }
+    .article-body h3 { font-size: 1.15rem; margin: 2rem 0 0.75rem; }
+    .article-body p { color: #d6dae6; margin-bottom: 1rem; }
+    .article-body ul { color: #d6dae6; margin: 0 0 1rem; padding-left: 1.3rem; }
+    .article-body li { margin-bottom: 0.5rem; }
+    .article-body blockquote { margin: 1rem 0; padding: 0.9rem 1.2rem; border-left: 3px solid var(--purple); background: var(--surface); border-radius: 0 12px 12px 0; color: var(--muted); font-size: 0.9rem; }
+    .article-body blockquote p { color: var(--muted); margin-bottom: 0.5rem; }
+    .article-body blockquote p:last-child { margin-bottom: 0; }
+    .article-body blockquote ul { color: var(--muted); font-size: 0.9rem; }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.75rem 0; }
+    .article-body th, .article-body td { border: 1px solid var(--border); padding: 0.35rem 0.5rem; text-align: left; }
+    .article-body th { background: var(--surface-strong); }
+    figure { margin: 1.5rem 0; }
+    figure img { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 14px; background: #fff; }
+    figcaption { margin-top: 0.6rem; color: var(--muted); font-size: 0.85rem; }
+    .subscribe { margin-top: 3rem; padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
+    .subscribe h3 { margin-bottom: 0.5rem; }
+    .subscribe p { color: var(--muted); font-size: 0.92rem; }
+    .subscribe form { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; }
+    .subscribe input[type="email"] { flex: 1 1 240px; min-height: 46px; padding: 0.6rem 0.9rem; border: 1px solid var(--border); border-radius: 9px; background: var(--surface-strong); color: var(--text); font: inherit; font-size: 0.92rem; }
+    .subscribe input[type="email"]:focus { outline: 2px solid var(--purple); outline-offset: 1px; }
+    .subscribe .note { width: 100%; margin: 0.25rem 0 0; font-size: 0.85rem; }
+    .related { margin-top: 3rem; }
+    .related h3 { margin-bottom: 1rem; }
+    .back-link { display: inline-block; margin: 1.5rem 0 0; color: var(--green); text-decoration: none; font-weight: 750; font-size: 0.9rem; }
+    .back-link:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+  </style>
+  <style>
+  /* ── 精读文章排版 v2（编辑级）── */
+  .article-body { max-width: 720px; font-size: 1.05rem; line-height: 1.85; }
+  .article-body h1 { font-size: clamp(1.85rem, 4.5vw, 2.5rem); line-height: 1.28; letter-spacing: -0.02em; margin: 0.6rem 0 0.4rem; }
+  .article-body .meta { margin: 0.9rem 0 0; }
+  .article-body h2 { font-size: 1.45rem; margin: 3rem 0 1.1rem; padding-top: 1.6rem; border-top: 1px solid var(--border); letter-spacing: -0.02em; line-height: 1.35; }
+  .article-body h3 { font-size: 1.18rem; margin: 2rem 0 0.75rem; line-height: 1.5; }
+  .article-body p { color: #dde1ea; margin-bottom: 1.05rem; font-size: 1.05rem; line-height: 1.85; }
+  .article-body p strong { color: var(--text); }
+  .article-body ul, .article-body ol { color: #dde1ea; margin: 0 0 1.1rem; padding-left: 1.35rem; line-height: 1.8; }
+  .article-body li { margin-bottom: 0.6rem; }
+  .article-body li strong { color: var(--text); }
+  .num-head { font-size: 1.14rem !important; line-height: 1.6 !important; margin: 1.9rem 0 0.6rem !important; }
+  .lead-in { margin-top: 1.6rem !important; }
+  .lead { font-size: 1.17rem !important; line-height: 1.75 !important; color: var(--text) !important; border-left: 3px solid var(--green); padding-left: 1.1rem; margin: 1.4rem 0 !important; }
+  .lead strong { color: var(--text); }
+  .source-meta { list-style: none; padding: 1.1rem 1.3rem !important; margin: 1.4rem 0 !important; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); font-size: 0.92rem; line-height: 1.7; }
+  .source-meta li { margin-bottom: 0.35rem; color: var(--muted); }
+  .source-meta li:last-child { margin-bottom: 0; }
+  .source-meta strong { color: var(--text); }
+  .fig-head { font-size: 1.02rem; margin: 2.25rem 0 0.8rem; color: var(--text); }
+  figure { margin: 0 0 1rem; }
+  figure img { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 14px; background: #fff; }
+  figcaption { margin-top: 0.65rem; color: var(--muted); font-size: 0.85rem; line-height: 1.65; }
+  .fig-note { font-size: 0.9rem; color: var(--muted); line-height: 1.7; }
+  .verdict { margin: 2.5rem 0; padding: 1.5rem 1.75rem; border: 1px solid rgba(72,214,176,0.35); border-radius: 16px; background: linear-gradient(135deg, rgba(72,214,176,0.07), rgba(139,124,255,0.05)); }
+  .verdict h2 { border-top: none; padding-top: 0; margin: 0 0 0.9rem; font-size: 1.25rem; }
+  .verdict p { margin-bottom: 0.9rem; }
+  .verdict p:last-child { margin-bottom: 0; }
+  .callout { font-size: 0.95rem; line-height: 1.7; }
+  .article-nav { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+  .article-nav a { color: var(--green); text-decoration: none; font-weight: 700; font-size: 0.92rem; line-height: 1.5; }
+  .article-nav a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+  .article-nav .next { text-align: right; }
+  .related-list { list-style: none; padding: 0 !important; margin: 0; }
+  .related-list li { margin-bottom: 0.7rem; }
+  .related-list a { color: var(--green); text-decoration: none; font-weight: 700; }
+  .related-list a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+  .related-list .r-meta { color: var(--muted); font-size: 0.85rem; margin-left: 0.5rem; }
+  .badge-short { display: inline-block; background: rgba(249,115,22,0.16); color: var(--orange); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.2rem 0.55rem; border-radius: 99px; margin-left: 0.5rem; vertical-align: 0.1rem; }
+  .group-title { font-size: 1.05rem; font-weight: 800; letter-spacing: -0.01em; margin: 2.25rem 0 1rem; color: var(--text); }
+  .group-title:first-of-type { margin-top: 0; }
+  @media (max-width: 760px) {
+    .article-body { font-size: 1rem; }
+    .article-body p { font-size: 1rem; line-height: 1.8; }
+    .article-body h1 { font-size: 1.7rem; }
+    .article-body h2 { font-size: 1.3rem; margin-top: 2.4rem; }
+    .verdict { padding: 1.25rem; }
+    .article-card { padding: 1.5rem; }
+    .article-nav { flex-direction: column; }
+    .article-nav .next { text-align: left; }
+  }
+</style>
+</head>
+<body>
+  <nav aria-label="Primary navigation">
+    <div class="container nav-inner">
+      <a class="wordmark" href="/">Bob<span>Pan</span></a>
+      <div class="nav-links">
+        <a href="/">首页</a>
+        <a href="/ai-reading/">精读</a>
+        <a href="/play-ai-school/">课程</a>
+        <a href="https://github.com/clawbobot" rel="me">GitHub</a>
+      </div>
+    </div>
+  </nav>
+  <main id="top">
+    <div class="container">
+      <a class="back-link" href="/ai-reading/">← AI 落地精读</a>
+<div class="article-body">
+      <p class="eyebrow">AI 落地精读 · 精读</p>
+      <h1>AI 改变了工作，现在轮到组织改变</h1>
+      <p class="meta"><span>机构：麦肯锡《McKinsey Quarterly》</span><span>作者：Alexis Krivkovich、Brooke Weddle、Holly Price、Vik Sohoni</span><span>原文发表：2026-10-05</span><span>精读发布：2026-12-04</span><span>约 9 分钟</span></p>
+      <p class="meta"><span>原文链接：<a href="https://www.mckinsey.com/capabilities/people-and-organization/our-insights/ai-is-changing-work-now-it-has-to-change-the-organization">www.mckinsey.com/capabilities/people-and-organization/our-insights/ai-is-changing-work-now-it-has-to-change-the-organization</a></span></p>
+      <div class="callout">
+        <p><strong>精读说明：</strong>本篇是对麦肯锡《McKinsey Quarterly》文章《AI is changing work. Now it has to change the organization》的精读——提炼核心结论、重绘关键图表，并给出对中国企业的借鉴与不同声音，不是全文翻译。本篇是 AI 落地精读专栏第 4 篇。与第 2 篇 Mollick《组织 AI 鸿沟》的分工：Mollick 给框架（多人 AI 的 2×2），这篇给落办法（四个转变、编排图、智能体任务工厂）。文中数据均出自原文；图 1 占比为示意分配（原文明确注明非实测值）。全文翻译暂不对外发布。</p>
+      </div>
+<h2 id="lede">原文一句话</h2>
+<p>麦肯锡四位合伙人回答一个问题：个人用 AI 的效率已经涨上来了，为什么公司的利润表没动？答案是：智能体松动了组织赖以成立的三大约束——人力容量、专业能力、协调——但组织本身还是按旧约束搭的；想拿到更大的价值，得把组织本身重想一遍。</p>
+<ul class="source-meta">
+<li><strong>标题</strong>：AI is changing work. Now it has to change the organization（《AI 改变了工作，现在轮到组织改变》）</li>
+<li><strong>作者</strong>：Alexis Krivkovich、Brooke Weddle、Holly Price、Vik Sohoni</li>
+<li><strong>机构与日期</strong>：麦肯锡《McKinsey Quarterly》，2026 年 10 月 5 日（PDF 仅标注 October 2026，确切日期经文章页核对）</li>
+<li><strong>原文</strong>：https://www.mckinsey.com/capabilities/people-and-organization/our-insights/ai-is-changing-work-now-it-has-to-change-the-organization</li>
+<li><strong>样本</strong>：麦肯锡 2026 年 AI 现状调查；700 多名高管与高级领导者的运营模式调研；AI 准备度面板调查 750 名英语员工（2026 年 2–4 月）</li>
+</ul>
+<h2 id="findings">核心结论</h2>
+<p class="num-head"><strong>1. 个人涨、公司不涨，差的是组织。</strong></p>
+<p>麦肯锡 2026 年 AI 现状调查里，80% 的受访者说 AI 提高了个人生产力，只有 37% 报告 AI 对息税前利润（EBIT）有正向影响，只有 6% 够得上"AI 高绩效者"。关键的分水岭在流程：高绩效者里近四分之三大幅重设计了工作流程，其他组织里只有四分之一做到了。同一调查还显示，50% 的受访者认为 AI 帮他们做出了更好的决策（麦肯锡《Leading Off》对该调查的介绍）——个人层面什么都有了，缺的是把个人收益变成企业价值的组织。</p>
+<p class="num-head"><strong>2. 智能体松动了组织的三大约束。</strong></p>
+<p>人力容量、专业能力、协调——一百多年来，组织设计的基本单元（任务、岗位、团队、管理层级）都建立在这三个约束上。AI 没有完全取消它们，但松动到足以让领导者问一个更重要的问题：有了 AI，公司能做到以前做不到的什么？大多数组织还没问这个问题，更别说回答。</p>
+<p class="num-head"><strong>3. 四个转变，缺一不可。</strong></p>
+<p>按成果组织工作、重建人才体系、让变化自我强化、明确变革权责——四个转变相互关联。很多转型只改其中一部分（只改人力、只改组织设计、只改变革管理），改了的部分会被没改的部分吃掉。四个转变的共同点是：都不只是"把 AI 装进现有组织"，而是按 AI 重新想组织。</p>
+<p class="num-head"><strong>4. 编排图替代组织结构图。</strong></p>
+<p>逻辑反过来：先定成果，再拼人和智能体。组织结构图回答"谁向谁汇报"，编排图回答"哪些人和智能体围绕一个成果组合、各自干什么、哪些交接还可以取消、人的判断落在哪"。一个产品开发部门的例子：8–10 人的传统小组变成了 4–6 人加智能体的混合团队。会议的用途也变了：智能体能追踪决策、待办与待关注事项，会议从例行传信息转向建立判断、承诺与信任。风险管控（智能体的自主度、权限、监督、升级）要嵌进工作设计本身，而不是事后追加。</p>
+<p class="num-head"><strong>5. 信任是唯一贯穿三个阶段的价值预测因素。</strong></p>
+<p>准备度调查里，70% 的受访者说个人已为 AI 做好准备，只有 27% 的领导者认为组织已做好变革准备；只有 11% 的组织到达了"再造"阶段（重想工作方式与价值创造）。而信任——相信组织会在 AI 改变工作时支持员工——在 AI 成熟的每一个阶段都与更大的企业价值相关，是唯一贯穿三个阶段的因素。</p>
+<h2 id="figures">关键图表</h2>
+<h3 class="fig-head">图 1：AI 释放的产能有四种去向（原文图 1）</h3>
+<figure><img src="figures/fig1-dividend.svg" alt="图 1 AI 释放的产能有四种去向" loading="lazy"><figcaption>图 1：AI 释放的产能有四种去向（原文图 1）</figcaption></figure>
+<p class="fig-note">解读：AI 把客服代表约 40% 的现有产能释放出来，但释放不等于变现，去向得主动选。四个选项是四种战略选择：照旧但减人、多做同样的事、转向高价值工作、重组任务再造岗位。最容易抄的是第一个，最难的是第四个——它要求把岗位本身重组（核心服务 30%、客户互动 40%、知识与持续改进 30%）。斯坦福经济学家 Erik Brynjolfsson 的提醒是：只盯着减员，会错过更大的机会——围绕人机新能力重组、重组工作。</p>
+<h3 class="fig-head">图 2：个人准备好了，组织没有（原文图 2）</h3>
+<figure><img src="figures/fig2-readiness-gap.svg" alt="图 2 个人准备好了，组织没有" loading="lazy"><figcaption>图 2：个人准备好了，组织没有（原文图 2）</figcaption></figure>
+<p class="fig-note">解读：个人与组织之间差 43 个百分点。员工拥抱 AI 不等于相信组织能管好后果——这正是信任成为核心的原因。11% 这个数字也说明，"再造"不是大多数组织的现状，而是少数派的前沿。</p>
+<h3 class="fig-head">图 3：信任是唯一贯穿三个阶段的价值预测因素（原文图 3）</h3>
+<figure><img src="figures/fig3-trust-horizons.svg" alt="图 3 信任是唯一贯穿三个阶段的价值预测因素" loading="lazy"><figcaption>图 3：信任是唯一贯穿三个阶段的价值预测因素（原文图 3）</figcaption></figure>
+<p class="fig-note">解读：阶段 1 的组织动作很轻（给通用工具），到阶段 2 就要动路线图、权责与资源分配，阶段 3 要重想价值创造本身；个人那一侧则从"改工作方式"一路走到"行为转变在全组织落地"。信任是地基，贯穿始终。样本是可归入三阶段的 582 名领导者（赋能 267 人、自动化 252 人、再造 63 人）。</p>
+<h2 id="lessons">对中国企业的借鉴</h2>
+<p class="lead-in"><strong>1. 先算红利去向，再发工具。</strong> 80/37/6 的教训是：发工具不等于拿价值。每个团队先写清楚释放的产能去哪——多产出、换工作、减负、降成本，四选一写下来；不写清楚就推，省下的时间会被协调会和汇报吃掉。</p>
+<p class="lead-in"><strong>2. 画编排图，不画组织结构图。</strong> 按成果拼人和智能体：先定成果，再定谁干、智能体干什么、哪些交接可以取消、人的判断落在哪。产品小组 8–10 人变 4–6 人加智能体的例子可以直接抄，抄的时候连同"哪些交接消失了"一起抄。</p>
+<p class="lead-in"><strong>3. 协调岗是第一个该被重想的。</strong> 过去 5 年，协调岗（以推动决策为主的内部岗位，如项目管理）的增速是 1.5–2.0 倍于一线岗。中国企业里项目经理、PMO、各种对齐会膨胀得更快——智能体先替掉的是"传话"而不是"干活"，先从这里下手，收益最明显。</p>
+<p class="lead-in"><strong>4. 学徒制要重建，不要只保编制。</strong> 智能体吃掉初级工作，年轻人就失去了练判断的阶梯。金融机构的做法值得抄：从泛泛培训转向基于角色的学习、同伴辅导、管理者专项发展、在真实工作中反复搭建与展示解决方案，学习嵌进工作本身，而不是另搞一套培训。</p>
+<p class="lead-in"><strong>5. 信任要靠做出来的承诺。</strong> 一家全球生命科学公司的原则值得抄：AI 可以支持工作，但不应取代人的创造力、专业、自主、能动与监督，员工对 AI 辅助的工作负责。原则要在难抉择时还守得住，否则就是墙上的字。</p>
+<p class="lead-in"><strong>6. 设一个能调动钱和人的"任务工厂"，不要只设一个 AI 小组。</strong> 麦肯锡说的"智能体任务工厂"要害是权责：负责人能调动资金和稀缺人才、能定战略投资、能裁决跨部门冲突；每个使命结束要沉淀可复用资产（智能体、组件、管控、决策），下一个使命才越跑越快。没有权责的工厂，只是一个换了名字的试点生产线。</p>
+<h2 id="debate">不同声音</h2>
+<p><strong>正方：证据链是扎实的。</strong> 三组独立调查互相印证（现状调查 80/37/6、700 多名高管的运营模式调研、750 人的准备度面板）；案例具体（产品小组、人才市场、金融机构、生命科学原则）；四个转变都有可操作的"进展标志"清单，不是只有方向没有抓手。</p>
+<p><strong>反方：样本与口径有三处硬伤。</strong></p>
+<ul>
+<li><strong>样本偏差</strong>：准备度面板是 750 名英语员工，非全球样本；"高绩效者" 6% 的定义来自麦肯锡自己的调查口径，不同机构的"高绩效"未必可比。</li>
+<li><strong>相关不是因果</strong>：信任与企业价值的关系来自回归模型，是相关不是因果——可能是信任带来了价值，也可能是有价值的公司更容易赢得信任。</li>
+<li><strong>外部对照偏冷</strong>：Gartner 预测，到 2027 年底 40% 以上的智能体项目将被取消（成本不清、价值不明、管控弱）；安永的 CEO 调查发现，只有 16% 的 CEO 对衡量 AI 投资回报有很强信心。组织重想的前提是先能量化价值，否则"再造"很容易变成口号。</li>
+</ul>
+<p><strong>争议点一："再造"是不是只有大公司玩得起？</strong> 11% 这个数字本身说明门槛高。任务工厂要配齐业务、技术、产品、设计、数据、风险、合规、网络安全、法务、变革、HR——中小企业凑不齐这套班子，该从哪一步起手，文章没给答案。</p>
+<p><strong>争议点二：中层去哪了？</strong> 文章说中层管理可能不再是默认的职业目的地，但没说中层本身怎么安置。协调岗被智能体替代后，那批人是转判断岗、转客户岗，还是直接消失，决定了变革的阻力大小——而这正是中国企业里最敏感的一层。</p>
+<p><strong>争议点三：编排图会不会变成新的官僚？</strong> 组织结构图至少人人看得懂；编排图要标"谁和智能体一起干、哪些交接取消、判断落在哪"，画起来复杂、维护成本高，画完没人更新就成了另一张墙上的图。</p>
+<section class="verdict"><h2 id="verdict">Bob 的判断</h2>
+<p>这篇最值得抄的不是四个转变的清单，而是一个顺序：先定"有了 AI，公司能做到以前做不到的什么"，再画编排图，再改人才体系，最后才谈任务工厂。顺序反了——先建任务工厂、再想使命——就会变成又一个试点生产线。</p>
+<p>中国企业抄这篇要先过三道关。第一道是红利去向：释放的产能必须先算清楚去哪，多产出、换工作、减负、降成本，四选一写下来贴在墙上；不写，省下的时间一定会被协调会和汇报吃掉。第二道是中层：协调岗是中国企业里膨胀最快的一层，智能体先替掉的是传话，但传话的人不会自己消失——要给他们一条去判断岗、客户岗的路，不然抵制会比文章里写的更硬。第三道是信任：信任不是培训能解决的，是员工看领导怎么做——裁员时怎么讲、犯错时谁担责、承诺的人还在不在。文章里信任贯穿三个阶段不是修辞，是因为前两道关过不过，全看员工信不信。</p>
+<p>还有一点文章没展开：中国企业的组织变革往往卡在 HR 的职级、薪酬与考核制度上。编排图可以画，但岗位、职级、奖金不跟着改，图就是一张画。真要抄，HR 必须坐在任务工厂的第一张桌子旁，而不是等试点成功了再来"配套"。</p>
+</section><h2 id="source">原文链接与延伸阅读</h2>
+<ul>
+<li>原文（英文）：麦肯锡《McKinsey Quarterly》，《AI is changing work. Now it has to change the organization》，2026-10-05，https://www.mckinsey.com/capabilities/people-and-organization/our-insights/ai-is-changing-work-now-it-has-to-change-the-organization</li>
+<li>原文 PDF：https://www.mckinsey.com/~/media/mckinsey/business%20functions/people%20and%20organization/our%20insights/ai%20is%20changing%20work%20now%20it%20has%20to%20change%20the%20organization/ai-is-changing-work-now-it-has-to-change-the-organization.pdf</li>
+<li>延伸阅读：麦肯锡《The state of AI in 2026: On the road to ROI》（80/37/6 的出处）；麦肯锡《From adoption to impact: Three horizons of AI transformation》（11% 与三阶段的出处）；麦肯锡《The key to AI value is hiding in plain sight: Your operating model》（700 多名高管调研的出处）；本专栏第 1 篇 Anthropic《Working with AI》精读；本专栏第 2 篇 Ethan Mollick《组织 AI 鸿沟》精读。</li>
+</ul>
+      <div class="article-nav"><a href="/ai-reading/state-of-ai-2026/">← 上一篇：企业人工智能的 ROI 算账时刻：快了，但没变</a><a class="next" href="/ai-reading/winning-enterprise-ai/">下一篇：赢得企业 AI 落地的公式：战略清晰度 + 落地应用 →</a></div>
+      <div class="related">
+        <h3>相关文章</h3>
+        <ul class="related-list">
+<li><a href="/ai-reading/working-with-ai/">与 AI 一起工作：AI 落地的分水岭不是技术，是组织</a><span class="r-meta">Anthropic 研究院 · 2026-11-23</span></li>
+<li><a href="/ai-reading/organizational-ai-gap/">组织 AI 鸿沟：个人快了 10–100 倍，组织却跟不上</a><span class="r-meta">One Useful Thing · 2026-11-30</span></li>
+<li><a href="/ai-reading/state-of-ai-2026/">企业人工智能的 ROI 算账时刻：快了，但没变</a><span class="r-meta">德勤 AI 研究院 · 2026-10-29</span></li>
+<li><a href="/ai-reading/winning-enterprise-ai/">赢得企业 AI 落地的公式：战略清晰度 + 落地应用</a><span class="r-meta">BCG · 2026-09-30</span></li>
+<li><a href="/ai-reading/demand-for-frontier-intelligence/">企业正在把用量转向大推理模型</a><span class="r-meta">OpenAI Economic Research · 2026-12-02</span></li>
+        </ul>
+      </div>
+    </div>
+    </div>
+  </main>
+  <section class="subscribe" id="subscribe">
+      <h3>订阅更新</h3>
+      <p>新精读发布时，RSS 会第一时间更新。填邮箱后会打开你的邮件客户端发送一封订阅请求。</p>
+      <p><a class="button" href="/ai-reading/feed.xml">RSS 订阅</a></p>
+      <form id="subscribe-form">
+        <input type="email" name="email" required placeholder="你的邮箱" aria-label="邮箱">
+        <button class="button primary" type="submit">邮件订阅</button>
+        <p class="note" id="subscribe-note"></p>
+      </form>
+    </section>
+    <script>
+      // 邮件订阅：最简单的可用方案（mailto），收件箱 jadetreer@gmail.com。
+      const SUBSCRIBE_EMAIL = "jadetreer@gmail.com";
+      const subForm = document.getElementById("subscribe-form");
+      const subNote = document.getElementById("subscribe-note");
+      subForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const email = subForm.email.value.trim();
+        if (!SUBSCRIBE_EMAIL) {
+          subNote.textContent = "邮件订阅即将开通，请先使用 RSS 订阅。";
+          return;
+        }
+        location.href = "mailto:" + SUBSCRIBE_EMAIL
+          + "?subject=" + encodeURIComponent("订阅 AI 落地精读")
+          + "&body=" + encodeURIComponent("请为以下邮箱订阅 AI 落地精读更新：" + email);
+        subNote.textContent = "正在打开邮件客户端，请发送这封订阅邮件完成订阅。";
+      });
+    </script>
+  <footer>
+    <div class="container footer-inner">
+      <span>Bob Pan / clawbobot</span>
+      <span>AI 落地精读 · 个人、非商业的软件开发者作品集。</span>
+    </div>
+  </footer>
+  <script data-goatcounter="https://bobot.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" width="100%" font-family="'Noto Sans CJK SC', sans-serif" role="img">
+<text x="360" y="32" font-size="17" fill="#26221c" font-weight="700" text-anchor="middle">多人 AI 的四种形态（2×2）</text>
+<text x="360" y="56" font-size="12.5" fill="#77776f" text-anchor="middle">横轴：组织变革程度（维持现有结构 → 颠覆组织形态）　纵轴：AI 的角色（参与者 → 基础设施）</text>
+<text x="245" y="88" font-size="14" fill="#26221c" font-weight="700" text-anchor="middle">维持现有结构</text>
+<text x="535" y="88" font-size="14" fill="#26221c" font-weight="700" text-anchor="middle">颠覆组织形态</text>
+<text transform="rotate(-90 86 200)" x="86" y="200" font-size="13" fill="#26221c" font-weight="700" text-anchor="middle">AI 作为参与者（实体）</text>
+<text transform="rotate(-90 86 412)" x="86" y="412" font-size="13" fill="#26221c" font-weight="700" text-anchor="middle">AI 作为共享基础设施（工具）</text>
+<rect x="110" y="100" width="270" height="200" rx="6" fill="#e9f1fb" stroke="#4e8fd0" stroke-width="1.5"/>
+<text x="245" y="140" font-size="15" fill="#2f6fb2" font-weight="700" text-anchor="middle">AI 队友</text>
+<text x="245" y="172" font-size="12.5" fill="#26221c" text-anchor="middle">AI 加入现有团队，成为一名成员</text>
+<text x="245" y="198" font-size="12.5" fill="#26221c" text-anchor="middle">例：Claude Tag 把 Claude 放进 Slack</text>
+<text x="245" y="224" font-size="12.5" fill="#26221c" text-anchor="middle">难点：不懂层级与人情世故</text>
+<text x="245" y="262" font-size="12" fill="#77776f" text-anchor="middle">最热闹的一格，实验室主攻方向</text>
+<rect x="400" y="100" width="270" height="200" rx="6" fill="#f9e9ed" stroke="#c45f7d" stroke-width="1.5"/>
+<text x="535" y="140" font-size="15" fill="#a84a63" font-weight="700" text-anchor="middle">黑灯与暮光工厂</text>
+<text x="535" y="172" font-size="12.5" fill="#26221c" text-anchor="middle">整块工作交给智能体团队</text>
+<text x="535" y="198" font-size="12.5" fill="#26221c" text-anchor="middle">暮光版：中途请人审批、补位、知会</text>
+<text x="535" y="224" font-size="12.5" fill="#26221c" text-anchor="middle">例：25,000 个智能体写 250 万行代码</text>
+<text x="535" y="262" font-size="12" fill="#77776f" text-anchor="middle">软件交付上跑得最远</text>
+<rect x="110" y="312" width="270" height="200" rx="6" fill="#fdeee3" stroke="#dd7a4d" stroke-width="1.5"/>
+<text x="245" y="352" font-size="15" fill="#b25a25" font-weight="700" text-anchor="middle">共享技能库</text>
+<text x="245" y="384" font-size="12.5" fill="#26221c" text-anchor="middle">做法写成技能，进中央库人人调用</text>
+<text x="245" y="410" font-size="12.5" fill="#26221c" text-anchor="middle">领导层、实验室、群众三件套缺一不可</text>
+<text x="245" y="436" font-size="12.5" fill="#26221c" text-anchor="middle">风险：模型越强，技能越像调味料</text>
+<text x="245" y="474" font-size="12" fill="#77776f" text-anchor="middle">眼下最可行的一格</text>
+<rect x="400" y="312" width="270" height="200" rx="6" fill="#edebe8" stroke="#77776f" stroke-width="1.5"/>
+<text x="535" y="352" font-size="15" fill="#55524c" font-weight="700" text-anchor="middle">组织操作系统</text>
+<text x="535" y="384" font-size="12.5" fill="#26221c" text-anchor="middle">AI 接管信息上下行、分工与流程</text>
+<text x="535" y="410" font-size="12.5" fill="#26221c" text-anchor="middle">无限管理幅度：不再受 5–6 人限制</text>
+<text x="535" y="436" font-size="12.5" fill="#26221c" text-anchor="middle">最有意思的一格，也最不了解</text>
+<text x="535" y="474" font-size="12" fill="#77776f" text-anchor="middle">管理层的工作被它吸收</text>
+<text x="360" y="548" font-size="11.5" fill="#77776f" text-anchor="middle">框架来源：Ethan Mollick 与 Lilach Mollick，《The Organizational AI Gap》</text>
+<text x="360" y="570" font-size="11.5" fill="#77776f" text-anchor="middle">2026-11-30 · 按原文文字描述重绘，非原文截图</text>
+</svg>

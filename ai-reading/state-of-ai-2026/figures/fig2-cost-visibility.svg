@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="100%" font-family="'Noto Sans CJK SC', sans-serif" role="img">
+<text x="360" y="30" font-size="17" fill="#26221c" font-weight="700" text-anchor="middle">账单看得见，成本看不清：71% 跟踪总账单，仅 44% 知道单位成本</text>
+<text x="8.0" y="76.0" font-size="12.5" fill="#26221c" text-anchor="start">跟踪总账单（推理与 API 支出）</text>
+<rect x="180.0" y="60.0" width="397.6" height="20" rx="2.5" fill="#0e8a7b"/>
+<text x="587.6" y="76.0" font-size="14" fill="#26221c" text-anchor="start" font-weight="700">71%</text>
+<text x="8.0" y="122.0" font-size="12.5" fill="#26221c" text-anchor="start">跟踪 token 总用量</text>
+<rect x="180.0" y="106.0" width="285.6" height="20" rx="2.5" fill="#2fa36b"/>
+<text x="475.6" y="122.0" font-size="14" fill="#26221c" text-anchor="start" font-weight="700">51%</text>
+<text x="8.0" y="168.0" font-size="12.5" fill="#26221c" text-anchor="start">跟踪单位推理成本</text>
+<rect x="180.0" y="152.0" width="246.4" height="20" rx="2.5" fill="#dd7a4d"/>
+<text x="436.4" y="168.0" font-size="14" fill="#26221c" text-anchor="start" font-weight="700">44%</text>
+<text x="8.0" y="216.0" font-size="12.5" fill="#26221c" text-anchor="start" font-weight="700">能见度越往成本驱动层走越薄：总账单 → 用量层 → 单位成本层</text>
+<text x="8.0" y="246.0" font-size="12.5" fill="#26221c" text-anchor="start">86% 的公司预计下财年人工智能投入继续增加，其中 34% 预计增幅在 20% 以上</text>
+<text x="8.0" y="274.0" font-size="11.5" fill="#77776f" text-anchor="start">科技、媒体与电信行业跟踪总账单的比例最高（75%）；单位成本跟踪率约为消费行业的 1.6 倍</text>
+<text x="8.0" y="304.0" font-size="11.5" fill="#77776f">单位推理成本指每 token 或每次 API 调用的成本。问题：据你所知，贵公司目前是否跟踪以下指标？样本：全部受访者（N=3,500）。</text>
+</svg>
