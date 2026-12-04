@@ -1,661 +1,237 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Bob Pan — 软件开发者，开源工具作者，互动游戏创作者，Anthropic 学院中文课程创建者。">
-  <meta name="author" content="Bob Pan">
-  <meta name="theme-color" content="#090a0f">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://bobot.is-a.dev/">
-  <link rel="icon" type="image/png" href="/assets/favicon.png">
-  <link rel="apple-touch-icon" href="/assets/favicon.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <meta property="og:title" content="Bob Pan | Software Developer">
-  <meta property="og:description" content="Interactive games, open-source AI tools, and the Anthropic 学院 Chinese course platform.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://bobot.is-a.dev/">
-  <meta property="og:image" content="https://bobot.is-a.dev/assets/social-card.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Bob Pan | Software Developer">
-  <meta name="twitter:description" content="Interactive games, open-source AI tools, and the Anthropic 学院 Chinese course platform.">
-  <meta name="twitter:image" content="https://bobot.is-a.dev/assets/social-card.jpg">
-  <title>Bob Pan | Software Developer</title>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Bob Pan","alternateName":"clawbobot","url":"https://bobot.is-a.dev/","sameAs":["https://github.com/clawbobot"],"knowsAbout":["AI developer tools","Python","Agent systems","Model Context Protocol","interactive games","bilingual developer experience"]}</script>
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #090a0f;
-      --surface: #11131b;
-      --surface-strong: #171a25;
-      --border: #292d3d;
-      --text: #f1f3f8;
-      --muted: #a0a7b8;
-      --purple: #8b7cff;
-      --green: #48d6b0;
-      --orange: #f97316;
-      --max-width: 1080px;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; background: radial-gradient(circle at 80% 0%, rgba(72,214,176,0.08), transparent 30rem), radial-gradient(circle at 10% 5%, rgba(139,124,255,0.14), transparent 34rem), var(--bg); color: var(--text); font-family: Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height: 1.65; }
-    a { color: inherit; }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="企业内部的人，怎么用 AI 做转型。每周一期深度精读，前沿每周 2–3 期，每周一期速览。">
+<meta name="author" content="Bob Pan">
+<meta name="theme-color" content="#090a0f">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://bobot.is-a.dev/">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/favicon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:title" content="企业 AI 转型简报 | Bob Pan">
+<meta property="og:description" content="企业内部的人，怎么用 AI 做转型。权威机构和大厂的一手 AI 落地内容，翻成中文、讲清对中国企业怎么用。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bobot.is-a.dev/">
+<meta property="og:image" content="https://bobot.is-a.dev/assets/social-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="企业 AI 转型简报 | Bob Pan">
+<meta name="twitter:description" content="企业内部的人，怎么用 AI 做转型。权威机构和大厂的一手 AI 落地内容，翻成中文、讲清对中国企业怎么用。">
+<meta name="twitter:image" content="https://bobot.is-a.dev/assets/social-card.jpg">
+<title>企业 AI 转型简报 | Bob Pan</title>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Bob Pan","alternateName":"clawbobot","url":"https://bobot.is-a.dev/","sameAs":["https://github.com/clawbobot"],"knowsAbout":["AI developer tools","Python","Agent systems","Model Context Protocol","interactive games","bilingual developer experience"]}</script>
+<style>
+  :root {
+    --bg: #090a0f; --surface: #11131b; --border: #292d3d;
+    --text: #f1f3f8; --muted: #a0a7b8;
+    --purple: #8b7cff; --green: #48d6b0; --red: #f87171;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text);
+    font-family: Inter, ui-sans-serif, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    line-height: 1.65; }
+  .serif { font-family: "Noto Serif CJK SC", "Songti SC", "SimSun", serif; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1200px; width: calc(100% - 32px); margin: 0 auto; }
 
-    /* ── Nav ── */
-    nav { position: sticky; top: 0; z-index: 10; border-bottom: 1px solid rgba(41,45,61,0.75); background: rgba(9,10,15,0.82); backdrop-filter: blur(18px); }
-    .nav-inner { width: min(calc(100% - 2.5rem), var(--max-width)); margin: 0 auto; min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
-    .wordmark { text-decoration: none; font-weight: 800; letter-spacing: -0.03em; }
-    .wordmark span { color: var(--green); }
-    .nav-links { display: flex; align-items: center; gap: 1.25rem; color: var(--muted); font-size: 0.9rem; }
-    .nav-links a { text-decoration: none; }
-    .nav-links a:hover, .nav-links a:focus-visible { color: var(--text); }
-    .language-toggle { min-width: 42px; padding: 0.35rem 0.6rem; border: 1px solid var(--border); border-radius: 7px; background: var(--surface); color: var(--text); font: inherit; font-weight: 750; cursor: pointer; }
-    .language-toggle:hover, .language-toggle:focus-visible { border-color: var(--green); }
+  nav { border-bottom: 1px solid var(--border); background: rgba(9,10,15,.92); }
+  .nav-inner { max-width: 1200px; width: calc(100% - 32px); margin: 0 auto; height: 64px; display: flex; align-items: center; justify-content: space-between; }
+  .wordmark { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+  .wordmark b { color: var(--green); }
+  .wordmark small { display: block; font-size: 11px; font-weight: 500; color: var(--muted); letter-spacing: .14em; }
+  .nav-links { display: flex; gap: 26px; color: var(--muted); font-size: 14px; align-items: center; }
+  .nav-links a { color: var(--muted); }
+  .nav-links a:hover { color: var(--text); }
+  .nav-links a.active { color: var(--text); font-weight: 700; }
+  .btn { display: inline-block; padding: 9px 18px; border-radius: 9px; background: var(--purple); color: #fff !important; font-size: 14px; font-weight: 700; }
 
-    /* ── Layout ── */
-    main { overflow: hidden; }
-    .container { width: min(calc(100% - 2.5rem), var(--max-width)); margin: 0 auto; }
+  .personas { border-bottom: 1px solid var(--border); background: var(--surface); }
+  .personas-inner { max-width: 1200px; width: calc(100% - 32px); margin: 0 auto; display: flex; align-items: center; gap: 8px; padding: 13px 0; }
+  .role { padding: 7px 16px; border-radius: 99px; border: 1px solid var(--border); font-size: 13.5px; color: var(--muted); white-space: nowrap; }
+  .role.on { background: rgba(72,214,176,.14); border-color: var(--green); color: var(--green); font-weight: 700; }
+  .role:not(.on) { opacity: .55; }
 
-    /* ── Hero ── */
-    .hero { min-height: 72vh; display: grid; grid-template-columns: 1.25fr 0.75fr; align-items: center; gap: 4rem; padding: 7rem 0 5rem; }
-    .eyebrow { margin: 0 0 1.25rem; color: var(--green); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; }
-    h1, h2, h3, p { margin-top: 0; }
-    h1 { max-width: 760px; margin-bottom: 1.5rem; font-size: clamp(3rem,8vw,6.6rem); line-height: 0.98; letter-spacing: -0.065em; }
-    h1 span { background: linear-gradient(120deg, var(--purple), var(--green)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .hero-copy { max-width: 680px; margin-bottom: 2rem; color: var(--muted); font-size: clamp(1.05rem,2vw,1.22rem); }
-    .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
-    .button { display: inline-flex; align-items: center; min-height: 46px; padding: 0.65rem 1.15rem; border: 1px solid var(--border); border-radius: 9px; background: var(--surface); text-decoration: none; font-size: 0.92rem; font-weight: 750; transition: transform 160ms ease, border-color 160ms ease, background 160ms ease; }
-    .button.primary { border-color: transparent; background: var(--purple); color: #fff; }
-    .button:hover, .button:focus-visible { transform: translateY(-2px); border-color: var(--purple); background: var(--surface-strong); }
-    .button.primary:hover, .button.primary:focus-visible { background: #7567ef; }
+  /* ── Hero: one thing only ── */
+  .hero { padding: 64px 0 44px; max-width: 860px; }
+  .eyebrow { color: var(--green); font-size: 12px; font-weight: 800; letter-spacing: .16em; margin-bottom: 18px; }
+  .hero h1 { font-size: 48px; line-height: 1.22; letter-spacing: -0.01em; margin-bottom: 18px; }
+  .hero h1 em { font-style: normal; color: var(--purple); }
+  .hero .lede { color: var(--muted); font-size: 17.5px; margin-bottom: 22px; }
+  .hero-keys { display: flex; gap: 26px; font-size: 14px; color: var(--muted); margin-bottom: 28px; }
+  .hero-keys b { color: var(--text); }
+  .hero-keys .k { color: var(--green); font-weight: 800; margin-right: 6px; }
+  .verdict { border-left: 3px solid var(--purple); padding: 4px 0 4px 20px; margin-bottom: 26px; }
+  .verdict .tag { font-size: 11px; font-weight: 800; letter-spacing: .12em; color: var(--purple); }
+  .verdict p { font-size: 19px; line-height: 1.55; margin-top: 6px; }
+  .hero-cta { display: flex; gap: 22px; align-items: center; font-size: 15px; }
+  .hero-cta .go { color: var(--green); font-weight: 700; }
+  .hero-cta .go:hover { text-decoration: underline; }
+  .hero-cta .alt { color: var(--muted); }
+  .rec { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+  .rec b { color: var(--text); font-weight: 700; }
 
-    /* Terminal */
-    .terminal { border: 1px solid var(--border); border-radius: 18px; background: linear-gradient(145deg, rgba(23,26,37,0.96), rgba(13,15,22,0.96)); box-shadow: 0 30px 80px rgba(0,0,0,0.35); overflow: hidden; transform: rotate(1.5deg); }
-    .terminal-bar { padding: 0.8rem 1rem; border-bottom: 1px solid var(--border); color: var(--muted); font: 0.75rem ui-monospace,SFMono-Regular,Menlo,monospace; }
-    .terminal pre { margin: 0; padding: 1.6rem; overflow-x: auto; color: #cbd1df; font: 0.79rem/1.9 ui-monospace,SFMono-Regular,Menlo,monospace; }
-    .terminal .command { color: var(--green); }
-    .terminal .value { color: var(--purple); }
+  /* ── The rest is a list, not cards ── */
+  section { padding: 30px 0; border-top: 1px solid var(--border); }
+  .sec-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 8px; }
+  .sec-head h2 { font-size: 20px; letter-spacing: -0.01em; }
+  .sec-head .more { margin-left: auto; color: var(--green); font-size: 13.5px; font-weight: 700; }
+  .sec-head .more:hover { text-decoration: underline; }
+  a.row { display: flex; align-items: baseline; gap: 18px; padding: 15px 0; border-top: 1px solid var(--border); }
+  a.row:first-of-type { border-top: none; }
+  a.row:hover h3 { color: var(--green); }
+  .row .date { color: var(--green); font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .row h3 { font-size: 18px; line-height: 1.45; }
+  .row .why { color: var(--muted); font-size: 13.5px; margin-top: 2px; }
+  .row .src { margin-left: auto; color: var(--muted); font-size: 12.5px; white-space: nowrap; }
 
-    /* ── Section shared ── */
-    section { padding: 5rem 0; }
-    .section-heading { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 3rem; margin-bottom: 2.5rem; }
-    h2 { margin-bottom: 0; font-size: clamp(2rem,5vw,3.8rem); line-height: 1.05; letter-spacing: -0.045em; }
-    .section-heading p { margin-bottom: 0; color: var(--muted); }
+  /* ── Debate: one slim strip ── */
+  .debate-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+  .debate-strip .d { padding: 18px 22px; font-size: 14px; }
+  .debate-strip .d:first-child { background: rgba(72,214,176,.06); border-right: 1px solid var(--border); }
+  .debate-strip .d:last-child { background: rgba(248,113,113,.05); }
+  .debate-strip .k { font-size: 11px; font-weight: 800; letter-spacing: .1em; margin-bottom: 4px; }
+  .debate-strip .d:first-child .k { color: var(--green); }
+  .debate-strip .d:last-child .k { color: var(--red); }
+  .debate-strip p { color: var(--muted); }
+  .debate-strip p b { color: var(--text); }
 
-    /* Sub-label (shared by academy and projects) */
-    .sub-label { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 1.75rem 0 0.75rem; }
-    .sub-label:first-of-type { margin-top: 0; }
+  /* ── Bottom: one slim row ── */
+  .bottom-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  a.cell { display: block; border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; background: var(--surface); }
+  a.cell:hover { border-color: var(--green); }
+  .cell .t { font-size: 12px; font-weight: 800; letter-spacing: .1em; color: var(--muted); margin-bottom: 5px; }
+  .cell h4 { font-size: 15.5px; margin-bottom: 3px; }
+  .cell p { font-size: 12.5px; color: var(--muted); line-height: 1.55; }
+  .cell .go { color: var(--green); font-size: 12.5px; font-weight: 700; }
 
-    /* ── Academy banner ── */
-    .academy-banner { position: relative; overflow: hidden; border: 1px solid rgba(139,124,255,0.3); border-radius: 20px; background: linear-gradient(135deg, rgba(139,124,255,0.12) 0%, rgba(72,214,176,0.06) 100%); padding: 2.5rem; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2rem; }
-    .academy-banner::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 80% 50%, rgba(139,124,255,0.08), transparent 60%); pointer-events: none; }
-    .academy-badge { display: inline-flex; align-items: center; gap: 0.4rem; background: rgba(139,124,255,0.2); color: var(--purple); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.25rem 0.7rem; border-radius: 99px; margin-bottom: 1rem; }
-    .academy-banner h3 { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 0.5rem; }
-    .academy-banner p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.25rem; }
-    .academy-stats { display: flex; gap: 2rem; flex-wrap: wrap; }
-    .a-stat { text-align: center; }
-    .a-stat-num { font-size: 1.5rem; font-weight: 800; color: var(--purple); letter-spacing: -0.04em; display: block; }
-    .a-stat-label { font-size: 0.75rem; color: var(--muted); }
-    .academy-cta { flex-shrink: 0; text-align: center; }
-    .academy-cta .button.primary { font-size: 1rem; padding: 0.85rem 1.75rem; }
+  footer { border-top: 1px solid var(--border); padding: 26px 0 36px; color: var(--muted); font-size: 13px; }
+  footer .f-top { display: flex; justify-content: space-between; gap: 40px; margin-bottom: 18px; }
+  footer b { color: var(--text); }
+  .tucked { border-top: 1px dashed var(--border); padding-top: 16px; display: flex; gap: 26px; align-items: baseline; flex-wrap: wrap; }
+  .tucked a { font-size: 13px; }
+  .tucked a:hover { color: var(--text); }
 
-    /* ── Course grid ── */
-    .course-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.5rem; }
-    .course-card { display: flex; flex-direction: column; padding: 1.5rem; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); text-decoration: none; transition: border-color 200ms, background 200ms, transform 160ms; }
-    .course-card:hover { border-color: var(--purple); background: var(--surface-strong); transform: translateY(-2px); }
-    .c-icon { font-size: 1.75rem; margin-bottom: 0.85rem; }
-    .c-level { display: inline-flex; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.18rem 0.5rem; border-radius: 99px; margin-bottom: 0.6rem; }
-    .level-beginner { background: rgba(72,214,176,0.15); color: var(--green); }
-    .level-intermediate { background: rgba(139,124,255,0.15); color: var(--purple); }
-    .level-advanced { background: rgba(249,115,22,0.15); color: var(--orange); }
-    .course-card h3 { font-size: 1rem; font-weight: 750; letter-spacing: -0.02em; margin-bottom: 0.4rem; }
-    .course-card p { font-size: 0.85rem; color: var(--muted); flex: 1; margin-bottom: 1rem; line-height: 1.6; }
-    .course-footer { display: flex; align-items: center; justify-content: space-between; font-size: 0.75rem; color: var(--muted); margin-top: auto; }
-    .course-arrow { color: var(--green); font-size: 0.9rem; }
-
-    /* ── Projects ── */
-    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1rem; }
-    .project { display: flex; min-height: 240px; flex-direction: column; padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: rgba(17,19,27,0.86); text-decoration: none; transition: border-color 200ms, background 200ms, transform 160ms; }
-    .project:hover { border-color: var(--purple); background: var(--surface-strong); transform: translateY(-2px); }
-    .project.featured { grid-column: 1 / -1; min-height: auto; background: linear-gradient(145deg, rgba(139,124,255,0.14), transparent 52%), var(--surface); }
-    .project.featured:hover { border-color: var(--purple); }
-    .project-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
-    .tag { padding: 0.28rem 0.62rem; border: 1px solid var(--border); border-radius: 999px; color: var(--muted); font-size: 0.74rem; }
-    .project h3 { margin-bottom: 0.6rem; font-size: 1.3rem; letter-spacing: -0.025em; }
-    .project p { color: var(--muted); font-size: 0.92rem; flex: 1; }
-    .project-link { width: fit-content; margin-top: 1.25rem; color: var(--green); text-decoration: none; font-weight: 750; font-size: 0.9rem; }
-    .project:hover .project-link { text-decoration: underline; text-underline-offset: 0.25rem; }
-    .project-year { font-size: 0.78rem; color: var(--muted); padding: 0.28rem 0.62rem; border: 1px solid var(--border); border-radius: 999px; }
-
-    /* Game accent colours */
-    .project.game-moon  { border-color: rgba(72,214,176,0.2); }
-    .project.game-pack  { border-color: rgba(139,124,255,0.2); }
-    .project.game-rescue { border-color: rgba(249,115,22,0.2); }
-    .project.game-school { border-color: rgba(56,189,248,0.2); }
-    .project.game-moon:hover  { border-color: var(--green); }
-    .project.game-pack:hover  { border-color: var(--purple); }
-    .project.game-rescue:hover { border-color: var(--orange); }
-    .project.game-school:hover { border-color: #38bdf8; }
-
-    /* ── About ── */
-    .about { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-    .panel { padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
-    .panel h3 { margin-bottom: 0.75rem; }
-    .panel p, .panel li { color: var(--muted); font-size: 0.92rem; }
-    .panel ul { margin: 0; padding-left: 1.2rem; }
-    .contact-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
-
-    /* ── Footer ── */
-    footer { padding: 3rem 0 4rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
-    .footer-inner { display: flex; justify-content: space-between; gap: 1rem; }
-
-    /* ── Responsive ── */
-    @media (max-width: 760px) {
-      .nav-links a { display: none; }
-      .hero, .section-heading, .about { grid-template-columns: 1fr; }
-      .hero { min-height: auto; gap: 3rem; padding: 5rem 0 3rem; }
-      .terminal { transform: none; }
-      .project-grid, .course-grid { grid-template-columns: 1fr; }
-      .project.featured { grid-column: auto; }
-      .academy-banner { grid-template-columns: 1fr; }
-      .academy-cta { text-align: left; }
-      .footer-inner { flex-direction: column; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .button, .project, .course-card { transition: none; }
-    }
-  </style>
+  @media (max-width: 760px) {
+    .nav-inner { height: auto; flex-wrap: wrap; padding: 12px 0; gap: 10px; }
+    .nav-links { gap: 14px; flex-wrap: wrap; font-size: 13px; }
+    .personas-inner { flex-wrap: wrap; }
+    .hero { padding: 40px 0 32px; }
+    .hero h1 { font-size: 32px; }
+    .hero .lede { font-size: 16px; }
+    .hero-keys { flex-wrap: wrap; gap: 14px; }
+    .hero-cta { flex-wrap: wrap; gap: 10px; }
+    a.row { flex-wrap: wrap; gap: 6px; }
+    .row .src { margin-left: 0; }
+    .debate-strip { grid-template-columns: 1fr; }
+    .debate-strip .d:first-child { border-right: none; border-bottom: 1px solid var(--border); }
+    .bottom-row { grid-template-columns: 1fr; }
+    footer .f-top { flex-direction: column; gap: 8px; }
+  }
+</style>
 </head>
 <body>
-  <nav aria-label="Primary navigation">
-    <div class="container nav-inner">
-      <a class="wordmark" href="#top">Bob<span>Pan</span></a>
-      <div class="nav-links">
-        <a href="#games" data-i18n="navGames">Games</a>
-        <a href="#courses" data-i18n="navCourses">Courses</a>
-        <a href="/ai-reading/" data-i18n="navReading">Reading</a>
-        <a href="#about" data-i18n="navAbout">About</a>
-        <a href="#contact" data-i18n="navContact">Contact</a>
-        <a href="https://github.com/clawbobot" rel="me">GitHub</a>
-        <button class="language-toggle" type="button" aria-label="切换到中文" title="切换到中文">中</button>
-      </div>
+
+<nav>
+  <div class="nav-inner">
+    <a class="wordmark" href="/">企业 AI <b>转型简报</b><small>企业内部的人，怎么用 AI 做转型</small></a>
+    <div class="nav-links">
+      <a class="active" href="/ai-reading/">前沿速览</a><a href="/ai-reading/#articles">深度精读</a><a href="/ai-reading/">多方辩证</a><a href="/play-ai-school/">AI 学院</a><a href="/ai-reading/">播客</a>
+      <a class="btn" href="/ai-reading/#subscribe">订阅</a>
     </div>
-  </nav>
+  </div>
+</nav>
 
-  <main id="top">
-    <div class="container">
+<div class="personas">
+  <div class="personas-inner">
+    <span class="role">CEO</span>
+    <span class="role on">CTO</span>
+    <span class="role">AI 负责人</span>
+    <span class="role">AI 产品</span>
+    <span class="role">AI 工程 / 算法</span>
+  </div>
+</div>
 
-      <!-- ── Hero ── -->
-      <header class="hero">
-        <div>
-          <p class="eyebrow" data-i18n="heroEyebrow">Software Developer / Game & Tool Maker</p>
-          <h1 data-i18n-html="heroTitle">Hi, I'm <span>Bob Pan.</span></h1>
-          <p class="hero-copy" data-i18n="heroCopy">I build interactive games, open-source AI developer tools, and the Anthropic 学院 Chinese course platform.</p>
-          <div class="actions">
-            <a class="button primary" href="#games" data-i18n="viewGames">查看游戏</a>
-            <a class="button" href="/play-ai-school/" data-i18n="viewCourses">探索 AI 学院</a>
-            <a class="button" href="https://github.com/clawbobot" data-i18n="githubProfile">GitHub</a>
-          </div>
-        </div>
-        <aside class="terminal" aria-label="Developer profile summary">
-          <div class="terminal-bar">~/clawbobot/profile</div>
-          <pre><span class="command">$</span> whoami
-<span class="value">Bob Pan</span>, software developer
-
-<span class="command">$</span> focus --list
-Interactive games
-Open-source AI tools
-Agent, Skill & MCP workflows
-Anthropic 学院 course platform
-
-<span class="command">$</span> status
-Building in public</pre>
-        </aside>
-      </header>
-
-      <!-- ── Games / Projects ── -->
-      <section id="games">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow" data-i18n="gamesEyebrow">Games & Projects</p>
-            <h2 data-i18n="gamesTitle">Play. Compete. Share.</h2>
-          </div>
-          <p data-i18n="gamesIntro">Four complete games — spatial puzzles, strategy, and fast-paced action — all mobile-first, multiplayer-ready, and built to be shared.</p>
-        </div>
-
-        <!-- Games grid -->
-        <div class="project-grid">
-
-          <a class="project game-pack" href="/play-pack/">
-            <div class="project-meta">
-              <span class="project-year">2026</span>
-              <span class="tag" data-i18n="tagPuzzle">Puzzle</span>
-              <span class="tag" data-i18n="tagMultiplayer">Multiplayer</span>
-            </div>
-            <h3 data-i18n="packTitle">谁最能装？</h3>
-            <p data-i18n="packDesc">拖拽、旋转、塞满每一格，比比谁的空间感更强。发起挑战码，和朋友同台竞技。</p>
-            <span class="project-link" data-i18n="playNow">开始游戏 →</span>
-          </a>
-
-          <a class="project game-school" href="/play-school/">
-            <div class="project-meta">
-              <span class="project-year">2026</span>
-              <span class="tag" data-i18n="tagPuzzle">Puzzle</span>
-              <span class="tag" data-i18n="tagKids">亲子</span>
-            </div>
-            <h3 data-i18n="schoolTitle">书包装满它！</h3>
-            <p data-i18n="schoolDesc">帮孩子整理书包——课本、文具、午饭盒，全都得塞进去。三档难度，6 岁起可玩，支持联机 PK。</p>
-            <span class="project-link" data-i18n="playNow">开始游戏 →</span>
-          </a>
-
-          <a class="project game-rescue" href="/play-rescue/">
-            <div class="project-meta">
-              <span class="project-year">2026</span>
-              <span class="tag" data-i18n="tagAction">Action</span>
-              <span class="tag" data-i18n="tagMultiplayer">Multiplayer</span>
-            </div>
-            <h3 data-i18n="rescueTitle">谁最会救场？</h3>
-            <p data-i18n="rescueDesc">突发事件同时袭来，靠准确判断和最快反应力挽狂澜。生成专属挑战码，和朋友比比谁更能扛。</p>
-            <span class="project-link" data-i18n="playNow">开始游戏 →</span>
-          </a>
-
-          <a class="project game-moon" href="/play/">
-            <div class="project-meta">
-              <span class="project-year">2026</span>
-              <span class="tag" data-i18n="tagStrategy">Strategy</span>
-              <span class="tag" data-i18n="tagScience">Science</span>
-            </div>
-            <h3 data-i18n="moonTitle">月球能源危机</h3>
-            <p data-i18n="moonDesc">你是月球基地的能源调度员。面对层出不穷的突发事件，合理分配有限电力，维持氧气、通信与探测车的运转。</p>
-            <span class="project-link" data-i18n="playNow">开始游戏 →</span>
-          </a>
-
-        </div>
-
-        <!-- Open-source tools -->
-        <p class="sub-label" data-i18n="toolsLabel">🛠 Open Source</p>
-        <div class="project-grid">
-          <article class="project featured">
-            <div class="project-meta">
-              <span class="tag">Python</span>
-              <span class="tag">CLI</span>
-              <span class="tag">Open Source</span>
-              <span class="tag">AI Coding</span>
-            </div>
-            <h3>Code Puppy CN</h3>
-            <p data-i18n="codePuppyDesc">A bilingual terminal AI coding assistant optimized for Chinese developers. Adds Chinese and English interfaces, setup flows for common model providers, environment diagnostics, and support for Agent, Skill and MCP workflows.</p>
-            <a class="project-link" href="https://github.com/clawbobot/code-puppy-cn" data-i18n="readSource">Read the source and documentation</a>
-          </article>
-        </div>
-
-        <!-- Interactive exhibit -->
-        <p class="sub-label" data-i18n="museumLabel">🏛 互动展览</p>
-        <div class="project-grid">
-          <a class="project featured" href="/museum/">
-            <div class="project-meta">
-              <span class="project-year">2026</span>
-              <span class="tag" data-i18n="museumTagExhibit">互动展览</span>
-              <span class="tag" data-i18n="museumTagAI">生成式 AI</span>
-              <span class="tag" data-i18n="museumTagCn">中文</span>
-            </div>
-            <h3 data-i18n="museumTitle">生成式 AI 演进博物馆</h3>
-            <p data-i18n="museumDesc">从 Word2Vec 到 DeepSeek-R1，七个展厅讲清每一项技术为什么诞生、如何演进——不是罗列模型，而是一条环环相扣的因果长廊。每件展品可溯源至原始论文。</p>
-            <span class="project-link" data-i18n="museumEnter">进入博物馆 →</span>
-          </a>
-        </div>
-      </section>
-
-      <!-- ── Academy ── -->
-      <section id="courses">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow" data-i18n="coursesEyebrow">AI 学院</p>
-            <h2 data-i18n="coursesTitle">中文学习版</h2>
-          </div>
-          <p data-i18n="coursesIntro">6 门 Anthropic 官方课程 + 3 门 OpenAI Academy 课程，全中文讲解，94 节课，完全免费。</p>
-        </div>
-
-        <!-- Academy banner -->
-        <div class="academy-banner">
-          <div>
-            <div class="academy-badge">🎓 AI 学院 · 中文学习版</div>
-            <h3 data-i18n="academyTitle">掌握 AI，从基础到智能体</h3>
-            <p data-i18n="academyDesc">Claude 101、Claude Code、MCP、Agent Skills、Subagents，以及 OpenAI Academy 全套 AI 基础课程。进度自动保存，随时续学。</p>
-            <div class="academy-stats">
-              <div class="a-stat"><span class="a-stat-num">9</span><span class="a-stat-label" data-i18n="statCourses">门课程</span></div>
-              <div class="a-stat"><span class="a-stat-num">94</span><span class="a-stat-label" data-i18n="statLessons">节课</span></div>
-              <div class="a-stat"><span class="a-stat-num">33</span><span class="a-stat-label" data-i18n="statModules">个模块</span></div>
-            </div>
-          </div>
-          <div class="academy-cta">
-            <a class="button primary" href="/play-ai-school/" data-i18n="enterAcademy">进入学院 →</a>
-            <p style="font-size:0.78rem;color:var(--muted);margin-top:0.75rem;text-align:center" data-i18n="freeLabel">全部免费</p>
-          </div>
-        </div>
-
-        <!-- Course cards — Anthropic -->
-        <p class="sub-label" data-i18n="anthropicLabel">🔶 Anthropic 学院</p>
-        <div class="course-grid">
-          <a href="/play-ai-school/courses/claude101/" class="course-card">
-            <div class="c-icon">🚀</div>
-            <span class="c-level level-beginner" data-i18n="levelBeginner">入门</span>
-            <h3 data-i18n="c0Title">Claude 101</h3>
-            <p data-i18n="c0Desc">用 Claude 处理日常工作：写作、总结、头脑风暴、整理资料。零基础友好。</p>
-            <div class="course-footer">
-              <span data-i18n="c0Stats">5 模块 · 14 节</span>
-              <span class="course-arrow">→</span>
-            </div>
-          </a>
-          <a href="/play-ai-school/courses/claudecode/" class="course-card">
-            <div class="c-icon">💻</div>
-            <span class="c-level level-intermediate" data-i18n="levelIntermediate">进阶</span>
-            <h3 data-i18n="c1Title">Claude Code 101</h3>
-            <p data-i18n="c1Desc">在终端里用 AI 编程代理：读写代码、运行命令、定制工作流。</p>
-            <div class="course-footer">
-              <span data-i18n="c1Stats">5 模块 · 13 节</span>
-              <span class="course-arrow">→</span>
-            </div>
-          </a>
-          <a href="/play-ai-school/courses/mcpintro/" class="course-card">
-            <div class="c-icon">🔌</div>
-            <span class="c-level level-intermediate" data-i18n="levelIntermediate">进阶</span>
-            <h3 data-i18n="c2Title">MCP 入门</h3>
-            <p data-i18n="c2Desc">用 Python 从零构建 MCP 服务器与客户端，连接 Claude 与外部服务。</p>
-            <div class="course-footer">
-              <span data-i18n="c2Stats">4 模块 · 13 节</span>
-              <span class="course-arrow">→</span>
-            </div>
-          </a>
-          <a href="/play-ai-school/courses/mcpadv/" class="course-card">
-            <div class="c-icon">⚡</div>
-            <span class="c-level level-advanced" data-i18n="levelAdvanced">高级</span>
-            <h3 data-i18n="c3Title">MCP 进阶专题</h3>
-            <p data-i18n="c3Desc">生产级 MCP：采样 (sampling)、通知、Roots 与传输机制。</p>
-            <div class="course-footer">
-              <span data-i18n="c3Stats">4 模块 · 14 节</span>
-              <span class="course-arrow">→</span>
-            </div>
-          </a>
-          <a href="/play-ai-school/courses/skills/" class="course-card">
-            <div class="c-icon">🧩</div>
-            <span class="c-level level-intermediate" data-i18n="levelIntermediate">进阶</span>
-            <h3 data-i18n="c4Title">Agent Skills 入门</h3>
-            <p data-i18n="c4Desc">把任务的标准做法打包成可复用的 Skill，让 Claude 稳定专业地完成。</p>
-            <div class="course-footer">
-              <span data-i18n="c4Stats">3 模块 · 7 节</span>
-              <span class="course-arrow">→</span>
-            </div>
-          </a>
-          <a href="/play-ai-school/courses/subagents/" class="course-card">
-            <div class="c-icon">🤖</div>
-            <span class="c-level level-intermediate" data-i18n="levelIntermediate">进阶</span>
-            <h3 data-i18n="c5Title">Subagents 入门</h3>
-            <p data-i18n="c5Desc">用子代理拆分与委派任务，保持主上下文干净。</p>
-            <div class="course-footer">
-              <span data-i18n="c5Stats">3 模块 · 6 节</span>
-              <span class="course-arrow">→</span>
-            </div>
-          </a>
-        </div>
-
-        <!-- Course cards — OpenAI -->
-        <p class="sub-label" data-i18n="openaiLabel">🟢 OpenAI Academy</p>
-        <div class="course-grid">
-          <a href="/play-ai-school/courses/oai-foundations/" class="course-card">
-            <div class="c-icon">🧠</div>
-            <span class="c-level level-beginner" data-i18n="levelBeginner">入门</span>
-            <h3 data-i18n="c6Title">AI 基础</h3>
-            <p data-i18n="c6Desc">搞懂生成式 AI 到底是什么、怎么工作，建立可靠的心智模型。</p>
-            <div class="course-footer">
-              <span data-i18n="c6Stats">4 模块 · 9 节</span>
-              <span class="course-arrow">→</span>
-            </div>
-          </a>
-          <a href="/play-ai-school/courses/oai-applied/" class="course-card">
-            <div class="c-icon">🛠️</div>
-            <span class="c-level level-intermediate" data-i18n="levelIntermediate">进阶</span>
-            <h3 data-i18n="c7Title">应用 AI 基础</h3>
-            <p data-i18n="c7Desc">把 AI 真正用进日常工作：找到高价值场景，养成可靠习惯。</p>
-            <div class="course-footer">
-              <span data-i18n="c7Stats">4 模块 · 9 节</span>
-              <span class="course-arrow">→</span>
-            </div>
-          </a>
-          <a href="/play-ai-school/courses/oai-agents/" class="course-card">
-            <div class="c-icon">⚙️</div>
-            <span class="c-level level-advanced" data-i18n="levelAdvanced">高级</span>
-            <h3 data-i18n="c8Title">Agents 与工作流</h3>
-            <p data-i18n="c8Desc">让 AI 不止于回答，而是自己分步完成任务、自动化你的工作流。</p>
-            <div class="course-footer">
-              <span data-i18n="c8Stats">4 模块 · 9 节</span>
-              <span class="course-arrow">→</span>
-            </div>
-          </a>
-        </div>
-      </section>
-
-      <!-- ── AI 落地精读 ── -->
-      <section id="reading">
-        <div class="academy-banner">
-          <div>
-            <div class="academy-badge">📖 AI 落地精读</div>
-            <h3 data-i18n="readingTitle">权威机构的 AI 落地内容，翻成中文精读</h3>
-            <p data-i18n="readingDesc">给企业 CTO 与 AI 负责人：核心结论、按原文数据重绘的图表、对中国企业的借鉴与不同声音。</p>
-          </div>
-          <div class="academy-cta">
-            <a class="button primary" href="/ai-reading/" data-i18n="enterReading">读精读 →</a>
-          </div>
-        </div>
-      </section>
-
-      <!-- ── About ── -->
-      <section id="about">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow" data-i18n="aboutEyebrow">About</p>
-            <h2 data-i18n="aboutTitle">Useful software, clearly explained.</h2>
-          </div>
-          <p data-i18n="aboutCopy">I make things that are easy to pick up and fun to share — games, tools, and learning resources, all built in public.</p>
-        </div>
-
-        <div class="about">
-          <div class="panel">
-            <h3 data-i18n="workWithTitle">What I work with</h3>
-            <ul>
-              <li data-i18n="skillGames">Interactive browser games (HTML / CSS / JS / React)</li>
-              <li data-i18n="skillPython">Python and terminal applications</li>
-              <li data-i18n="skillAgents">Agent, Skill and MCP integrations</li>
-              <li data-i18n="skillModels">Model provider setup and diagnostics</li>
-              <li data-i18n="skillCourses">Chinese AI developer education</li>
-            </ul>
-          </div>
-          <div class="panel" id="contact">
-            <h3 data-i18n="contactTitle">Contact and feedback</h3>
-            <p data-i18n="contactCopy">Follow the work on GitHub, open a technical discussion, or send focused feedback about this site.</p>
-            <div class="contact-actions">
-              <a class="button primary" href="https://github.com/clawbobot" data-i18n="followGithub">Follow on GitHub</a>
-              <a class="button" href="https://github.com/clawbobot/clawbobot.github.io/issues/new?template=portfolio-feedback.yml" data-i18n="sendFeedback">Send feedback</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
+<div class="wrap">
+  <div class="hero">
+    <div class="eyebrow">2026 年 12 月 5 日 星期六 · 本期头条</div>
+    <h1 class="serif">微软把<em>个人智能体</em>发给了全公司员工</h1>
+    <p class="lede">不是发一个工具，是发一个「同事」：每个智能体有独立身份、具名发起人、从零权限起步。这是大厂第一次公开讲清内部推广的完整打法。</p>
+    <div class="hero-keys">
+      <span><span class="k">01</span><b>三档分工</b></span>
+      <span><span class="k">02</span><b>独立身份</b></span>
+      <span><span class="k">03</span><b>最小权限</b></span>
     </div>
-  </main>
+    <div class="verdict">
+      <span class="tag">BOB 的判断</span>
+      <p class="serif">内部推广的关键不在发工具，在给智能体「上户口」。</p>
+    </div>
+    <div class="hero-cta">
+      <a class="go" href="/ai-reading/">读微软精读全文 →</a>
+      <span class="alt">微软 Inside Track，2026-11-19 · 全文精读即将发布</span>
+    </div>
+    <div class="rec"><b>推荐阅读</b>：CEO · CTO · AI 负责人</div>
+  </div>
+
+  <section>
+    <div class="sec-head"><h2 class="serif">本期其他</h2><a class="more" href="/ai-reading/">全部前沿 →</a></div>
+    <a class="row" href="/ai-reading/demand-for-frontier-intelligence/">
+      <span class="date">12-02</span>
+      <div><h3 class="serif">企业正在把用量转向大推理模型</h3><div class="why">企业正在把用量转向大推理模型：7 个月涨 3.5 倍，技术岗最先行。明年的模型采购和预算别按“人均用量”平均分——先给技术部门和研究岗位配足大推理模型的额度，他们是需求的先行指标。</div></div>
+      <span class="src">OpenAI Economic Research · 短篇</span>
+    </a>
+    <a class="row" href="/ai-reading/organizational-ai-gap/">
+      <span class="date">11-30</span>
+      <div><h3 class="serif">组织 AI 鸿沟：个人快了 10–100 倍，组织却跟不上</h3><div class="why">个人效率涨 10–100 倍、组织却内耗：2×2 框架回答怎么把少数人的 AI 红利变成全公司的组织能力。最值得跟进的是共享技能库——眼下就能做、成本最低的多人 AI；别只报“发了多少账号”，要报“多少流程变成了多人 AI”。</div></div>
+      <span class="src">One Useful Thing · 精读</span>
+    </a>
+    <a class="row" href="/ai-reading/working-with-ai/">
+      <span class="date">11-23</span>
+      <div><h3 class="serif">与 AI 一起工作：AI 落地的分水岭不是技术，是组织</h3><div class="why">58 家企业客户、66 场访谈：AI 价值主要来自产出增加；价值最高的用法都伴随着组织重组。最值得抄的是“追着瓶颈走”——AI 每推进一步，瓶颈就换一个地方；别把员工搭了多少应用当政绩。</div></div>
+      <span class="src">Anthropic 研究院 · 精读</span>
+    </a>
+    <a class="row" href="/ai-reading/state-of-ai-2026/">
+      <span class="date">10-29</span>
+      <div><h3 class="serif">企业人工智能的 ROI 算账时刻：快了，但没变</h3><div class="why">81% 的企业决策更快了，只有 25% 在深度转型——ROI 正在分化，卡在工作重组与问责治理。最值得抄的是两套纪律：算账要算到 token，改岗位必须同时改决策权。</div></div>
+      <span class="src">德勤 AI 研究院 · 精读</span>
+    </a>
+    <a class="row" href="/ai-reading/ai-changing-work/">
+      <span class="date">10-05</span>
+      <div><h3 class="serif">AI 改变了工作，现在轮到组织改变</h3><div class="why">个人生产力涨了、利润表没动：智能体松动了组织的三约束，四个转变把组织本身重想一遍。抄之前先定顺序：先定“有了 AI，公司能做到以前做不到的什么”，再画编排图，最后才谈任务工厂。</div></div>
+      <span class="src">麦肯锡《McKinsey Quarterly》 · 精读</span>
+    </a>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2 class="serif">今天的争论</h2><a class="more" href="/ai-reading/">看正反两边 →</a></div>
+    <div class="debate-strip">
+      <div class="d"><div class="k">正方 · 该有身份</div><p><b>身份一立，权限、审计都有了锚点</b>——微软把智能体当「直接下属」来管。</p></div>
+      <div class="d"><div class="k">反方 · 身份会失控</div><p><b>一个员工一个身份，系统先被冲垮</b>——身份量是推广前必须先建模的难题。</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="bottom-row">
+      <a class="cell" href="/play-ai-school/"><div class="t">AI 学院</div><h4 class="serif">官方课程，全中文讲解</h4><p>6 门 Anthropic + 3 门 OpenAI 课程，94 节，免费。</p><span class="go">去上课 →</span></a>
+      <a class="cell" href="/ai-reading/"><div class="t">播客</div><h4 class="serif">《AI 落地一线》</h4><p>双人对谈，林晓 × 陈默。每周聊一个 AI 落地话题。</p><span class="go">去看看 →</span></a>
+      <a class="cell" href="/ai-reading/"><div class="t">每周速览</div><h4 class="serif">一周的事，一页看完</h4><p>每周 1 期，网站 + 订阅号，不配音频。</p><span class="go">看速览 →</span></a>
+      <a class="cell" href="/ai-reading/#subscribe"><div class="t">订阅</div><h4 class="serif">每周一期精读</h4><p>前沿每周 2–3 期。只发干货，不发标题党。</p><span class="go">订阅 →</span></a>
+    </div>
+  </section>
 
   <footer>
-    <div class="container footer-inner">
-      <span>Bob Pan / clawbobot</span>
-      <span data-i18n="footerCopy">Personal, non-commercial software development portfolio.</span>
+    <div class="f-top">
+      <div><b>企业 AI 转型简报</b> · 企业内部的人，怎么用 AI 做转型<br>每周 1 篇精读 · 前沿 2–3 期 · 速览 1 期</div>
+      <div>Bob Pan · 沃尔玛中国 · 企业 AI 协同<br>bobot.is-a.dev</div>
+    </div>
+    <div class="tucked">
+      <a href="https://github.com/clawbobot?tab=repositories">游戏与项目</a><a href="https://github.com/clawbobot/code-puppy-cn">Code Puppy CN（开源 AI 编程助手）</a><a href="/museum/">互动展览</a><a href="https://github.com/clawbobot">关于我</a>
     </div>
   </footer>
-
-  <script>
-    const translations = {
-      en: {
-        navGames: "Games", navCourses: "Courses", navReading: "Reading", navAbout: "About", navContact: "Contact",
-        readingTitle: "Authoritative AI adoption research, translated into Chinese close readings",
-        readingDesc: "For enterprise CTOs and AI leaders: key findings, charts redrawn from the original data, lessons for Chinese enterprises, and dissenting views.",
-        enterReading: "Read the column →",
-        heroEyebrow: "Software Developer / Game & Tool Maker",
-        heroTitle: "Hi, I'm <span>Bob Pan.</span>",
-        heroCopy: "I build interactive games, open-source AI developer tools, and the Anthropic 学院 Chinese course platform.",
-        viewGames: "Play the games", viewCourses: "Explore AI Academy", githubProfile: "GitHub",
-
-        gamesEyebrow: "Games & Projects",
-        gamesTitle: "Play. Compete. Share.",
-        gamesIntro: "Four complete games — spatial puzzles, strategy, and fast-paced action — all mobile-first, multiplayer-ready, and built to be shared.",
-
-        tagPuzzle: "Puzzle", tagMultiplayer: "Multiplayer", tagKids: "Family",
-        tagAction: "Action", tagStrategy: "Strategy", tagScience: "Science",
-        playNow: "Play now →",
-
-        packTitle: "Can It Fit?",
-        packDesc: "Drag, rotate, and pack every last item into the box. Challenge a friend with a shareable code and see who packs best.",
-        schoolTitle: "Fill the Backpack!",
-        schoolDesc: "Pack the school bag — textbooks, pencils, lunchbox, all of it. Three difficulty tiers, playable from age 6, with multiplayer PK.",
-        rescueTitle: "Who Can Rescue Best?",
-        rescueDesc: "Multiple emergencies at once. React fast, make the right call, and save the day. Share your score code and challenge a friend.",
-        moonTitle: "Moon Energy Crisis",
-        moonDesc: "You're the power dispatcher on a lunar base. Allocate scarce electricity across oxygen, comms, and rovers while emergencies pile up.",
-
-        toolsLabel: "🛠 Open Source",
-        codePuppyDesc: "A bilingual terminal AI coding assistant optimized for Chinese developers. Adds Chinese and English interfaces, setup flows for common model providers, environment diagnostics, and support for Agent, Skill and MCP workflows.",
-        readSource: "Read the source and documentation",
-
-        museumLabel: "🏛 Interactive Exhibit",
-        museumTagExhibit: "Interactive", museumTagAI: "Generative AI", museumTagCn: "Chinese",
-        museumTitle: "Museum of Generative AI",
-        museumDesc: "From Word2Vec to DeepSeek-R1 — seven halls tracing why each breakthrough happened and how it led to the next. Not a list of models, but one connected chain of cause and effect. Every exhibit traces back to its original paper.",
-        museumEnter: "Enter the museum →",
-
-        coursesEyebrow: "AI Academy", coursesTitle: "Chinese Edition",
-        coursesIntro: "6 Anthropic official courses + 3 OpenAI Academy courses, all in Chinese, 94 lessons, completely free.",
-        academyTitle: "Master AI — From Basics to Agents",
-        academyDesc: "Claude 101, Claude Code, MCP, Agent Skills, Subagents, plus the full OpenAI Academy AI foundations track. Progress auto-saved.",
-        statCourses: "courses", statLessons: "lessons", statModules: "modules",
-        enterAcademy: "Enter Academy →", freeLabel: "All free",
-        anthropicLabel: "🔶 Anthropic Academy", openaiLabel: "🟢 OpenAI Academy",
-        levelBeginner: "Beginner", levelIntermediate: "Intermediate", levelAdvanced: "Advanced",
-        c0Title: "Claude 101", c0Desc: "Use Claude for daily work: writing, summarizing, brainstorming, organizing. Beginner-friendly.", c0Stats: "5 modules · 14 lessons",
-        c1Title: "Claude Code 101", c1Desc: "AI coding agent in your terminal: read/write code, run commands, customize workflows.", c1Stats: "5 modules · 13 lessons",
-        c2Title: "Intro to MCP", c2Desc: "Build MCP servers and clients from scratch in Python, connecting Claude to external services.", c2Stats: "4 modules · 13 lessons",
-        c3Title: "MCP: Advanced Topics", c3Desc: "Production-grade MCP: sampling, notifications, Roots, and transport mechanisms.", c3Stats: "4 modules · 14 lessons",
-        c4Title: "Intro to Agent Skills", c4Desc: "Package standard task procedures into reusable Skills for consistent, professional Claude outputs.", c4Stats: "3 modules · 7 lessons",
-        c5Title: "Intro to Subagents", c5Desc: "Delegate tasks to subagents to keep your main context clean and focused.", c5Stats: "3 modules · 6 lessons",
-        c6Title: "AI Foundations", c6Desc: "Understand what generative AI is and how it works. Build a reliable mental model.", c6Stats: "4 modules · 9 lessons",
-        c7Title: "Applied AI Foundations", c7Desc: "Put AI to work in your daily workflow: find high-value use cases, build reliable habits.", c7Stats: "4 modules · 9 lessons",
-        c8Title: "Agents & Workflows", c8Desc: "Move beyond Q&A — build AI that completes multi-step tasks and automates your work.", c8Stats: "4 modules · 9 lessons",
-
-        aboutEyebrow: "About", aboutTitle: "Useful software, clearly explained.",
-        aboutCopy: "I make things that are easy to pick up and fun to share — games, tools, and learning resources, all built in public.",
-        workWithTitle: "What I work with",
-        skillGames: "Interactive browser games (HTML / CSS / JS / React)",
-        skillPython: "Python and terminal applications",
-        skillAgents: "Agent, Skill and MCP integrations",
-        skillModels: "Model provider setup and diagnostics",
-        skillCourses: "Chinese AI developer education",
-        contactTitle: "Contact and feedback",
-        contactCopy: "Follow the work on GitHub, open a technical discussion, or send focused feedback about this site.",
-        followGithub: "Follow on GitHub", sendFeedback: "Send feedback",
-        footerCopy: "Personal, non-commercial software development portfolio."
-      },
-      zh: {
-        navGames: "游戏", navCourses: "课程", navReading: "精读", navAbout: "关于", navContact: "联系",
-        readingTitle: "权威机构的 AI 落地内容，翻成中文精读",
-        readingDesc: "给企业 CTO 与 AI 负责人：核心结论、按原文数据重绘的图表、对中国企业的借鉴与不同声音。",
-        enterReading: "读精读 →",
-        heroEyebrow: "软件开发者 / 游戏与工具创作者",
-        heroTitle: "你好，我是 <span>Bob Pan。</span>",
-        heroCopy: "我构建互动游戏、开源 AI 开发工具，以及 Anthropic 学院中文课程平台。",
-        viewGames: "查看游戏", viewCourses: "探索 AI 学院", githubProfile: "GitHub 主页",
-
-        gamesEyebrow: "游戏与项目",
-        gamesTitle: "玩。对决。分享。",
-        gamesIntro: "四款完整游戏——空间拼图、策略模拟与快节奏动作，全部移动端优先，支持多人联机，一键分享挑战。",
-
-        tagPuzzle: "Puzzle", tagMultiplayer: "联机", tagKids: "亲子",
-        tagAction: "Action", tagStrategy: "策略", tagScience: "科学",
-        playNow: "开始游戏 →",
-
-        packTitle: "谁最能装？",
-        packDesc: "拖拽、旋转、塞满每一格，比比谁的空间感更强。发起挑战码，和朋友同台竞技。",
-        schoolTitle: "书包装满它！",
-        schoolDesc: "帮孩子整理书包——课本、文具、午饭盒，全都得塞进去。三档难度，6 岁起可玩，支持联机 PK。",
-        rescueTitle: "谁最会救场？",
-        rescueDesc: "突发事件同时袭来，靠准确判断和最快反应力挽狂澜。生成专属挑战码，和朋友比比谁更能扛。",
-        moonTitle: "月球能源危机",
-        moonDesc: "你是月球基地的能源调度员。面对层出不穷的突发事件，合理分配有限电力，维持氧气、通信与探测车的运转。",
-
-        toolsLabel: "🛠 开源工具",
-        codePuppyDesc: "面向中文开发者优化的双语终端 AI 编程助手，提供中英文界面、常用模型服务配置、环境诊断，以及 Agent、Skill 和 MCP 工作流支持。",
-        readSource: "查看源码与文档",
-
-        museumLabel: "🏛 互动展览",
-        museumTagExhibit: "互动展览", museumTagAI: "生成式 AI", museumTagCn: "中文",
-        museumTitle: "生成式 AI 演进博物馆",
-        museumDesc: "从 Word2Vec 到 DeepSeek-R1，七个展厅讲清每一项技术为什么诞生、如何演进——不是罗列模型，而是一条环环相扣的因果长廊。每件展品可溯源至原始论文。",
-        museumEnter: "进入博物馆 →",
-
-        coursesEyebrow: "AI 学院", coursesTitle: "中文学习版",
-        coursesIntro: "6 门 Anthropic 官方课程 + 3 门 OpenAI Academy 课程，全中文讲解，94 节课，完全免费。",
-        academyTitle: "掌握 AI，从基础到智能体",
-        academyDesc: "Claude 101、Claude Code、MCP、Agent Skills、Subagents，以及 OpenAI Academy 全套 AI 基础课程。进度自动保存，随时续学。",
-        statCourses: "门课程", statLessons: "节课", statModules: "个模块",
-        enterAcademy: "进入学院 →", freeLabel: "全部免费",
-        anthropicLabel: "🔶 Anthropic 学院", openaiLabel: "🟢 OpenAI Academy",
-        levelBeginner: "入门", levelIntermediate: "进阶", levelAdvanced: "高级",
-        c0Title: "Claude 101", c0Desc: "用 Claude 处理日常工作：写作、总结、头脑风暴、整理资料。零基础友好。", c0Stats: "5 模块 · 14 节",
-        c1Title: "Claude Code 101", c1Desc: "在终端里用 AI 编程代理：读写代码、运行命令、定制工作流。", c1Stats: "5 模块 · 13 节",
-        c2Title: "MCP 入门", c2Desc: "用 Python 从零构建 MCP 服务器与客户端，连接 Claude 与外部服务。", c2Stats: "4 模块 · 13 节",
-        c3Title: "MCP 进阶专题", c3Desc: "生产级 MCP：采样 (sampling)、通知、Roots 与传输机制。", c3Stats: "4 模块 · 14 节",
-        c4Title: "Agent Skills 入门", c4Desc: "把任务的标准做法打包成可复用的 Skill，让 Claude 稳定专业地完成。", c4Stats: "3 模块 · 7 节",
-        c5Title: "Subagents 入门", c5Desc: "用子代理拆分与委派任务，保持主上下文干净。", c5Stats: "3 模块 · 6 节",
-        c6Title: "AI 基础", c6Desc: "搞懂生成式 AI 到底是什么、怎么工作，建立可靠的心智模型。", c6Stats: "4 模块 · 9 节",
-        c7Title: "应用 AI 基础", c7Desc: "把 AI 真正用进日常工作：找到高价值场景，养成可靠习惯。", c7Stats: "4 模块 · 9 节",
-        c8Title: "Agents 与工作流", c8Desc: "让 AI 不止于回答，而是自己分步完成任务、自动化你的工作流。", c8Stats: "4 模块 · 9 节",
-
-        aboutEyebrow: "关于我", aboutTitle: "实用的软件，清楚的表达。",
-        aboutCopy: "我做的东西都是为了让人容易上手、乐于分享——游戏、工具、学习资源，全部公开构建。",
-        workWithTitle: "我的技术方向",
-        skillGames: "互动网页游戏（HTML / CSS / JS / React）",
-        skillPython: "Python 与终端应用",
-        skillAgents: "Agent、Skill 与 MCP 集成",
-        skillModels: "模型服务配置与诊断",
-        skillCourses: "中文 AI 开发者教育",
-        contactTitle: "联系与反馈",
-        contactCopy: "在 GitHub 关注项目、发起技术讨论，或针对这个网站提交改进建议。",
-        followGithub: "关注 GitHub", sendFeedback: "提交反馈",
-        footerCopy: "个人、非商业的软件开发者作品集。"
-      }
-    };
-
-    const btn = document.querySelector(".language-toggle");
-
-    function applyLanguage(lang) {
-      const l = translations[lang] ? lang : "en";
-      document.documentElement.lang = l === "zh" ? "zh-CN" : "en";
-      document.querySelectorAll("[data-i18n]").forEach(el => {
-        el.textContent = translations[l][el.dataset.i18n] || el.textContent;
-      });
-      document.querySelectorAll("[data-i18n-html]").forEach(el => {
-        el.innerHTML = translations[l][el.dataset.i18nHtml] || el.innerHTML;
-      });
-      btn.textContent = l === "en" ? "中" : "EN";
-      btn.setAttribute("aria-label", l === "en" ? "切换到中文" : "Switch to English");
-      localStorage.setItem("portfolio-language", l);
-    }
-
-    btn.addEventListener("click", () =>
-      applyLanguage(document.documentElement.lang.startsWith("zh") ? "en" : "zh")
-    );
-    const saved = localStorage.getItem("portfolio-language");
-    const preferred = navigator.language.toLowerCase().startsWith("zh") ? "zh" : "en";
-    applyLanguage(saved || preferred);
-  </script>
-  <script data-goatcounter="https://bobot.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</div>
+<script data-goatcounter="https://bobot.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
