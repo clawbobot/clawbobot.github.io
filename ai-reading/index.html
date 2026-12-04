@@ -255,6 +255,12 @@
   .interaction { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
   .interaction h3 { margin-top: 0; }
   .interaction .interaction-note { color: var(--muted); font-size: 0.9rem; }
+  .like-row { display: flex; align-items: center; gap: 0.9rem; margin: 0 0 1.4rem; }
+  .like-btn { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.55rem 1.15rem; border-radius: 99px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.95rem; font-weight: 700; cursor: pointer; }
+  .like-btn:hover { border-color: var(--purple); }
+  .like-btn.liked { background: rgba(72,214,176,0.14); border-color: var(--green); color: var(--green); }
+  .like-hint { color: var(--muted); font-size: 0.9rem; }
+  .card-counts { color: var(--muted); font-size: 0.85rem; margin-top: 0.6rem; }
   @media (max-width: 760px) {
     .article-body { font-size: 1rem; }
     .article-body p { font-size: 1rem; line-height: 1.8; }
@@ -306,30 +312,35 @@
             <div class="meta"><span>Anthropic 研究院</span><span>2026-11-23</span><span>约 9 分钟</span></div>
             <h3>与 AI 一起工作：AI 落地的分水岭不是技术，是组织</h3>
             <p>58 家企业客户、66 场访谈：AI 价值主要来自产出增加；价值最高的用法都伴随着组织重组。</p>
+            <div class="card-counts">👍 1 · 💬 0</div>
             <span class="project-link">读精读 →</span>
           </a>
           <a class="article-card" href="/ai-reading/organizational-ai-gap/">
             <div class="meta"><span>One Useful Thing</span><span>2026-11-30</span><span>约 14 分钟</span></div>
             <h3>组织 AI 鸿沟：个人快了 10–100 倍，组织却跟不上</h3>
             <p>个人效率涨 10–100 倍、组织却内耗：2×2 框架回答怎么把少数人的 AI 红利变成全公司的组织能力。</p>
+            <div class="card-counts">👍 0 · 💬 0</div>
             <span class="project-link">读精读 →</span>
           </a>
           <a class="article-card" href="/ai-reading/state-of-ai-2026/">
             <div class="meta"><span>德勤 AI 研究院</span><span>2026-10-29</span><span>约 9 分钟</span></div>
             <h3>企业人工智能的 ROI 算账时刻：快了，但没变</h3>
             <p>81% 的企业决策更快了，只有 25% 在深度转型——ROI 正在分化，卡在工作重组与问责治理。</p>
+            <div class="card-counts">👍 0 · 💬 0</div>
             <span class="project-link">读精读 →</span>
           </a>
           <a class="article-card" href="/ai-reading/ai-changing-work/">
             <div class="meta"><span>麦肯锡《McKinsey Quarterly》</span><span>2026-10-05</span><span>约 9 分钟</span></div>
             <h3>AI 改变了工作，现在轮到组织改变</h3>
             <p>个人生产力涨了、利润表没动：智能体松动了组织的三约束，四个转变把组织本身重想一遍。</p>
+            <div class="card-counts">👍 0 · 💬 0</div>
             <span class="project-link">读精读 →</span>
           </a>
           <a class="article-card" href="/ai-reading/winning-enterprise-ai/">
             <div class="meta"><span>BCG</span><span>2026-09-30</span><span>约 8 分钟</span></div>
             <h3>赢得企业 AI 落地的公式：战略清晰度 + 落地应用</h3>
             <p>战略清晰度 + 落地应用，AI 价值是其余公司的 5 倍；42% 的企业想给智能体自主权，只有 5% 备齐了管控。</p>
+            <div class="card-counts">👍 0 · 💬 0</div>
             <span class="project-link">读精读 →</span>
           </a>
         </div>
@@ -339,6 +350,7 @@
             <div class="meta"><span>OpenAI Economic Research</span><span>2026-12-02</span><span>约 3 分钟</span></div>
             <h3>企业正在把用量转向大推理模型<span class="badge-short">短篇</span></h3>
             <p>企业正在把用量转向大推理模型：7 个月涨 3.5 倍，技术岗最先行。</p>
+            <div class="card-counts">👍 0 · 💬 0</div>
             <span class="project-link">读短篇 →</span>
           </a>
         </div>
