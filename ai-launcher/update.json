@@ -1,9 +1,9 @@
 {
-  "versionCode": 600,
-  "versionName": "1.4.56",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.56/ai-launcher-v1.4.56.apk",
-  "sha256": "55d6ec18eb2e2df9eb93880105a74ca6d48c392cc035512835b47f994a756b6f",
-  "changelog": "字母导航再精修：未读信封图标比例调回自然形状，不再显得太高；段标签换成更齐整的字体，字母宽窄一致。空间够时右边直接显示全部字母，空间不够时自动切回段标签，横竖屏同一套规则。",
+  "versionCode": 601,
+  "versionName": "1.4.57",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.57/ai-launcher-v1.4.57.apk",
+  "sha256": "7537f1bb0f16d10d07f630852d2376a0cda94b57d08d110f6a0804eabf45890b",
+  "changelog": "字母导航竖屏回到全部字母：每个字母一格、完整不切；空间不够时自动切回段标签，横竖屏同一套规则。",
   "forceUpdate": false,
   "prerelease": true
 }
