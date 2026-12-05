@@ -1,9 +1,9 @@
 {
-  "versionCode": 597,
-  "versionName": "1.4.53",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.53/ai-launcher-v1.4.53.apk",
-  "sha256": "901b7ac9fcc8017bdcba8b5e68d34b431a22187f8fd9a5f8b9a92cff6964470a",
-  "changelog": "横屏松手后字母导航左侧不再多出竖线，拖动时和松手后样式一致。",
+  "versionCode": 598,
+  "versionName": "1.4.54",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.54/ai-launcher-v1.4.54.apk",
+  "sha256": "9383910bc1eff3a123931899b19e7d67de71930906fee4afa1b19a318071a752",
+  "changelog": "Dock 底部那条细线去掉了。左下角的光之前在底边上方断了一道，现在完整铺到底边，Dock 底边干净了。",
   "forceUpdate": false,
   "prerelease": true
 }
