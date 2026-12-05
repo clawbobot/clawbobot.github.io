@@ -9,221 +9,118 @@
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://bobot.is-a.dev/ai-reading/state-of-ai-2026/">
   <link rel="icon" type="image/png" href="/assets/favicon.png">
-  <link rel="alternate" type="application/rss+xml" title="AI 落地精读" href="/ai-reading/feed.xml">
-  <meta property="og:title" content="企业人工智能的 ROI 算账时刻：快了，但没变 | AI 落地精读">
+  <link rel="apple-touch-icon" href="/assets/favicon.png">
+  <link rel="alternate" type="application/rss+xml" title="企业 AI 转型简报" href="/ai-reading/feed.xml">
+  <meta property="og:title" content="企业人工智能的 ROI 算账时刻：快了，但没变 | 企业 AI 转型简报">
   <meta property="og:description" content="81% 的企业决策更快了，只有 25% 在深度转型——ROI 正在分化，卡在工作重组与问责治理。">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://bobot.is-a.dev/ai-reading/state-of-ai-2026/">
+  <meta property="og:image" content="https://bobot.is-a.dev/assets/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="article:published_time" content="2026-12-04">
   <meta property="article:author" content="Bob Pan">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="企业人工智能的 ROI 算账时刻：快了，但没变 | AI 落地精读">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="企业人工智能的 ROI 算账时刻：快了，但没变 | 企业 AI 转型简报">
   <meta name="twitter:description" content="81% 的企业决策更快了，只有 25% 在深度转型——ROI 正在分化，卡在工作重组与问责治理。">
-  <title>企业人工智能的 ROI 算账时刻：快了，但没变 | AI 落地精读</title>
+  <meta name="twitter:image" content="https://bobot.is-a.dev/assets/social-card.jpg">
+  <title>企业人工智能的 ROI 算账时刻：快了，但没变 | 企业 AI 转型简报</title>
   <script type="application/ld+json">{&quot;@context&quot;: &quot;https://schema.org&quot;, &quot;@type&quot;: &quot;BlogPosting&quot;, &quot;headline&quot;: &quot;企业人工智能的 ROI 算账时刻：快了，但没变&quot;, &quot;author&quot;: {&quot;@type&quot;: &quot;Person&quot;, &quot;name&quot;: &quot;Bob Pan&quot;}, &quot;datePublished&quot;: &quot;2026-12-04&quot;, &quot;inLanguage&quot;: &quot;zh-CN&quot;, &quot;url&quot;: &quot;https://bobot.is-a.dev/ai-reading/state-of-ai-2026/&quot;, &quot;isBasedOn&quot;: {&quot;@type&quot;: &quot;TechArticle&quot;, &quot;url&quot;: &quot;https://www.deloitte.com/us/en/about/press-room/enterprise-ai-enters-an-roi-reckoning.html&quot;, &quot;author&quot;: {&quot;@type&quot;: &quot;Organization&quot;, &quot;name&quot;: &quot;德勤 AI 研究院&quot;}}}</script>
   <style>
-    :root {
-      color-scheme: dark;
-      --bg: #090a0f;
-      --surface: #11131b;
-      --surface-strong: #171a25;
-      --border: #292d3d;
-      --text: #f1f3f8;
-      --muted: #a0a7b8;
-      --purple: #8b7cff;
-      --green: #48d6b0;
-      --orange: #f97316;
-      --max-width: 1080px;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; background: radial-gradient(circle at 80% 0%, rgba(72,214,176,0.08), transparent 30rem), radial-gradient(circle at 10% 5%, rgba(139,124,255,0.14), transparent 34rem), var(--bg); color: var(--text); font-family: Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height: 1.65; }
-    a { color: inherit; }
+  :root {
+    --bg: #090a0f; --surface: #11131b; --surface-strong: #171a25; --border: #292d3d;
+    --text: #f1f3f8; --muted: #a0a7b8;
+    --purple: #8b7cff; --green: #48d6b0; --orange: #f97316; --red: #f87171;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text);
+    font-family: Inter, ui-sans-serif, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    line-height: 1.65; }
+  body.has-vote-bar { padding-bottom: 88px; }
+  .serif { font-family: "Noto Serif CJK SC", "Songti SC", "SimSun", serif; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1200px; width: calc(100% - 32px); margin: 0 auto; }
 
-    /* ── Nav ── */
-    nav { position: sticky; top: 0; z-index: 10; border-bottom: 1px solid rgba(41,45,61,0.75); background: rgba(9,10,15,0.82); backdrop-filter: blur(18px); }
-    .nav-inner { width: min(calc(100% - 2.5rem), var(--max-width)); margin: 0 auto; min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
-    .wordmark { text-decoration: none; font-weight: 800; letter-spacing: -0.03em; }
-    .wordmark span { color: var(--green); }
-    .nav-links { display: flex; align-items: center; gap: 1.25rem; color: var(--muted); font-size: 0.9rem; }
-    .nav-links a { text-decoration: none; }
-    .nav-links a:hover, .nav-links a:focus-visible { color: var(--text); }
-    .language-toggle { min-width: 42px; padding: 0.35rem 0.6rem; border: 1px solid var(--border); border-radius: 7px; background: var(--surface); color: var(--text); font: inherit; font-weight: 750; cursor: pointer; }
-    .language-toggle:hover, .language-toggle:focus-visible { border-color: var(--green); }
+  nav { border-bottom: 1px solid var(--border); background: rgba(9,10,15,.92); }
+  .nav-inner { max-width: 1200px; width: calc(100% - 32px); margin: 0 auto; height: 64px; display: flex; align-items: center; justify-content: space-between; }
+  .wordmark { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+  .wordmark b { color: var(--green); }
+  .wordmark small { display: block; font-size: 11px; font-weight: 500; color: var(--muted); letter-spacing: .14em; }
+  .nav-links { display: flex; gap: 26px; color: var(--muted); font-size: 14px; align-items: center; }
+  .nav-links a { color: var(--muted); }
+  .nav-links a:hover { color: var(--text); }
+  .nav-links a.active { color: var(--text); font-weight: 700; }
+  .btn { display: inline-block; padding: 9px 18px; border-radius: 9px; background: var(--purple); color: #fff !important; font-size: 14px; font-weight: 700; border: none; cursor: pointer; font-family: inherit; }
+  .btn:hover { background: #7567ef; }
+  .button { display: inline-flex; align-items: center; min-height: 44px; padding: 0.6rem 1.15rem; border: 1px solid var(--border); border-radius: 9px; background: var(--surface); color: var(--text); font-size: 0.92rem; font-weight: 700; transition: border-color 160ms ease, background 160ms ease; }
+  .button.primary { border-color: transparent; background: var(--purple); color: #fff; }
+  .button:hover { border-color: var(--purple); background: var(--surface-strong); }
+  .button.primary:hover { background: #7567ef; }
 
-    /* ── Layout ── */
-    main { overflow: hidden; }
-    .container { width: min(calc(100% - 2.5rem), var(--max-width)); margin: 0 auto; }
+  footer { border-top: 1px solid var(--border); padding: 26px 0 36px; color: var(--muted); font-size: 13px; margin-top: 40px; }
+  footer .f-top { display: flex; justify-content: space-between; gap: 40px; margin-bottom: 18px; }
+  footer b { color: var(--text); }
+  .tucked { border-top: 1px dashed var(--border); padding-top: 16px; display: flex; gap: 26px; align-items: baseline; flex-wrap: wrap; }
+  .tucked a { font-size: 13px; }
+  .tucked a:hover { color: var(--text); }
 
-    /* ── Hero ── */
-    .hero { min-height: 72vh; display: grid; grid-template-columns: 1.25fr 0.75fr; align-items: center; gap: 4rem; padding: 7rem 0 5rem; }
-    .eyebrow { margin: 0 0 1.25rem; color: var(--green); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; }
-    h1, h2, h3, p { margin-top: 0; }
-    h1 { max-width: 760px; margin-bottom: 1.5rem; font-size: clamp(3rem,8vw,6.6rem); line-height: 0.98; letter-spacing: -0.065em; }
-    h1 span { background: linear-gradient(120deg, var(--purple), var(--green)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .hero-copy { max-width: 680px; margin-bottom: 2rem; color: var(--muted); font-size: clamp(1.05rem,2vw,1.22rem); }
-    .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
-    .button { display: inline-flex; align-items: center; min-height: 46px; padding: 0.65rem 1.15rem; border: 1px solid var(--border); border-radius: 9px; background: var(--surface); text-decoration: none; font-size: 0.92rem; font-weight: 750; transition: transform 160ms ease, border-color 160ms ease, background 160ms ease; }
-    .button.primary { border-color: transparent; background: var(--purple); color: #fff; }
-    .button:hover, .button:focus-visible { transform: translateY(-2px); border-color: var(--purple); background: var(--surface-strong); }
-    .button.primary:hover, .button.primary:focus-visible { background: #7567ef; }
+  /* ── 栏目首页 ── */
+  .column-hero { padding: 56px 0 36px; max-width: 860px; }
+  .eyebrow { color: var(--green); font-size: 12px; font-weight: 800; letter-spacing: .16em; margin-bottom: 16px; }
+  .column-hero h1 { font-size: 40px; line-height: 1.3; letter-spacing: -0.01em; margin-bottom: 16px; }
+  .column-hero .lede { color: var(--muted); font-size: 16.5px; margin-bottom: 24px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  section.block { padding: 28px 0; border-top: 1px solid var(--border); }
+  .sec-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 8px; }
+  .sec-head h2 { font-size: 20px; letter-spacing: -0.01em; }
+  a.row { display: flex; align-items: baseline; gap: 18px; padding: 16px 0; border-top: 1px solid var(--border); }
+  a.row:first-of-type { border-top: none; }
+  a.row:hover h3 { color: var(--green); }
+  .row .date { color: var(--green); font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .row h3 { font-size: 18px; line-height: 1.45; }
+  .row .why { color: var(--muted); font-size: 13.5px; margin-top: 3px; }
+  .row .row-counts { color: var(--muted); font-size: 12.5px; margin-top: 6px; }
+  .row .src { margin-left: auto; color: var(--muted); font-size: 12.5px; white-space: nowrap; text-align: right; }
+  .badge-short { display: inline-block; background: rgba(249,115,22,0.16); color: var(--orange); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.08em; padding: 0.15rem 0.55rem; border-radius: 99px; margin-left: 0.5rem; vertical-align: 0.1rem; }
 
-    /* Terminal */
-    .terminal { border: 1px solid var(--border); border-radius: 18px; background: linear-gradient(145deg, rgba(23,26,37,0.96), rgba(13,15,22,0.96)); box-shadow: 0 30px 80px rgba(0,0,0,0.35); overflow: hidden; transform: rotate(1.5deg); }
-    .terminal-bar { padding: 0.8rem 1rem; border-bottom: 1px solid var(--border); color: var(--muted); font: 0.75rem ui-monospace,SFMono-Regular,Menlo,monospace; }
-    .terminal pre { margin: 0; padding: 1.6rem; overflow-x: auto; color: #cbd1df; font: 0.79rem/1.9 ui-monospace,SFMono-Regular,Menlo,monospace; }
-    .terminal .command { color: var(--green); }
-    .terminal .value { color: var(--purple); }
+  /* ── 订阅 ── */
+  .subscribe { margin-top: 8px; padding: 26px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); scroll-margin-top: 16px; }
+  .subscribe h3 { font-size: 19px; margin-bottom: 8px; }
+  .subscribe p { color: var(--muted); font-size: 14px; margin-bottom: 14px; }
+  .subscribe form { display: flex; gap: 10px; flex-wrap: wrap; }
+  .subscribe input[type="email"] { flex: 1; min-width: 220px; padding: 10px 14px; border-radius: 9px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font-size: 14px; font-family: inherit; }
+  .subscribe .note { font-size: 13px; margin: 10px 0 0; }
 
-    /* ── Section shared ── */
-    section { padding: 5rem 0; }
-    .section-heading { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 3rem; margin-bottom: 2.5rem; }
-    h2 { margin-bottom: 0; font-size: clamp(2rem,5vw,3.8rem); line-height: 1.05; letter-spacing: -0.045em; }
-    .section-heading p { margin-bottom: 0; color: var(--muted); }
-
-    /* Sub-label (shared by academy and projects) */
-    .sub-label { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 1.75rem 0 0.75rem; }
-    .sub-label:first-of-type { margin-top: 0; }
-
-    /* ── Academy banner ── */
-    .academy-banner { position: relative; overflow: hidden; border: 1px solid rgba(139,124,255,0.3); border-radius: 20px; background: linear-gradient(135deg, rgba(139,124,255,0.12) 0%, rgba(72,214,176,0.06) 100%); padding: 2.5rem; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2rem; }
-    .academy-banner::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 80% 50%, rgba(139,124,255,0.08), transparent 60%); pointer-events: none; }
-    .academy-badge { display: inline-flex; align-items: center; gap: 0.4rem; background: rgba(139,124,255,0.2); color: var(--purple); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.25rem 0.7rem; border-radius: 99px; margin-bottom: 1rem; }
-    .academy-banner h3 { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 0.5rem; }
-    .academy-banner p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.25rem; }
-    .academy-stats { display: flex; gap: 2rem; flex-wrap: wrap; }
-    .a-stat { text-align: center; }
-    .a-stat-num { font-size: 1.5rem; font-weight: 800; color: var(--purple); letter-spacing: -0.04em; display: block; }
-    .a-stat-label { font-size: 0.75rem; color: var(--muted); }
-    .academy-cta { flex-shrink: 0; text-align: center; }
-    .academy-cta .button.primary { font-size: 1rem; padding: 0.85rem 1.75rem; }
-
-    /* ── Course grid ── */
-    .course-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.5rem; }
-    .course-card { display: flex; flex-direction: column; padding: 1.5rem; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); text-decoration: none; transition: border-color 200ms, background 200ms, transform 160ms; }
-    .course-card:hover { border-color: var(--purple); background: var(--surface-strong); transform: translateY(-2px); }
-    .c-icon { font-size: 1.75rem; margin-bottom: 0.85rem; }
-    .c-level { display: inline-flex; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.18rem 0.5rem; border-radius: 99px; margin-bottom: 0.6rem; }
-    .level-beginner { background: rgba(72,214,176,0.15); color: var(--green); }
-    .level-intermediate { background: rgba(139,124,255,0.15); color: var(--purple); }
-    .level-advanced { background: rgba(249,115,22,0.15); color: var(--orange); }
-    .course-card h3 { font-size: 1rem; font-weight: 750; letter-spacing: -0.02em; margin-bottom: 0.4rem; }
-    .course-card p { font-size: 0.85rem; color: var(--muted); flex: 1; margin-bottom: 1rem; line-height: 1.6; }
-    .course-footer { display: flex; align-items: center; justify-content: space-between; font-size: 0.75rem; color: var(--muted); margin-top: auto; }
-    .course-arrow { color: var(--green); font-size: 0.9rem; }
-
-    /* ── Projects ── */
-    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1rem; }
-    .project { display: flex; min-height: 240px; flex-direction: column; padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: rgba(17,19,27,0.86); text-decoration: none; transition: border-color 200ms, background 200ms, transform 160ms; }
-    .project:hover { border-color: var(--purple); background: var(--surface-strong); transform: translateY(-2px); }
-    .project.featured { grid-column: 1 / -1; min-height: auto; background: linear-gradient(145deg, rgba(139,124,255,0.14), transparent 52%), var(--surface); }
-    .project.featured:hover { border-color: var(--purple); }
-    .project-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
-    .tag { padding: 0.28rem 0.62rem; border: 1px solid var(--border); border-radius: 999px; color: var(--muted); font-size: 0.74rem; }
-    .project h3 { margin-bottom: 0.6rem; font-size: 1.3rem; letter-spacing: -0.025em; }
-    .project p { color: var(--muted); font-size: 0.92rem; flex: 1; }
-    .project-link { width: fit-content; margin-top: 1.25rem; color: var(--green); text-decoration: none; font-weight: 750; font-size: 0.9rem; }
-    .project:hover .project-link { text-decoration: underline; text-underline-offset: 0.25rem; }
-    .project-year { font-size: 0.78rem; color: var(--muted); padding: 0.28rem 0.62rem; border: 1px solid var(--border); border-radius: 999px; }
-
-    /* Game accent colours */
-    .project.game-moon  { border-color: rgba(72,214,176,0.2); }
-    .project.game-pack  { border-color: rgba(139,124,255,0.2); }
-    .project.game-rescue { border-color: rgba(249,115,22,0.2); }
-    .project.game-school { border-color: rgba(56,189,248,0.2); }
-    .project.game-moon:hover  { border-color: var(--green); }
-    .project.game-pack:hover  { border-color: var(--purple); }
-    .project.game-rescue:hover { border-color: var(--orange); }
-    .project.game-school:hover { border-color: #38bdf8; }
-
-    /* ── About ── */
-    .about { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-    .panel { padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
-    .panel h3 { margin-bottom: 0.75rem; }
-    .panel p, .panel li { color: var(--muted); font-size: 0.92rem; }
-    .panel ul { margin: 0; padding-left: 1.2rem; }
-    .contact-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
-
-    /* ── Footer ── */
-    footer { padding: 3rem 0 4rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
-    .footer-inner { display: flex; justify-content: space-between; gap: 1rem; }
-
-    /* ── Responsive ── */
-    @media (max-width: 760px) {
-      .nav-links a { display: none; }
-      .hero, .section-heading, .about { grid-template-columns: 1fr; }
-      .hero { min-height: auto; gap: 3rem; padding: 5rem 0 3rem; }
-      .terminal { transform: none; }
-      .project-grid, .course-grid { grid-template-columns: 1fr; }
-      .project.featured { grid-column: auto; }
-      .academy-banner { grid-template-columns: 1fr; }
-      .academy-cta { text-align: left; }
-      .footer-inner { flex-direction: column; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .button, .project, .course-card { transition: none; }
-    }
-  </style>
-  <style>
-    /* ── AI 落地精读栏目 ── */
-    .reading-hero { padding: 5rem 0 3rem; }
-    .reading-hero h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); }
-    .meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; color: var(--muted); font-size: 0.88rem; margin: 1rem 0 0; }
-    .meta a { color: var(--green); }
-    .article-list { display: grid; gap: 1rem; }
-    .article-card { display: block; padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); text-decoration: none; transition: border-color 200ms, background 200ms, transform 160ms; }
-    .article-card:hover { border-color: var(--purple); background: var(--surface-strong); transform: translateY(-2px); }
-    .article-card h3 { font-size: 1.4rem; letter-spacing: -0.02em; margin-bottom: 0.5rem; }
-    .article-card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1rem; }
-    .article-card .meta { margin: 0 0 0.75rem; }
-    .coming { padding: 1.5rem 2rem; border: 1px dashed var(--border); border-radius: 18px; color: var(--muted); font-size: 0.92rem; }
-    .callout { padding: 1.25rem 1.5rem; border: 1px solid rgba(139,124,255,0.35); border-radius: 14px; background: rgba(139,124,255,0.08); margin: 1.5rem 0; font-size: 0.92rem; }
-    .callout p { margin-bottom: 0.5rem; }
-    .callout p:last-child { margin-bottom: 0; }
-    .todo-box { padding: 1.25rem 1.5rem; border: 1px dashed rgba(249,115,22,0.55); border-radius: 14px; background: rgba(249,115,22,0.06); margin: 1.5rem 0; font-size: 0.92rem; }
-    .todo-box p { margin-bottom: 0.5rem; }
-    .todo-box p:last-child { margin-bottom: 0; }
-    .article-body { max-width: 760px; }
-    .article-body h2 { font-size: 1.6rem; margin: 2.5rem 0 1rem; letter-spacing: -0.02em; }
-    .article-body h3 { font-size: 1.15rem; margin: 2rem 0 0.75rem; }
-    .article-body p { color: #d6dae6; margin-bottom: 1rem; }
-    .article-body ul { color: #d6dae6; margin: 0 0 1rem; padding-left: 1.3rem; }
-    .article-body li { margin-bottom: 0.5rem; }
-    .article-body blockquote { margin: 1rem 0; padding: 0.9rem 1.2rem; border-left: 3px solid var(--purple); background: var(--surface); border-radius: 0 12px 12px 0; color: var(--muted); font-size: 0.9rem; }
-    .article-body blockquote p { color: var(--muted); margin-bottom: 0.5rem; }
-    .article-body blockquote p:last-child { margin-bottom: 0; }
-    .article-body blockquote ul { color: var(--muted); font-size: 0.9rem; }
-    .article-body table { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.75rem 0; }
-    .article-body th, .article-body td { border: 1px solid var(--border); padding: 0.35rem 0.5rem; text-align: left; }
-    .article-body th { background: var(--surface-strong); }
-    figure { margin: 1.5rem 0; }
-    figure img { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 14px; background: #fff; }
-    figcaption { margin-top: 0.6rem; color: var(--muted); font-size: 0.85rem; }
-    .subscribe { margin-top: 3rem; padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
-    .subscribe h3 { margin-bottom: 0.5rem; }
-    .subscribe p { color: var(--muted); font-size: 0.92rem; }
-    .subscribe form { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; }
-    .subscribe input[type="email"] { flex: 1 1 240px; min-height: 46px; padding: 0.6rem 0.9rem; border: 1px solid var(--border); border-radius: 9px; background: var(--surface-strong); color: var(--text); font: inherit; font-size: 0.92rem; }
-    .subscribe input[type="email"]:focus { outline: 2px solid var(--purple); outline-offset: 1px; }
-    .subscribe .note { width: 100%; margin: 0.25rem 0 0; font-size: 0.85rem; }
-    .related { margin-top: 3rem; }
-    .related h3 { margin-bottom: 1rem; }
-    .back-link { display: inline-block; margin: 1.5rem 0 0; color: var(--green); text-decoration: none; font-weight: 750; font-size: 0.9rem; }
-    .back-link:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
-  </style>
-  <style>
-  /* ── 精读文章排版 v2（编辑级）── */
-  .article-body { max-width: 720px; font-size: 1.05rem; line-height: 1.85; }
-  .article-body h1 { font-size: clamp(1.85rem, 4.5vw, 2.5rem); line-height: 1.28; letter-spacing: -0.02em; margin: 0.6rem 0 0.4rem; }
-  .article-body .meta { margin: 0.9rem 0 0; }
-  .article-body h2 { font-size: 1.45rem; margin: 3rem 0 1.1rem; padding-top: 1.6rem; border-top: 1px solid var(--border); letter-spacing: -0.02em; line-height: 1.35; }
+  /* ── 文章页 ── */
+  .back-link { display: inline-block; margin: 28px 0 6px; color: var(--muted); font-size: 14px; font-weight: 700; }
+  .back-link:hover { color: var(--green); }
+  .article-body { max-width: 760px; font-size: 1.05rem; line-height: 1.85; }
+  .article-body .eyebrow { color: var(--green); font-size: 12px; font-weight: 800; letter-spacing: .16em; margin-bottom: 10px; }
+  .article-body h1 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); line-height: 1.3; letter-spacing: -0.01em; margin: 0 0 0.5rem; font-family: "Noto Serif CJK SC", "Songti SC", "SimSun", serif; }
+  .meta { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; color: var(--muted); font-size: 0.88rem; margin: 0.9rem 0 0; }
+  .meta a { color: var(--green); }
+  .meta a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+  .callout { padding: 1.1rem 1.35rem; border: 1px solid rgba(139,124,255,0.35); border-radius: 14px; background: rgba(139,124,255,0.08); margin: 1.5rem 0; font-size: 0.95rem; line-height: 1.7; }
+  .callout p { margin-bottom: 0; }
+  .article-body h2 { font-size: 1.5rem; margin: 3rem 0 1.1rem; padding-top: 1.6rem; border-top: 1px solid var(--border); letter-spacing: -0.01em; line-height: 1.35; font-family: "Noto Serif CJK SC", "Songti SC", "SimSun", serif; }
   .article-body h3 { font-size: 1.18rem; margin: 2rem 0 0.75rem; line-height: 1.5; }
   .article-body p { color: #dde1ea; margin-bottom: 1.05rem; font-size: 1.05rem; line-height: 1.85; }
   .article-body p strong { color: var(--text); }
+  .article-body a { color: var(--green); }
+  .article-body a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
   .article-body ul, .article-body ol { color: #dde1ea; margin: 0 0 1.1rem; padding-left: 1.35rem; line-height: 1.8; }
   .article-body li { margin-bottom: 0.6rem; }
   .article-body li strong { color: var(--text); }
+  .article-body blockquote { margin: 1rem 0; padding: 0.9rem 1.2rem; border-left: 3px solid var(--purple); background: var(--surface); border-radius: 0 12px 12px 0; color: var(--muted); font-size: 0.95rem; }
+  .article-body blockquote p { color: var(--muted); margin-bottom: 0.5rem; }
+  .article-body blockquote p:last-child { margin-bottom: 0; }
+  .article-body table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin: 0.9rem 0 1.2rem; }
+  .article-body th, .article-body td { border: 1px solid var(--border); padding: 0.45rem 0.6rem; text-align: left; }
+  .article-body th { background: var(--surface-strong); }
+  .article-body code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.9em; background: var(--surface-strong); padding: 0.1em 0.35em; border-radius: 5px; }
+  .article-body pre { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.2rem; overflow-x: auto; margin: 0 0 1.1rem; }
+  .article-body pre code { background: none; padding: 0; }
+  .article-body hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
   .num-head { font-size: 1.14rem !important; line-height: 1.6 !important; margin: 1.9rem 0 0.6rem !important; }
   .lead-in { margin-top: 1.6rem !important; }
   .lead { font-size: 1.17rem !important; line-height: 1.75 !important; color: var(--text) !important; border-left: 3px solid var(--green); padding-left: 1.1rem; margin: 1.4rem 0 !important; }
@@ -241,57 +138,104 @@
   .verdict h2 { border-top: none; padding-top: 0; margin: 0 0 0.9rem; font-size: 1.25rem; }
   .verdict p { margin-bottom: 0.9rem; }
   .verdict p:last-child { margin-bottom: 0; }
-  .callout { font-size: 0.95rem; line-height: 1.7; }
   .article-nav { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
-  .article-nav a { color: var(--green); text-decoration: none; font-weight: 700; font-size: 0.92rem; line-height: 1.5; }
+  .article-nav a { color: var(--green); font-weight: 700; font-size: 0.92rem; line-height: 1.5; }
   .article-nav a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
   .article-nav .next { text-align: right; }
+  .related { margin-top: 2.5rem; }
+  .related h3 { font-size: 1.05rem; margin-bottom: 0.9rem; }
   .related-list { list-style: none; padding: 0 !important; margin: 0; }
   .related-list li { margin-bottom: 0.7rem; }
-  .related-list a { color: var(--green); text-decoration: none; font-weight: 700; }
+  .related-list a { color: var(--green); font-weight: 700; }
   .related-list a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
   .related-list .r-meta { color: var(--muted); font-size: 0.85rem; margin-left: 0.5rem; }
-  .badge-short { display: inline-block; background: rgba(249,115,22,0.16); color: var(--orange); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.2rem 0.55rem; border-radius: 99px; margin-left: 0.5rem; vertical-align: 0.1rem; }
-  .group-title { font-size: 1.05rem; font-weight: 800; letter-spacing: -0.01em; margin: 2.25rem 0 1rem; color: var(--text); }
-  .group-title:first-of-type { margin-top: 0; }
-  .interaction { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
-  .interaction h3 { margin-top: 0; }
-  .interaction .interaction-note { color: var(--muted); font-size: 0.9rem; }
-  .like-row { display: flex; align-items: center; gap: 0.9rem; margin: 0 0 1.4rem; }
-  .like-btn { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.55rem 1.15rem; border-radius: 99px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.95rem; font-weight: 700; cursor: pointer; }
-  .like-btn:hover { border-color: var(--purple); }
-  .like-btn.liked { background: rgba(72,214,176,0.14); border-color: var(--green); color: var(--green); }
-  .like-hint { color: var(--muted); font-size: 0.9rem; }
-  .card-counts { color: var(--muted); font-size: 0.85rem; margin-top: 0.6rem; }
+
+  /* ── 赞 / 踩 ── */
+  .vote-row { display: flex; align-items: center; gap: 10px; margin: 4px 0 14px; }
+  .vote-btn { display: inline-flex; align-items: center; gap: 7px; padding: 8px 16px; border-radius: 99px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit; transition: border-color 160ms ease, background 160ms ease, color 160ms ease; }
+  .vote-btn:hover { border-color: var(--purple); }
+  .vote-btn .n { font-variant-numeric: tabular-nums; }
+  .vote-btn.on-like { background: rgba(72,214,176,0.14); border-color: var(--green); color: var(--green); }
+  .vote-btn.on-dislike { background: rgba(248,113,113,0.12); border-color: var(--red); color: var(--red); }
+  .vote-bar { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(14px + env(safe-area-inset-bottom, 0px)); z-index: 50;
+    display: flex; align-items: center; gap: 4px; padding: 6px;
+    background: rgba(17,19,27,.92); border: 1px solid var(--border); border-radius: 99px;
+    box-shadow: 0 10px 32px rgba(0,0,0,.45); backdrop-filter: blur(12px); }
+  .vote-bar button { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 8px 16px; border-radius: 99px; border: none; background: transparent; color: var(--muted); font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit; transition: background 160ms ease, color 160ms ease; }
+  .vote-bar button:hover { color: var(--text); background: var(--surface-strong); }
+  .vote-bar button .n { font-variant-numeric: tabular-nums; }
+  .vote-bar button.on-like { background: rgba(72,214,176,0.16); color: var(--green); }
+  .vote-bar button.on-dislike { background: rgba(248,113,113,0.14); color: var(--red); }
+  .vote-bar .sep { width: 1px; height: 22px; background: var(--border); }
+
+  /* ── 互动区 / 评论 ── */
+  .interaction { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); scroll-margin-top: 16px; }
+  .interaction > h3 { font-size: 1.2rem; margin-bottom: 1rem; }
+  .comments { margin-top: 2rem; }
+  .comments-title { font-size: 1.05rem; margin-bottom: 1rem; }
+  .comment-count { color: var(--muted); font-size: 0.9rem; font-weight: 600; }
+  .comment-form { display: grid; gap: 10px; margin-bottom: 1.4rem; }
+  .comment-form input[type="text"], .comment-form textarea {
+    width: 100%; padding: 11px 14px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); font-size: 15px; font-family: inherit; line-height: 1.6; }
+  .comment-form textarea { resize: vertical; min-height: 88px; }
+  .comment-form input:focus, .comment-form textarea:focus { outline: none; border-color: var(--purple); }
+  .comment-honeypot { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .comment-form-row { display: flex; align-items: center; gap: 14px; }
+  .comment-tip { color: var(--muted); font-size: 13px; }
+  .comment-form-row .btn { margin-left: auto; padding: 10px 22px; }
+  .comment-form-row .btn:disabled { opacity: .55; cursor: default; }
+  .comment-note { color: var(--red); font-size: 13px; min-height: 1em; }
+  .comment-list { display: grid; }
+  .comment-item { padding: 14px 0; border-top: 1px solid var(--border); }
+  .comment-item:first-child { border-top: none; padding-top: 2px; }
+  .comment-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 4px; }
+  .comment-name { font-weight: 700; font-size: 14px; }
+  .comment-time { color: var(--muted); font-size: 12px; }
+  .comment-text { color: #dde1ea; font-size: 15px; line-height: 1.7; white-space: pre-wrap; word-break: break-word; }
+  .comment-empty { color: var(--muted); font-size: 14px; padding: 6px 0 2px; }
+
   @media (max-width: 760px) {
+    .nav-inner { height: auto; flex-wrap: wrap; padding: 12px 0; gap: 10px; }
+    .nav-links { gap: 14px; flex-wrap: wrap; font-size: 13px; }
+    .column-hero { padding: 36px 0 28px; }
+    .column-hero h1 { font-size: 29px; }
+    a.row { flex-wrap: wrap; gap: 6px; }
+    .row .src { margin-left: 0; text-align: left; }
     .article-body { font-size: 1rem; }
     .article-body p { font-size: 1rem; line-height: 1.8; }
     .article-body h1 { font-size: 1.7rem; }
     .article-body h2 { font-size: 1.3rem; margin-top: 2.4rem; }
     .verdict { padding: 1.25rem; }
-    .article-card { padding: 1.5rem; }
     .article-nav { flex-direction: column; }
     .article-nav .next { text-align: left; }
+    .vote-bar { left: 12px; right: 12px; transform: none; justify-content: space-between; }
+    .vote-bar button { flex: 1; justify-content: center; min-height: 44px; }
+    footer .f-top { flex-direction: column; gap: 8px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .button, .vote-btn, .vote-bar button { transition: none; }
   }
 </style>
 </head>
-<body>
-  <nav aria-label="Primary navigation">
-    <div class="container nav-inner">
-      <a class="wordmark" href="/">Bob<span>Pan</span></a>
-      <div class="nav-links">
-        <a href="/">首页</a>
-        <a href="/ai-reading/">精读</a>
-        <a href="/play-ai-school/">课程</a>
-        <a href="https://github.com/clawbobot" rel="me">GitHub</a>
-      </div>
+<body class="has-vote-bar">
+<nav>
+  <div class="nav-inner">
+    <a class="wordmark" href="/">企业 AI <b>转型简报</b><small>企业内部的人，怎么用 AI 做转型</small></a>
+    <div class="nav-links">
+      <a href="/ai-reading/">前沿速览</a><a class="active" href="/ai-reading/#articles">深度精读</a><a href="/ai-reading/">多方辩证</a><a href="/play-ai-school/">AI 学院</a><a href="/ai-reading/">播客</a>
+      <a class="btn" href="/ai-reading/#subscribe">订阅</a>
     </div>
-  </nav>
-  <main id="top">
-    <div class="container">
-      <a class="back-link" href="/ai-reading/">← AI 落地精读</a>
-<div class="article-body">
-      <p class="eyebrow">AI 落地精读 · 精读</p>
+  </div>
+</nav>
+<div class="wrap">
+  <a class="back-link" href="/ai-reading/">← 企业 AI 转型简报</a>
+  <div class="article-body">
+      <p class="eyebrow">企业 AI 转型简报 · 精读</p>
+      <div class="vote-row">
+        <button class="vote-btn" type="button" data-vote="like" aria-pressed="false" aria-label="赞">👍 赞 <span class="n">…</span></button>
+        <button class="vote-btn" type="button" data-vote="dislike" aria-pressed="false" aria-label="踩">👎 踩 <span class="n">…</span></button>
+      </div>
       <h1>企业人工智能的 ROI 算账时刻：快了，但没变</h1>
       <p class="meta"><span>机构：德勤 AI 研究院</span><span>作者：Jim Rowan、Beena Ammanath、Nitin Mittal、Costi Perricos</span><span>原文发表：2026-10-29</span><span>精读发布：2026-12-04</span><span>约 9 分钟</span></p>
       <p class="meta"><span>原文链接：<a href="https://www.deloitte.com/us/en/about/press-room/enterprise-ai-enters-an-roi-reckoning.html">www.deloitte.com/us/en/about/press-room/enterprise-ai-enters-an-roi-reckoning.html</a></span></p>
@@ -377,100 +321,240 @@
 <li><a href="/ai-reading/demand-for-frontier-intelligence/">企业正在把用量转向大推理模型</a><span class="r-meta">OpenAI Economic Research · 2026-12-02</span></li>
         </ul>
       </div>
-      <section class="interaction">
+      <section class="interaction" id="comments">
         <h3>读完有什么想法？赞同、反对都可以留下来</h3>
-        <div class="like-row">
-          <button class="like-btn" id="like-btn" data-slug="state-of-ai-2026" type="button" aria-pressed="false">👍 <span id="like-count">…</span></button>
-          <span class="like-hint">喜欢这篇精读就点个赞</span>
-        </div>
         <p><a class="button primary" href="mailto:jadetreer@gmail.com?subject=%E5%85%B3%E4%BA%8E%E3%80%8A%E4%BC%81%E4%B8%9A%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%9A%84%20ROI%20%E7%AE%97%E8%B4%A6%E6%97%B6%E5%88%BB%EF%BC%9A%E5%BF%AB%E4%BA%86%EF%BC%8C%E4%BD%86%E6%B2%A1%E5%8F%98%E3%80%8B%E7%9A%84%E5%8F%8D%E9%A6%88&amp;body=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E5%AF%B9%E8%BF%99%E7%AF%87%E6%96%87%E7%AB%A0%E7%9A%84%E7%9C%8B%E6%B3%95%E6%98%AF%EF%BC%9A">有不同意见？直接写信给我</a></p>
-        <script src="https://giscus.app/client.js"
-        data-repo="clawbobot/clawbobot.github.io"
-        data-repo-id="R_kgDOSG6QXg"
-        data-category="Article Comments"
-        data-category-id="DIC_kwDOSG6QXs4DMnhq"
-        data-mapping="pathname"
-        data-strict="0"
-        data-reactions-enabled="1"
-        data-emit-metadata="0"
-        data-input-position="bottom"
-        data-theme="dark"
-        data-lang="zh-CN"
-        crossorigin="anonymous"
-        async>
-</script>
-        <script>
-(function () {
-  var slug = "state-of-ai-2026";
-  var API = "https://ai-reading-likes.vercel.app/api/likes";
-  var KEY = "ai-reading-liked-" + slug;
-  var btn = document.getElementById("like-btn");
-  var countEl = document.getElementById("like-count");
-  if (!btn || !countEl) return;
-  function setLiked(liked) {
-    btn.classList.toggle("liked", liked);
-    btn.setAttribute("aria-pressed", liked ? "true" : "false");
-  }
-  try { if (localStorage.getItem(KEY)) setLiked(true); } catch (e) {}
-  fetch(API + "?slug=" + encodeURIComponent(slug))
-    .then(function (r) { return r.json(); })
-    .then(function (d) { if (typeof d.likes === "number") countEl.textContent = d.likes; })
-    .catch(function () { countEl.textContent = "0"; });
-  btn.addEventListener("click", function () {
-    try { if (localStorage.getItem(KEY)) return; } catch (e) {}
-    var cur = parseInt(countEl.textContent, 10);
-    countEl.textContent = isNaN(cur) ? 1 : cur + 1;
-    setLiked(true);
-    try { localStorage.setItem(KEY, "1"); } catch (e) {}
-    fetch(API, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ slug: slug })
-    })
-      .then(function (r) { return r.json(); })
-      .then(function (d) { if (typeof d.likes === "number") countEl.textContent = d.likes; })
-      .catch(function () {});
-  });
-})();
-</script>
+        <div class="comments">
+          <h4 class="comments-title">评论区 <span class="comment-count" id="comment-count"></span></h4>
+          <form class="comment-form" id="comment-form">
+            <input type="text" id="comment-name" placeholder="昵称（可选）" maxlength="20" autocomplete="nickname" aria-label="昵称（可选）">
+            <textarea id="comment-text" placeholder="写下你的看法…" maxlength="500" rows="3" aria-label="评论正文"></textarea>
+            <input type="text" id="comment-website" class="comment-honeypot" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="comment-form-row">
+              <span class="comment-tip">不用登录，填个昵称就能发</span>
+              <button type="submit" class="btn" id="comment-submit">发表评论</button>
+            </div>
+            <p class="comment-note" id="comment-note"></p>
+          </form>
+          <div class="comment-list" id="comment-list"></div>
+          <p class="comment-empty" id="comment-empty" hidden>还没有评论，来写第一条。</p>
+        </div>
       </section>
-    </div>
-    </div>
-  </main>
-  <section class="subscribe" id="subscribe">
-      <h3>订阅更新</h3>
-      <p>新精读发布时，RSS 会第一时间更新。填邮箱后会打开你的邮件客户端发送一封订阅请求。</p>
+      <section class="subscribe" id="subscribe">
+      <h3 class="serif">订阅更新</h3>
+      <p>每周一期深度精读，前沿每周 2–3 期。RSS 第一时间更新；填邮箱后会打开你的邮件客户端发送一封订阅请求。</p>
       <p><a class="button" href="/ai-reading/feed.xml">RSS 订阅</a></p>
       <form id="subscribe-form">
         <input type="email" name="email" required placeholder="你的邮箱" aria-label="邮箱">
         <button class="button primary" type="submit">邮件订阅</button>
-        <p class="note" id="subscribe-note"></p>
       </form>
+      <p class="note" id="subscribe-note"></p>
     </section>
     <script>
-      // 邮件订阅：最简单的可用方案（mailto），收件箱 jadetreer@gmail.com。
+      // 邮件订阅：mailto 方案，收件箱 jadetreer@gmail.com。
       const SUBSCRIBE_EMAIL = "jadetreer@gmail.com";
       const subForm = document.getElementById("subscribe-form");
       const subNote = document.getElementById("subscribe-note");
       subForm.addEventListener("submit", function (e) {
         e.preventDefault();
         const email = subForm.email.value.trim();
-        if (!SUBSCRIBE_EMAIL) {
-          subNote.textContent = "邮件订阅即将开通，请先使用 RSS 订阅。";
-          return;
-        }
         location.href = "mailto:" + SUBSCRIBE_EMAIL
-          + "?subject=" + encodeURIComponent("订阅 AI 落地精读")
-          + "&body=" + encodeURIComponent("请为以下邮箱订阅 AI 落地精读更新：" + email);
+          + "?subject=" + encodeURIComponent("订阅企业 AI 转型简报")
+          + "&body=" + encodeURIComponent("请为以下邮箱订阅企业 AI 转型简报更新：" + email);
         subNote.textContent = "正在打开邮件客户端，请发送这封订阅邮件完成订阅。";
       });
     </script>
+  </div>
   <footer>
-    <div class="container footer-inner">
-      <span>Bob Pan / clawbobot</span>
-      <span>AI 落地精读 · 个人、非商业的软件开发者作品集。</span>
+    <div class="f-top">
+      <div><b>企业 AI 转型简报</b> · 企业内部的人，怎么用 AI 做转型<br>每周 1 篇精读 · 前沿 2–3 期 · 速览 1 期</div>
+      <div>Bob Pan · 企业 AI 协同<br>bobot.is-a.dev</div>
+    </div>
+    <div class="tucked">
+      <a href="https://github.com/clawbobot?tab=repositories">游戏与项目</a><a href="https://github.com/clawbobot/code-puppy-cn">Code Puppy CN（开源 AI 编程助手）</a><a href="/museum/">互动展览</a><a href="https://github.com/clawbobot">关于我</a>
     </div>
   </footer>
-  <script data-goatcounter="https://bobot.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://bobot.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</div>
+<div class="vote-bar" role="group" aria-label="快速反馈">
+  <button type="button" data-vote="like" aria-pressed="false" aria-label="赞">👍 <span class="n">…</span></button>
+  <button type="button" data-vote="dislike" aria-pressed="false" aria-label="踩">👎 <span class="n">…</span></button>
+  <span class="sep"></span>
+  <button type="button" id="jump-comments" aria-label="去评论区">💬 评论</button>
+</div>
+<script>
+(function () {
+  var slug = "state-of-ai-2026";
+  var API = "https://ai-reading-likes.vercel.app/api/likes";
+  var KEY = "ai-reading-vote-" + slug;
+  var OLD_KEY = "ai-reading-liked-" + slug;
+  var state = { type: null, id: null };
+  try {
+    var saved = JSON.parse(localStorage.getItem(KEY) || "null");
+    if (saved && (saved.type === "like" || saved.type === "dislike")) state = saved;
+  } catch (e) {}
+  if (!state.type) {
+    try { if (localStorage.getItem(OLD_KEY)) state = { type: "like", id: null }; } catch (e) {}
+  }
+  var counts = { like: null, dislike: null };
+  var busy = false;
+  var buttons = Array.prototype.slice.call(document.querySelectorAll("[data-vote]"));
+  function render() {
+    buttons.forEach(function (btn) {
+      var t = btn.getAttribute("data-vote");
+      btn.classList.toggle("on-like", state.type === "like" && t === "like");
+      btn.classList.toggle("on-dislike", state.type === "dislike" && t === "dislike");
+      btn.setAttribute("aria-pressed", state.type === t ? "true" : "false");
+      var n = btn.querySelector(".n");
+      if (n) n.textContent = counts[t] === null ? "…" : counts[t];
+    });
+  }
+  function save() {
+    try {
+      if (state.type) localStorage.setItem(KEY, JSON.stringify(state));
+      else localStorage.removeItem(KEY);
+      localStorage.removeItem(OLD_KEY);
+    } catch (e) {}
+  }
+  render();
+  fetch(API + "?slug=" + encodeURIComponent(slug))
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      if (typeof d.likes === "number") counts.like = d.likes;
+      if (typeof d.dislikes === "number") counts.dislike = d.dislikes;
+      render();
+    })
+    .catch(function () { counts.like = counts.like || 0; counts.dislike = counts.dislike || 0; render(); });
+  buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      if (busy || counts.like === null) return;
+      var type = btn.getAttribute("data-vote");
+      var prevState = { type: state.type, id: state.id };
+      var prevCounts = { like: counts.like, dislike: counts.dislike };
+      var payload;
+      if (state.type === type) {
+        payload = { slug: slug, type: null, retractId: state.id };
+        counts[type] = Math.max(0, counts[type] - 1);
+        state = { type: null, id: null };
+      } else {
+        payload = { slug: slug, type: type, retractId: state.id };
+        if (state.type) counts[state.type] = Math.max(0, counts[state.type] - 1);
+        counts[type] += 1;
+        state = { type: type, id: null };
+      }
+      busy = true;
+      render(); save();
+      fetch(API, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      })
+        .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+        .then(function (d) {
+          if (typeof d.likes === "number") counts.like = d.likes;
+          if (typeof d.dislikes === "number") counts.dislike = d.dislikes;
+          state.id = d.id || null;
+          save(); render();
+        })
+        .catch(function () {
+          state = prevState; counts = prevCounts;
+          save(); render();
+        })
+        .then(function () { busy = false; });
+    });
+  });
+  var jump = document.getElementById("jump-comments");
+  if (jump) jump.addEventListener("click", function () {
+    var el = document.getElementById("comments");
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+})();
+</script>
+<script>
+(function () {
+  var slug = "state-of-ai-2026";
+  var API = "https://ai-reading-likes.vercel.app/api/comments";
+  var NAME_KEY = "ai-reading-comment-name";
+  var listEl = document.getElementById("comment-list");
+  var countEl = document.getElementById("comment-count");
+  var emptyEl = document.getElementById("comment-empty");
+  var form = document.getElementById("comment-form");
+  var nameInput = document.getElementById("comment-name");
+  var textInput = document.getElementById("comment-text");
+  var honeypot = document.getElementById("comment-website");
+  var submitBtn = document.getElementById("comment-submit");
+  var noteEl = document.getElementById("comment-note");
+  if (!listEl || !form) return;
+  var count = null;
+  try {
+    var savedName = localStorage.getItem(NAME_KEY);
+    if (savedName) nameInput.value = savedName;
+  } catch (e) {}
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function fmtTime(ts) {
+    var d = new Date(ts);
+    return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate())
+      + " " + pad(d.getHours()) + ":" + pad(d.getMinutes());
+  }
+  function setCount(n) {
+    count = n;
+    countEl.textContent = "（" + n + "）";
+    emptyEl.hidden = n !== 0;
+  }
+  function renderComment(c) {
+    var item = document.createElement("div");
+    item.className = "comment-item";
+    var head = document.createElement("div");
+    head.className = "comment-head";
+    var name = document.createElement("span");
+    name.className = "comment-name";
+    name.textContent = c.name || "匿名读者";
+    var time = document.createElement("span");
+    time.className = "comment-time";
+    time.textContent = c.ts ? fmtTime(c.ts) : "";
+    head.appendChild(name);
+    head.appendChild(time);
+    var text = document.createElement("div");
+    text.className = "comment-text";
+    text.textContent = c.text || "";
+    item.appendChild(head);
+    item.appendChild(text);
+    return item;
+  }
+  fetch(API + "?slug=" + encodeURIComponent(slug))
+    .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+    .then(function (d) {
+      listEl.textContent = "";
+      (d.comments || []).forEach(function (c) { listEl.appendChild(renderComment(c)); });
+      setCount(typeof d.count === "number" ? d.count : (d.comments || []).length);
+    })
+    .catch(function () {
+      countEl.textContent = "";
+      noteEl.textContent = "评论暂时加载不出来，稍后再试。";
+    });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var text = textInput.value.trim();
+    if (!text) { noteEl.textContent = "先写点什么再发表。"; textInput.focus(); return; }
+    var name = nameInput.value.trim();
+    submitBtn.disabled = true;
+    noteEl.textContent = "";
+    fetch(API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ slug: slug, name: name, text: text, website: honeypot.value })
+    })
+      .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+      .then(function (d) {
+        if (d.comment) listEl.appendChild(renderComment(d.comment));
+        setCount(typeof d.count === "number" ? d.count : (count || 0) + 1);
+        textInput.value = "";
+        try { if (name) localStorage.setItem(NAME_KEY, name); } catch (err) {}
+      })
+      .catch(function () { noteEl.textContent = "发表失败，请稍后再试。"; })
+      .then(function () { submitBtn.disabled = false; });
+  });
+})();
+</script>
 </body>
 </html>

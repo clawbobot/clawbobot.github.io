@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#090a0f">
   <link rel="icon" type="image/png" href="/assets/favicon.png">
-  <title>Page not found | Bob Pan</title>
+  <title>页面不存在 | 企业 AI 转型简报</title>
   <style>
     :root {
       color-scheme: dark;
@@ -57,13 +57,45 @@
       font-weight: 750;
     }
   </style>
+<style>
+/* 全站统一顶部横幅（企业 AI 转型简报） */
+.sb-nav{background:rgba(9,10,15,.96);border-bottom:1px solid #292d3d;font-family:Inter,ui-sans-serif,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}
+.sb-nav *{box-sizing:border-box;margin:0;padding:0}
+.sb-nav a{background:transparent;border:none;text-decoration:none}
+.sb-inner{max-width:1200px;width:calc(100% - 32px);margin:0 auto;height:64px;display:flex;align-items:center;justify-content:space-between}
+.sb-wordmark{display:block;font-size:22px;font-weight:800;letter-spacing:-0.02em;line-height:1.2;color:#f1f3f8}
+.sb-wordmark b{color:#48d6b0;font-weight:800}
+.sb-wordmark small{display:block;font-size:11px;font-weight:500;color:#a0a7b8;letter-spacing:.14em}
+.sb-links{display:flex;gap:26px;font-size:14px;align-items:center}
+.sb-links a{color:#a0a7b8}
+.sb-links a:hover{color:#f1f3f8}
+.sb-links a.sb-active{color:#f1f3f8;font-weight:700}
+.sb-links a.sb-btn{display:inline-block;padding:9px 18px;border-radius:9px;background:#8b7cff;color:#fff;font-weight:700}
+.sb-links a.sb-btn:hover{background:#7567ef;color:#fff}
+@media (max-width:760px){.sb-inner{height:auto;flex-wrap:wrap;padding:12px 0;gap:10px}.sb-links{gap:14px;flex-wrap:wrap;font-size:13px}}
+</style>
+<style>
+/* 横幅注入后：页面改纵向 flex，卡片仍居中 */
+body{display:flex;flex-direction:column;align-items:stretch;padding:0}
+main{margin:auto;width:min(calc(100% - 4rem),620px)}
+</style>
 </head>
 <body>
+<div class="sb-nav">
+  <div class="sb-inner">
+    <a class="sb-wordmark" href="/">企业 AI <b>转型简报</b><small>企业内部的人，怎么用 AI 做转型</small></a>
+    <div class="sb-links">
+      <a href="/ai-reading/">前沿速览</a><a href="/ai-reading/#articles">深度精读</a><a href="/ai-reading/">多方辩证</a><a href="/play-ai-school/">AI 学院</a><a href="/ai-reading/">播客</a>
+      <a class="sb-btn" href="/ai-reading/#subscribe">订阅</a>
+    </div>
+  </div>
+</div>
+
   <main>
-    <div class="code">404 / PAGE_NOT_FOUND</div>
-    <h1>This path does not exist.</h1>
-    <p>这个页面不存在。返回主页继续查看 Bob Pan 的开源 AI 开发工具与项目。</p>
-    <a href="/">Back to bobot.is-a.dev</a>
+    <div class="code">404</div>
+    <h1>这个页面不存在。</h1>
+    <p>回到首页，看看本期简报。</p>
+    <a href="/">回到首页</a>
   </main>
 </body>
 </html>

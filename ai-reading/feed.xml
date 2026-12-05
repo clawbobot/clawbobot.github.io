@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI 落地精读</title>
+    <title>企业 AI 转型简报</title>
     <link>https://bobot.is-a.dev/ai-reading/</link>
-    <description>权威机构和大厂的一手 AI 落地内容，翻成中文、讲清对中国企业怎么用。给企业 CTO 与 AI 负责人。</description>
+    <description>权威机构和大厂的一手 AI 落地内容，翻成中文、讲清对中国企业怎么用。给企业 CEO、CTO 与 AI 负责人。</description>
     <language>zh-CN</language>
     <managingEditor>Bob Pan</managingEditor>
     <atom:link href="https://bobot.is-a.dev/ai-reading/feed.xml" rel="self" type="application/rss+xml" />

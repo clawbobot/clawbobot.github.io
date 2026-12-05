@@ -3,225 +3,122 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AI 落地精读：权威机构和大厂的一手 AI 落地内容，翻成中文、讲清对中国企业怎么用。给企业 CTO 与 AI 负责人。">
+  <meta name="description" content="企业 AI 转型简报：权威机构和大厂的一手 AI 落地内容，翻成中文、讲清对中国企业怎么用。给企业 CEO、CTO 与 AI 负责人。">
   <meta name="author" content="Bob Pan">
   <meta name="theme-color" content="#090a0f">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://bobot.is-a.dev/ai-reading/">
   <link rel="icon" type="image/png" href="/assets/favicon.png">
-  <link rel="alternate" type="application/rss+xml" title="AI 落地精读" href="/ai-reading/feed.xml">
-  <meta property="og:title" content="AI 落地精读 | Bob Pan">
-  <meta property="og:description" content="权威机构和大厂的一手 AI 落地内容，翻成中文、讲清对中国企业怎么用。">
+  <link rel="apple-touch-icon" href="/assets/favicon.png">
+  <link rel="alternate" type="application/rss+xml" title="企业 AI 转型简报" href="/ai-reading/feed.xml">
+  <meta property="og:title" content="企业 AI 转型简报 | Bob Pan">
+  <meta property="og:description" content="权威机构和大厂的一手 AI 落地内容，翻成中文、讲清对中国企业怎么用。给企业 CEO、CTO 与 AI 负责人。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bobot.is-a.dev/ai-reading/">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="AI 落地精读 | Bob Pan">
-  <meta name="twitter:description" content="权威机构和大厂的一手 AI 落地内容，翻成中文、讲清对中国企业怎么用。">
-  <title>AI 落地精读 | Bob Pan</title>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Blog","name":"AI 落地精读","url":"https://bobot.is-a.dev/ai-reading/","inLanguage":"zh-CN","author":{"@type":"Person","name":"Bob Pan"}}</script>
+  <meta property="og:image" content="https://bobot.is-a.dev/assets/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="企业 AI 转型简报 | Bob Pan">
+  <meta name="twitter:description" content="权威机构和大厂的一手 AI 落地内容，翻成中文、讲清对中国企业怎么用。给企业 CEO、CTO 与 AI 负责人。">
+  <meta name="twitter:image" content="https://bobot.is-a.dev/assets/social-card.jpg">
+  <title>企业 AI 转型简报 | Bob Pan</title>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Blog","name":"企业 AI 转型简报","url":"https://bobot.is-a.dev/ai-reading/","inLanguage":"zh-CN","author":{"@type":"Person","name":"Bob Pan"}}</script>
   <style>
-    :root {
-      color-scheme: dark;
-      --bg: #090a0f;
-      --surface: #11131b;
-      --surface-strong: #171a25;
-      --border: #292d3d;
-      --text: #f1f3f8;
-      --muted: #a0a7b8;
-      --purple: #8b7cff;
-      --green: #48d6b0;
-      --orange: #f97316;
-      --max-width: 1080px;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; background: radial-gradient(circle at 80% 0%, rgba(72,214,176,0.08), transparent 30rem), radial-gradient(circle at 10% 5%, rgba(139,124,255,0.14), transparent 34rem), var(--bg); color: var(--text); font-family: Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height: 1.65; }
-    a { color: inherit; }
+  :root {
+    --bg: #090a0f; --surface: #11131b; --surface-strong: #171a25; --border: #292d3d;
+    --text: #f1f3f8; --muted: #a0a7b8;
+    --purple: #8b7cff; --green: #48d6b0; --orange: #f97316; --red: #f87171;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text);
+    font-family: Inter, ui-sans-serif, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    line-height: 1.65; }
+  body.has-vote-bar { padding-bottom: 88px; }
+  .serif { font-family: "Noto Serif CJK SC", "Songti SC", "SimSun", serif; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1200px; width: calc(100% - 32px); margin: 0 auto; }
 
-    /* ── Nav ── */
-    nav { position: sticky; top: 0; z-index: 10; border-bottom: 1px solid rgba(41,45,61,0.75); background: rgba(9,10,15,0.82); backdrop-filter: blur(18px); }
-    .nav-inner { width: min(calc(100% - 2.5rem), var(--max-width)); margin: 0 auto; min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
-    .wordmark { text-decoration: none; font-weight: 800; letter-spacing: -0.03em; }
-    .wordmark span { color: var(--green); }
-    .nav-links { display: flex; align-items: center; gap: 1.25rem; color: var(--muted); font-size: 0.9rem; }
-    .nav-links a { text-decoration: none; }
-    .nav-links a:hover, .nav-links a:focus-visible { color: var(--text); }
-    .language-toggle { min-width: 42px; padding: 0.35rem 0.6rem; border: 1px solid var(--border); border-radius: 7px; background: var(--surface); color: var(--text); font: inherit; font-weight: 750; cursor: pointer; }
-    .language-toggle:hover, .language-toggle:focus-visible { border-color: var(--green); }
+  nav { border-bottom: 1px solid var(--border); background: rgba(9,10,15,.92); }
+  .nav-inner { max-width: 1200px; width: calc(100% - 32px); margin: 0 auto; height: 64px; display: flex; align-items: center; justify-content: space-between; }
+  .wordmark { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+  .wordmark b { color: var(--green); }
+  .wordmark small { display: block; font-size: 11px; font-weight: 500; color: var(--muted); letter-spacing: .14em; }
+  .nav-links { display: flex; gap: 26px; color: var(--muted); font-size: 14px; align-items: center; }
+  .nav-links a { color: var(--muted); }
+  .nav-links a:hover { color: var(--text); }
+  .nav-links a.active { color: var(--text); font-weight: 700; }
+  .btn { display: inline-block; padding: 9px 18px; border-radius: 9px; background: var(--purple); color: #fff !important; font-size: 14px; font-weight: 700; border: none; cursor: pointer; font-family: inherit; }
+  .btn:hover { background: #7567ef; }
+  .button { display: inline-flex; align-items: center; min-height: 44px; padding: 0.6rem 1.15rem; border: 1px solid var(--border); border-radius: 9px; background: var(--surface); color: var(--text); font-size: 0.92rem; font-weight: 700; transition: border-color 160ms ease, background 160ms ease; }
+  .button.primary { border-color: transparent; background: var(--purple); color: #fff; }
+  .button:hover { border-color: var(--purple); background: var(--surface-strong); }
+  .button.primary:hover { background: #7567ef; }
 
-    /* ── Layout ── */
-    main { overflow: hidden; }
-    .container { width: min(calc(100% - 2.5rem), var(--max-width)); margin: 0 auto; }
+  footer { border-top: 1px solid var(--border); padding: 26px 0 36px; color: var(--muted); font-size: 13px; margin-top: 40px; }
+  footer .f-top { display: flex; justify-content: space-between; gap: 40px; margin-bottom: 18px; }
+  footer b { color: var(--text); }
+  .tucked { border-top: 1px dashed var(--border); padding-top: 16px; display: flex; gap: 26px; align-items: baseline; flex-wrap: wrap; }
+  .tucked a { font-size: 13px; }
+  .tucked a:hover { color: var(--text); }
 
-    /* ── Hero ── */
-    .hero { min-height: 72vh; display: grid; grid-template-columns: 1.25fr 0.75fr; align-items: center; gap: 4rem; padding: 7rem 0 5rem; }
-    .eyebrow { margin: 0 0 1.25rem; color: var(--green); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; }
-    h1, h2, h3, p { margin-top: 0; }
-    h1 { max-width: 760px; margin-bottom: 1.5rem; font-size: clamp(3rem,8vw,6.6rem); line-height: 0.98; letter-spacing: -0.065em; }
-    h1 span { background: linear-gradient(120deg, var(--purple), var(--green)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .hero-copy { max-width: 680px; margin-bottom: 2rem; color: var(--muted); font-size: clamp(1.05rem,2vw,1.22rem); }
-    .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
-    .button { display: inline-flex; align-items: center; min-height: 46px; padding: 0.65rem 1.15rem; border: 1px solid var(--border); border-radius: 9px; background: var(--surface); text-decoration: none; font-size: 0.92rem; font-weight: 750; transition: transform 160ms ease, border-color 160ms ease, background 160ms ease; }
-    .button.primary { border-color: transparent; background: var(--purple); color: #fff; }
-    .button:hover, .button:focus-visible { transform: translateY(-2px); border-color: var(--purple); background: var(--surface-strong); }
-    .button.primary:hover, .button.primary:focus-visible { background: #7567ef; }
+  /* ── 栏目首页 ── */
+  .column-hero { padding: 56px 0 36px; max-width: 860px; }
+  .eyebrow { color: var(--green); font-size: 12px; font-weight: 800; letter-spacing: .16em; margin-bottom: 16px; }
+  .column-hero h1 { font-size: 40px; line-height: 1.3; letter-spacing: -0.01em; margin-bottom: 16px; }
+  .column-hero .lede { color: var(--muted); font-size: 16.5px; margin-bottom: 24px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  section.block { padding: 28px 0; border-top: 1px solid var(--border); }
+  .sec-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 8px; }
+  .sec-head h2 { font-size: 20px; letter-spacing: -0.01em; }
+  a.row { display: flex; align-items: baseline; gap: 18px; padding: 16px 0; border-top: 1px solid var(--border); }
+  a.row:first-of-type { border-top: none; }
+  a.row:hover h3 { color: var(--green); }
+  .row .date { color: var(--green); font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .row h3 { font-size: 18px; line-height: 1.45; }
+  .row .why { color: var(--muted); font-size: 13.5px; margin-top: 3px; }
+  .row .row-counts { color: var(--muted); font-size: 12.5px; margin-top: 6px; }
+  .row .src { margin-left: auto; color: var(--muted); font-size: 12.5px; white-space: nowrap; text-align: right; }
+  .badge-short { display: inline-block; background: rgba(249,115,22,0.16); color: var(--orange); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.08em; padding: 0.15rem 0.55rem; border-radius: 99px; margin-left: 0.5rem; vertical-align: 0.1rem; }
 
-    /* Terminal */
-    .terminal { border: 1px solid var(--border); border-radius: 18px; background: linear-gradient(145deg, rgba(23,26,37,0.96), rgba(13,15,22,0.96)); box-shadow: 0 30px 80px rgba(0,0,0,0.35); overflow: hidden; transform: rotate(1.5deg); }
-    .terminal-bar { padding: 0.8rem 1rem; border-bottom: 1px solid var(--border); color: var(--muted); font: 0.75rem ui-monospace,SFMono-Regular,Menlo,monospace; }
-    .terminal pre { margin: 0; padding: 1.6rem; overflow-x: auto; color: #cbd1df; font: 0.79rem/1.9 ui-monospace,SFMono-Regular,Menlo,monospace; }
-    .terminal .command { color: var(--green); }
-    .terminal .value { color: var(--purple); }
+  /* ── 订阅 ── */
+  .subscribe { margin-top: 8px; padding: 26px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); scroll-margin-top: 16px; }
+  .subscribe h3 { font-size: 19px; margin-bottom: 8px; }
+  .subscribe p { color: var(--muted); font-size: 14px; margin-bottom: 14px; }
+  .subscribe form { display: flex; gap: 10px; flex-wrap: wrap; }
+  .subscribe input[type="email"] { flex: 1; min-width: 220px; padding: 10px 14px; border-radius: 9px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font-size: 14px; font-family: inherit; }
+  .subscribe .note { font-size: 13px; margin: 10px 0 0; }
 
-    /* ── Section shared ── */
-    section { padding: 5rem 0; }
-    .section-heading { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 3rem; margin-bottom: 2.5rem; }
-    h2 { margin-bottom: 0; font-size: clamp(2rem,5vw,3.8rem); line-height: 1.05; letter-spacing: -0.045em; }
-    .section-heading p { margin-bottom: 0; color: var(--muted); }
-
-    /* Sub-label (shared by academy and projects) */
-    .sub-label { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 1.75rem 0 0.75rem; }
-    .sub-label:first-of-type { margin-top: 0; }
-
-    /* ── Academy banner ── */
-    .academy-banner { position: relative; overflow: hidden; border: 1px solid rgba(139,124,255,0.3); border-radius: 20px; background: linear-gradient(135deg, rgba(139,124,255,0.12) 0%, rgba(72,214,176,0.06) 100%); padding: 2.5rem; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2rem; }
-    .academy-banner::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 80% 50%, rgba(139,124,255,0.08), transparent 60%); pointer-events: none; }
-    .academy-badge { display: inline-flex; align-items: center; gap: 0.4rem; background: rgba(139,124,255,0.2); color: var(--purple); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.25rem 0.7rem; border-radius: 99px; margin-bottom: 1rem; }
-    .academy-banner h3 { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 0.5rem; }
-    .academy-banner p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.25rem; }
-    .academy-stats { display: flex; gap: 2rem; flex-wrap: wrap; }
-    .a-stat { text-align: center; }
-    .a-stat-num { font-size: 1.5rem; font-weight: 800; color: var(--purple); letter-spacing: -0.04em; display: block; }
-    .a-stat-label { font-size: 0.75rem; color: var(--muted); }
-    .academy-cta { flex-shrink: 0; text-align: center; }
-    .academy-cta .button.primary { font-size: 1rem; padding: 0.85rem 1.75rem; }
-
-    /* ── Course grid ── */
-    .course-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.5rem; }
-    .course-card { display: flex; flex-direction: column; padding: 1.5rem; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); text-decoration: none; transition: border-color 200ms, background 200ms, transform 160ms; }
-    .course-card:hover { border-color: var(--purple); background: var(--surface-strong); transform: translateY(-2px); }
-    .c-icon { font-size: 1.75rem; margin-bottom: 0.85rem; }
-    .c-level { display: inline-flex; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.18rem 0.5rem; border-radius: 99px; margin-bottom: 0.6rem; }
-    .level-beginner { background: rgba(72,214,176,0.15); color: var(--green); }
-    .level-intermediate { background: rgba(139,124,255,0.15); color: var(--purple); }
-    .level-advanced { background: rgba(249,115,22,0.15); color: var(--orange); }
-    .course-card h3 { font-size: 1rem; font-weight: 750; letter-spacing: -0.02em; margin-bottom: 0.4rem; }
-    .course-card p { font-size: 0.85rem; color: var(--muted); flex: 1; margin-bottom: 1rem; line-height: 1.6; }
-    .course-footer { display: flex; align-items: center; justify-content: space-between; font-size: 0.75rem; color: var(--muted); margin-top: auto; }
-    .course-arrow { color: var(--green); font-size: 0.9rem; }
-
-    /* ── Projects ── */
-    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1rem; }
-    .project { display: flex; min-height: 240px; flex-direction: column; padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: rgba(17,19,27,0.86); text-decoration: none; transition: border-color 200ms, background 200ms, transform 160ms; }
-    .project:hover { border-color: var(--purple); background: var(--surface-strong); transform: translateY(-2px); }
-    .project.featured { grid-column: 1 / -1; min-height: auto; background: linear-gradient(145deg, rgba(139,124,255,0.14), transparent 52%), var(--surface); }
-    .project.featured:hover { border-color: var(--purple); }
-    .project-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
-    .tag { padding: 0.28rem 0.62rem; border: 1px solid var(--border); border-radius: 999px; color: var(--muted); font-size: 0.74rem; }
-    .project h3 { margin-bottom: 0.6rem; font-size: 1.3rem; letter-spacing: -0.025em; }
-    .project p { color: var(--muted); font-size: 0.92rem; flex: 1; }
-    .project-link { width: fit-content; margin-top: 1.25rem; color: var(--green); text-decoration: none; font-weight: 750; font-size: 0.9rem; }
-    .project:hover .project-link { text-decoration: underline; text-underline-offset: 0.25rem; }
-    .project-year { font-size: 0.78rem; color: var(--muted); padding: 0.28rem 0.62rem; border: 1px solid var(--border); border-radius: 999px; }
-
-    /* Game accent colours */
-    .project.game-moon  { border-color: rgba(72,214,176,0.2); }
-    .project.game-pack  { border-color: rgba(139,124,255,0.2); }
-    .project.game-rescue { border-color: rgba(249,115,22,0.2); }
-    .project.game-school { border-color: rgba(56,189,248,0.2); }
-    .project.game-moon:hover  { border-color: var(--green); }
-    .project.game-pack:hover  { border-color: var(--purple); }
-    .project.game-rescue:hover { border-color: var(--orange); }
-    .project.game-school:hover { border-color: #38bdf8; }
-
-    /* ── About ── */
-    .about { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-    .panel { padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
-    .panel h3 { margin-bottom: 0.75rem; }
-    .panel p, .panel li { color: var(--muted); font-size: 0.92rem; }
-    .panel ul { margin: 0; padding-left: 1.2rem; }
-    .contact-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
-
-    /* ── Footer ── */
-    footer { padding: 3rem 0 4rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
-    .footer-inner { display: flex; justify-content: space-between; gap: 1rem; }
-
-    /* ── Responsive ── */
-    @media (max-width: 760px) {
-      .nav-links a { display: none; }
-      .hero, .section-heading, .about { grid-template-columns: 1fr; }
-      .hero { min-height: auto; gap: 3rem; padding: 5rem 0 3rem; }
-      .terminal { transform: none; }
-      .project-grid, .course-grid { grid-template-columns: 1fr; }
-      .project.featured { grid-column: auto; }
-      .academy-banner { grid-template-columns: 1fr; }
-      .academy-cta { text-align: left; }
-      .footer-inner { flex-direction: column; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .button, .project, .course-card { transition: none; }
-    }
-  </style>
-  <style>
-    /* ── AI 落地精读栏目 ── */
-    .reading-hero { padding: 5rem 0 3rem; }
-    .reading-hero h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); }
-    .meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; color: var(--muted); font-size: 0.88rem; margin: 1rem 0 0; }
-    .meta a { color: var(--green); }
-    .article-list { display: grid; gap: 1rem; }
-    .article-card { display: block; padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); text-decoration: none; transition: border-color 200ms, background 200ms, transform 160ms; }
-    .article-card:hover { border-color: var(--purple); background: var(--surface-strong); transform: translateY(-2px); }
-    .article-card h3 { font-size: 1.4rem; letter-spacing: -0.02em; margin-bottom: 0.5rem; }
-    .article-card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1rem; }
-    .article-card .meta { margin: 0 0 0.75rem; }
-    .coming { padding: 1.5rem 2rem; border: 1px dashed var(--border); border-radius: 18px; color: var(--muted); font-size: 0.92rem; }
-    .callout { padding: 1.25rem 1.5rem; border: 1px solid rgba(139,124,255,0.35); border-radius: 14px; background: rgba(139,124,255,0.08); margin: 1.5rem 0; font-size: 0.92rem; }
-    .callout p { margin-bottom: 0.5rem; }
-    .callout p:last-child { margin-bottom: 0; }
-    .todo-box { padding: 1.25rem 1.5rem; border: 1px dashed rgba(249,115,22,0.55); border-radius: 14px; background: rgba(249,115,22,0.06); margin: 1.5rem 0; font-size: 0.92rem; }
-    .todo-box p { margin-bottom: 0.5rem; }
-    .todo-box p:last-child { margin-bottom: 0; }
-    .article-body { max-width: 760px; }
-    .article-body h2 { font-size: 1.6rem; margin: 2.5rem 0 1rem; letter-spacing: -0.02em; }
-    .article-body h3 { font-size: 1.15rem; margin: 2rem 0 0.75rem; }
-    .article-body p { color: #d6dae6; margin-bottom: 1rem; }
-    .article-body ul { color: #d6dae6; margin: 0 0 1rem; padding-left: 1.3rem; }
-    .article-body li { margin-bottom: 0.5rem; }
-    .article-body blockquote { margin: 1rem 0; padding: 0.9rem 1.2rem; border-left: 3px solid var(--purple); background: var(--surface); border-radius: 0 12px 12px 0; color: var(--muted); font-size: 0.9rem; }
-    .article-body blockquote p { color: var(--muted); margin-bottom: 0.5rem; }
-    .article-body blockquote p:last-child { margin-bottom: 0; }
-    .article-body blockquote ul { color: var(--muted); font-size: 0.9rem; }
-    .article-body table { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.75rem 0; }
-    .article-body th, .article-body td { border: 1px solid var(--border); padding: 0.35rem 0.5rem; text-align: left; }
-    .article-body th { background: var(--surface-strong); }
-    figure { margin: 1.5rem 0; }
-    figure img { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 14px; background: #fff; }
-    figcaption { margin-top: 0.6rem; color: var(--muted); font-size: 0.85rem; }
-    .subscribe { margin-top: 3rem; padding: 2rem; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
-    .subscribe h3 { margin-bottom: 0.5rem; }
-    .subscribe p { color: var(--muted); font-size: 0.92rem; }
-    .subscribe form { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; }
-    .subscribe input[type="email"] { flex: 1 1 240px; min-height: 46px; padding: 0.6rem 0.9rem; border: 1px solid var(--border); border-radius: 9px; background: var(--surface-strong); color: var(--text); font: inherit; font-size: 0.92rem; }
-    .subscribe input[type="email"]:focus { outline: 2px solid var(--purple); outline-offset: 1px; }
-    .subscribe .note { width: 100%; margin: 0.25rem 0 0; font-size: 0.85rem; }
-    .related { margin-top: 3rem; }
-    .related h3 { margin-bottom: 1rem; }
-    .back-link { display: inline-block; margin: 1.5rem 0 0; color: var(--green); text-decoration: none; font-weight: 750; font-size: 0.9rem; }
-    .back-link:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
-  </style>
-  <style>
-  /* ── 精读文章排版 v2（编辑级）── */
-  .article-body { max-width: 720px; font-size: 1.05rem; line-height: 1.85; }
-  .article-body h1 { font-size: clamp(1.85rem, 4.5vw, 2.5rem); line-height: 1.28; letter-spacing: -0.02em; margin: 0.6rem 0 0.4rem; }
-  .article-body .meta { margin: 0.9rem 0 0; }
-  .article-body h2 { font-size: 1.45rem; margin: 3rem 0 1.1rem; padding-top: 1.6rem; border-top: 1px solid var(--border); letter-spacing: -0.02em; line-height: 1.35; }
+  /* ── 文章页 ── */
+  .back-link { display: inline-block; margin: 28px 0 6px; color: var(--muted); font-size: 14px; font-weight: 700; }
+  .back-link:hover { color: var(--green); }
+  .article-body { max-width: 760px; font-size: 1.05rem; line-height: 1.85; }
+  .article-body .eyebrow { color: var(--green); font-size: 12px; font-weight: 800; letter-spacing: .16em; margin-bottom: 10px; }
+  .article-body h1 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); line-height: 1.3; letter-spacing: -0.01em; margin: 0 0 0.5rem; font-family: "Noto Serif CJK SC", "Songti SC", "SimSun", serif; }
+  .meta { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; color: var(--muted); font-size: 0.88rem; margin: 0.9rem 0 0; }
+  .meta a { color: var(--green); }
+  .meta a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+  .callout { padding: 1.1rem 1.35rem; border: 1px solid rgba(139,124,255,0.35); border-radius: 14px; background: rgba(139,124,255,0.08); margin: 1.5rem 0; font-size: 0.95rem; line-height: 1.7; }
+  .callout p { margin-bottom: 0; }
+  .article-body h2 { font-size: 1.5rem; margin: 3rem 0 1.1rem; padding-top: 1.6rem; border-top: 1px solid var(--border); letter-spacing: -0.01em; line-height: 1.35; font-family: "Noto Serif CJK SC", "Songti SC", "SimSun", serif; }
   .article-body h3 { font-size: 1.18rem; margin: 2rem 0 0.75rem; line-height: 1.5; }
   .article-body p { color: #dde1ea; margin-bottom: 1.05rem; font-size: 1.05rem; line-height: 1.85; }
   .article-body p strong { color: var(--text); }
+  .article-body a { color: var(--green); }
+  .article-body a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
   .article-body ul, .article-body ol { color: #dde1ea; margin: 0 0 1.1rem; padding-left: 1.35rem; line-height: 1.8; }
   .article-body li { margin-bottom: 0.6rem; }
   .article-body li strong { color: var(--text); }
+  .article-body blockquote { margin: 1rem 0; padding: 0.9rem 1.2rem; border-left: 3px solid var(--purple); background: var(--surface); border-radius: 0 12px 12px 0; color: var(--muted); font-size: 0.95rem; }
+  .article-body blockquote p { color: var(--muted); margin-bottom: 0.5rem; }
+  .article-body blockquote p:last-child { margin-bottom: 0; }
+  .article-body table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin: 0.9rem 0 1.2rem; }
+  .article-body th, .article-body td { border: 1px solid var(--border); padding: 0.45rem 0.6rem; text-align: left; }
+  .article-body th { background: var(--surface-strong); }
+  .article-body code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.9em; background: var(--surface-strong); padding: 0.1em 0.35em; border-radius: 5px; }
+  .article-body pre { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.2rem; overflow-x: auto; margin: 0 0 1.1rem; }
+  .article-body pre code { background: none; padding: 0; }
+  .article-body hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
   .num-head { font-size: 1.14rem !important; line-height: 1.6 !important; margin: 1.9rem 0 0.6rem !important; }
   .lead-in { margin-top: 1.6rem !important; }
   .lead { font-size: 1.17rem !important; line-height: 1.75 !important; color: var(--text) !important; border-left: 3px solid var(--green); padding-left: 1.1rem; margin: 1.4rem 0 !important; }
@@ -239,159 +136,183 @@
   .verdict h2 { border-top: none; padding-top: 0; margin: 0 0 0.9rem; font-size: 1.25rem; }
   .verdict p { margin-bottom: 0.9rem; }
   .verdict p:last-child { margin-bottom: 0; }
-  .callout { font-size: 0.95rem; line-height: 1.7; }
   .article-nav { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
-  .article-nav a { color: var(--green); text-decoration: none; font-weight: 700; font-size: 0.92rem; line-height: 1.5; }
+  .article-nav a { color: var(--green); font-weight: 700; font-size: 0.92rem; line-height: 1.5; }
   .article-nav a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
   .article-nav .next { text-align: right; }
+  .related { margin-top: 2.5rem; }
+  .related h3 { font-size: 1.05rem; margin-bottom: 0.9rem; }
   .related-list { list-style: none; padding: 0 !important; margin: 0; }
   .related-list li { margin-bottom: 0.7rem; }
-  .related-list a { color: var(--green); text-decoration: none; font-weight: 700; }
+  .related-list a { color: var(--green); font-weight: 700; }
   .related-list a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
   .related-list .r-meta { color: var(--muted); font-size: 0.85rem; margin-left: 0.5rem; }
-  .badge-short { display: inline-block; background: rgba(249,115,22,0.16); color: var(--orange); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.2rem 0.55rem; border-radius: 99px; margin-left: 0.5rem; vertical-align: 0.1rem; }
-  .group-title { font-size: 1.05rem; font-weight: 800; letter-spacing: -0.01em; margin: 2.25rem 0 1rem; color: var(--text); }
-  .group-title:first-of-type { margin-top: 0; }
-  .interaction { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
-  .interaction h3 { margin-top: 0; }
-  .interaction .interaction-note { color: var(--muted); font-size: 0.9rem; }
-  .like-row { display: flex; align-items: center; gap: 0.9rem; margin: 0 0 1.4rem; }
-  .like-btn { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.55rem 1.15rem; border-radius: 99px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.95rem; font-weight: 700; cursor: pointer; }
-  .like-btn:hover { border-color: var(--purple); }
-  .like-btn.liked { background: rgba(72,214,176,0.14); border-color: var(--green); color: var(--green); }
-  .like-hint { color: var(--muted); font-size: 0.9rem; }
-  .card-counts { color: var(--muted); font-size: 0.85rem; margin-top: 0.6rem; }
+
+  /* ── 赞 / 踩 ── */
+  .vote-row { display: flex; align-items: center; gap: 10px; margin: 4px 0 14px; }
+  .vote-btn { display: inline-flex; align-items: center; gap: 7px; padding: 8px 16px; border-radius: 99px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit; transition: border-color 160ms ease, background 160ms ease, color 160ms ease; }
+  .vote-btn:hover { border-color: var(--purple); }
+  .vote-btn .n { font-variant-numeric: tabular-nums; }
+  .vote-btn.on-like { background: rgba(72,214,176,0.14); border-color: var(--green); color: var(--green); }
+  .vote-btn.on-dislike { background: rgba(248,113,113,0.12); border-color: var(--red); color: var(--red); }
+  .vote-bar { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(14px + env(safe-area-inset-bottom, 0px)); z-index: 50;
+    display: flex; align-items: center; gap: 4px; padding: 6px;
+    background: rgba(17,19,27,.92); border: 1px solid var(--border); border-radius: 99px;
+    box-shadow: 0 10px 32px rgba(0,0,0,.45); backdrop-filter: blur(12px); }
+  .vote-bar button { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 8px 16px; border-radius: 99px; border: none; background: transparent; color: var(--muted); font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit; transition: background 160ms ease, color 160ms ease; }
+  .vote-bar button:hover { color: var(--text); background: var(--surface-strong); }
+  .vote-bar button .n { font-variant-numeric: tabular-nums; }
+  .vote-bar button.on-like { background: rgba(72,214,176,0.16); color: var(--green); }
+  .vote-bar button.on-dislike { background: rgba(248,113,113,0.14); color: var(--red); }
+  .vote-bar .sep { width: 1px; height: 22px; background: var(--border); }
+
+  /* ── 互动区 / 评论 ── */
+  .interaction { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); scroll-margin-top: 16px; }
+  .interaction > h3 { font-size: 1.2rem; margin-bottom: 1rem; }
+  .comments { margin-top: 2rem; }
+  .comments-title { font-size: 1.05rem; margin-bottom: 1rem; }
+  .comment-count { color: var(--muted); font-size: 0.9rem; font-weight: 600; }
+  .comment-form { display: grid; gap: 10px; margin-bottom: 1.4rem; }
+  .comment-form input[type="text"], .comment-form textarea {
+    width: 100%; padding: 11px 14px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); font-size: 15px; font-family: inherit; line-height: 1.6; }
+  .comment-form textarea { resize: vertical; min-height: 88px; }
+  .comment-form input:focus, .comment-form textarea:focus { outline: none; border-color: var(--purple); }
+  .comment-honeypot { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .comment-form-row { display: flex; align-items: center; gap: 14px; }
+  .comment-tip { color: var(--muted); font-size: 13px; }
+  .comment-form-row .btn { margin-left: auto; padding: 10px 22px; }
+  .comment-form-row .btn:disabled { opacity: .55; cursor: default; }
+  .comment-note { color: var(--red); font-size: 13px; min-height: 1em; }
+  .comment-list { display: grid; }
+  .comment-item { padding: 14px 0; border-top: 1px solid var(--border); }
+  .comment-item:first-child { border-top: none; padding-top: 2px; }
+  .comment-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 4px; }
+  .comment-name { font-weight: 700; font-size: 14px; }
+  .comment-time { color: var(--muted); font-size: 12px; }
+  .comment-text { color: #dde1ea; font-size: 15px; line-height: 1.7; white-space: pre-wrap; word-break: break-word; }
+  .comment-empty { color: var(--muted); font-size: 14px; padding: 6px 0 2px; }
+
   @media (max-width: 760px) {
+    .nav-inner { height: auto; flex-wrap: wrap; padding: 12px 0; gap: 10px; }
+    .nav-links { gap: 14px; flex-wrap: wrap; font-size: 13px; }
+    .column-hero { padding: 36px 0 28px; }
+    .column-hero h1 { font-size: 29px; }
+    a.row { flex-wrap: wrap; gap: 6px; }
+    .row .src { margin-left: 0; text-align: left; }
     .article-body { font-size: 1rem; }
     .article-body p { font-size: 1rem; line-height: 1.8; }
     .article-body h1 { font-size: 1.7rem; }
     .article-body h2 { font-size: 1.3rem; margin-top: 2.4rem; }
     .verdict { padding: 1.25rem; }
-    .article-card { padding: 1.5rem; }
     .article-nav { flex-direction: column; }
     .article-nav .next { text-align: left; }
+    .vote-bar { left: 12px; right: 12px; transform: none; justify-content: space-between; }
+    .vote-bar button { flex: 1; justify-content: center; min-height: 44px; }
+    footer .f-top { flex-direction: column; gap: 8px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .button, .vote-btn, .vote-bar button { transition: none; }
   }
 </style>
 </head>
 <body>
-  <nav aria-label="Primary navigation">
-    <div class="container nav-inner">
-      <a class="wordmark" href="/">Bob<span>Pan</span></a>
-      <div class="nav-links">
-        <a href="/">首页</a>
-        <a href="/ai-reading/">精读</a>
-        <a href="/play-ai-school/">课程</a>
-        <a href="https://github.com/clawbobot" rel="me">GitHub</a>
-      </div>
+<nav>
+  <div class="nav-inner">
+    <a class="wordmark" href="/">企业 AI <b>转型简报</b><small>企业内部的人，怎么用 AI 做转型</small></a>
+    <div class="nav-links">
+      <a href="/ai-reading/">前沿速览</a><a class="active" href="/ai-reading/#articles">深度精读</a><a href="/ai-reading/">多方辩证</a><a href="/play-ai-school/">AI 学院</a><a href="/ai-reading/">播客</a>
+      <a class="btn" href="/ai-reading/#subscribe">订阅</a>
     </div>
-  </nav>
-  <main id="top">
-    <div class="container">
-      <header class="reading-hero">
-        <p class="eyebrow">AI 落地精读 · 给企业 CTO 与 AI 负责人</p>
-        <h1>权威机构的一手 AI 落地内容，<span>翻成中文，讲清对中国企业怎么用。</span></h1>
-        <p class="hero-copy">监控 Anthropic、OpenAI、Google、微软等机构和大厂的一手文章，按翻译标准翻成中文精读：核心结论、关键图表、多角度辩证观点。全文翻译暂不对外发布。</p>
-        <div class="actions">
-          <a class="button primary" href="#articles">看精读</a>
-          <a class="button" href="/ai-reading/feed.xml">RSS 订阅</a>
-          <a class="button" href="#subscribe">邮件订阅</a>
-        </div>
-      </header>
+  </div>
+</nav>
+<div class="wrap">
+  <header class="column-hero">
+    <div class="eyebrow">企业 AI 转型简报</div>
+    <h1 class="serif">权威机构的一手 AI 落地内容，翻成中文，讲清对中国企业怎么用。</h1>
+    <p class="lede">每周一期深度精读，前沿每周 2–3 期，每周一期速览。每篇有核心结论、关键图表、对中国企业的借鉴和不同声音。</p>
+    <div class="actions">
+      <a class="button primary" href="#articles">看精读</a>
+      <a class="button" href="/ai-reading/feed.xml">RSS 订阅</a>
+      <a class="button" href="#subscribe">邮件订阅</a>
+    </div>
+  </header>
 
-      <section id="articles">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">最新精读</p>
-            <h2>文章</h2>
-          </div>
-          <p>每篇精读包含核心结论、按原文数据重绘的图表、对中国企业的借鉴与不同声音。</p>
-        </div>
-        <h3 class="group-title">精读</h3>
-        <div class="article-list">
-          <a class="article-card" href="/ai-reading/working-with-ai/">
-            <div class="meta"><span>Anthropic 研究院</span><span>2026-11-23</span><span>约 9 分钟</span></div>
-            <h3>与 AI 一起工作：AI 落地的分水岭不是技术，是组织</h3>
-            <p>58 家企业客户、66 场访谈：AI 价值主要来自产出增加；价值最高的用法都伴随着组织重组。</p>
-            <div class="card-counts">👍 1 · 💬 0</div>
-            <span class="project-link">读精读 →</span>
-          </a>
-          <a class="article-card" href="/ai-reading/organizational-ai-gap/">
-            <div class="meta"><span>One Useful Thing</span><span>2026-11-30</span><span>约 14 分钟</span></div>
-            <h3>组织 AI 鸿沟：个人快了 10–100 倍，组织却跟不上</h3>
-            <p>个人效率涨 10–100 倍、组织却内耗：2×2 框架回答怎么把少数人的 AI 红利变成全公司的组织能力。</p>
-            <div class="card-counts">👍 1 · 💬 0</div>
-            <span class="project-link">读精读 →</span>
-          </a>
-          <a class="article-card" href="/ai-reading/state-of-ai-2026/">
-            <div class="meta"><span>德勤 AI 研究院</span><span>2026-10-29</span><span>约 9 分钟</span></div>
-            <h3>企业人工智能的 ROI 算账时刻：快了，但没变</h3>
-            <p>81% 的企业决策更快了，只有 25% 在深度转型——ROI 正在分化，卡在工作重组与问责治理。</p>
-            <div class="card-counts">👍 0 · 💬 0</div>
-            <span class="project-link">读精读 →</span>
-          </a>
-          <a class="article-card" href="/ai-reading/ai-changing-work/">
-            <div class="meta"><span>麦肯锡《McKinsey Quarterly》</span><span>2026-10-05</span><span>约 9 分钟</span></div>
-            <h3>AI 改变了工作，现在轮到组织改变</h3>
-            <p>个人生产力涨了、利润表没动：智能体松动了组织的三约束，四个转变把组织本身重想一遍。</p>
-            <div class="card-counts">👍 0 · 💬 0</div>
-            <span class="project-link">读精读 →</span>
-          </a>
-          <a class="article-card" href="/ai-reading/winning-enterprise-ai/">
-            <div class="meta"><span>BCG</span><span>2026-09-30</span><span>约 8 分钟</span></div>
-            <h3>赢得企业 AI 落地的公式：战略清晰度 + 落地应用</h3>
-            <p>战略清晰度 + 落地应用，AI 价值是其余公司的 5 倍；42% 的企业想给智能体自主权，只有 5% 备齐了管控。</p>
-            <div class="card-counts">👍 0 · 💬 0</div>
-            <span class="project-link">读精读 →</span>
-          </a>
-        </div>
-        <h3 class="group-title">每周速览</h3>
-        <div class="article-list">
-          <a class="article-card" href="/ai-reading/demand-for-frontier-intelligence/">
-            <div class="meta"><span>OpenAI Economic Research</span><span>2026-12-02</span><span>约 3 分钟</span></div>
-            <h3>企业正在把用量转向大推理模型<span class="badge-short">短篇</span></h3>
-            <p>企业正在把用量转向大推理模型：7 个月涨 3.5 倍，技术岗最先行。</p>
-            <div class="card-counts">👍 0 · 💬 0</div>
-            <span class="project-link">读短篇 →</span>
-          </a>
-        </div>
-      </section>
+  <section class="block" id="articles">
+    <div class="sec-head"><h2 class="serif">深度精读</h2></div>
+    <a class="row" href="/ai-reading/organizational-ai-gap/">
+      <span class="date">11-30</span>
+      <div><h3 class="serif">组织 AI 鸿沟：个人快了 10–100 倍，组织却跟不上</h3><div class="why">个人效率涨 10–100 倍、组织却内耗：2×2 框架回答怎么把少数人的 AI 红利变成全公司的组织能力。</div><div class="row-counts">👍 1 · 💬 0</div></div>
+      <span class="src">One Useful Thing · 精读</span>
+    </a>
+    <a class="row" href="/ai-reading/working-with-ai/">
+      <span class="date">11-23</span>
+      <div><h3 class="serif">与 AI 一起工作：AI 落地的分水岭不是技术，是组织</h3><div class="why">58 家企业客户、66 场访谈：AI 价值主要来自产出增加；价值最高的用法都伴随着组织重组。</div><div class="row-counts">👍 1 · 💬 0</div></div>
+      <span class="src">Anthropic 研究院 · 精读</span>
+    </a>
+    <a class="row" href="/ai-reading/state-of-ai-2026/">
+      <span class="date">10-29</span>
+      <div><h3 class="serif">企业人工智能的 ROI 算账时刻：快了，但没变</h3><div class="why">81% 的企业决策更快了，只有 25% 在深度转型——ROI 正在分化，卡在工作重组与问责治理。</div><div class="row-counts">👍 0 · 💬 0</div></div>
+      <span class="src">德勤 AI 研究院 · 精读</span>
+    </a>
+    <a class="row" href="/ai-reading/ai-changing-work/">
+      <span class="date">10-05</span>
+      <div><h3 class="serif">AI 改变了工作，现在轮到组织改变</h3><div class="why">个人生产力涨了、利润表没动：智能体松动了组织的三约束，四个转变把组织本身重想一遍。</div><div class="row-counts">👍 0 · 💬 0</div></div>
+      <span class="src">麦肯锡《McKinsey Quarterly》 · 精读</span>
+    </a>
+    <a class="row" href="/ai-reading/winning-enterprise-ai/">
+      <span class="date">09-30</span>
+      <div><h3 class="serif">赢得企业 AI 落地的公式：战略清晰度 + 落地应用</h3><div class="why">战略清晰度 + 落地应用，AI 价值是其余公司的 5 倍；42% 的企业想给智能体自主权，只有 5% 备齐了管控。</div><div class="row-counts">👍 0 · 💬 0</div></div>
+      <span class="src">BCG · 精读</span>
+    </a>
+  </section>
 
-      <section class="subscribe" id="subscribe">
-      <h3>订阅更新</h3>
-      <p>新精读发布时，RSS 会第一时间更新。填邮箱后会打开你的邮件客户端发送一封订阅请求。</p>
+  <section class="block">
+    <div class="sec-head"><h2 class="serif">每周速览</h2></div>
+    <a class="row" href="/ai-reading/demand-for-frontier-intelligence/">
+      <span class="date">12-02</span>
+      <div><h3 class="serif">企业正在把用量转向大推理模型<span class="badge-short">短篇</span></h3><div class="why">企业正在把用量转向大推理模型：7 个月涨 3.5 倍，技术岗最先行。</div><div class="row-counts">👍 0 · 💬 0</div></div>
+      <span class="src">OpenAI Economic Research · 短篇</span>
+    </a>
+  </section>
+
+  <section class="block">
+    <section class="subscribe" id="subscribe">
+      <h3 class="serif">订阅更新</h3>
+      <p>每周一期深度精读，前沿每周 2–3 期。RSS 第一时间更新；填邮箱后会打开你的邮件客户端发送一封订阅请求。</p>
       <p><a class="button" href="/ai-reading/feed.xml">RSS 订阅</a></p>
       <form id="subscribe-form">
         <input type="email" name="email" required placeholder="你的邮箱" aria-label="邮箱">
         <button class="button primary" type="submit">邮件订阅</button>
-        <p class="note" id="subscribe-note"></p>
       </form>
+      <p class="note" id="subscribe-note"></p>
     </section>
     <script>
-      // 邮件订阅：最简单的可用方案（mailto），收件箱 jadetreer@gmail.com。
+      // 邮件订阅：mailto 方案，收件箱 jadetreer@gmail.com。
       const SUBSCRIBE_EMAIL = "jadetreer@gmail.com";
       const subForm = document.getElementById("subscribe-form");
       const subNote = document.getElementById("subscribe-note");
       subForm.addEventListener("submit", function (e) {
         e.preventDefault();
         const email = subForm.email.value.trim();
-        if (!SUBSCRIBE_EMAIL) {
-          subNote.textContent = "邮件订阅即将开通，请先使用 RSS 订阅。";
-          return;
-        }
         location.href = "mailto:" + SUBSCRIBE_EMAIL
-          + "?subject=" + encodeURIComponent("订阅 AI 落地精读")
-          + "&body=" + encodeURIComponent("请为以下邮箱订阅 AI 落地精读更新：" + email);
+          + "?subject=" + encodeURIComponent("订阅企业 AI 转型简报")
+          + "&body=" + encodeURIComponent("请为以下邮箱订阅企业 AI 转型简报更新：" + email);
         subNote.textContent = "正在打开邮件客户端，请发送这封订阅邮件完成订阅。";
       });
     </script>
-    </div>
-  </main>
+  </section>
+
   <footer>
-    <div class="container footer-inner">
-      <span>Bob Pan / clawbobot</span>
-      <span>AI 落地精读 · 个人、非商业的软件开发者作品集。</span>
+    <div class="f-top">
+      <div><b>企业 AI 转型简报</b> · 企业内部的人，怎么用 AI 做转型<br>每周 1 篇精读 · 前沿 2–3 期 · 速览 1 期</div>
+      <div>Bob Pan · 企业 AI 协同<br>bobot.is-a.dev</div>
+    </div>
+    <div class="tucked">
+      <a href="https://github.com/clawbobot?tab=repositories">游戏与项目</a><a href="https://github.com/clawbobot/code-puppy-cn">Code Puppy CN（开源 AI 编程助手）</a><a href="/museum/">互动展览</a><a href="https://github.com/clawbobot">关于我</a>
     </div>
   </footer>
-  <script data-goatcounter="https://bobot.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://bobot.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</div>
 </body>
 </html>
