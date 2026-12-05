@@ -1,9 +1,9 @@
 {
   "versionCode": 599,
-  "versionName": "1.4.55",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.55/ai-launcher-v1.4.55.apk",
-  "sha256": "36ae7096419d0a6b744a6894e7d79dc130ca4f768dae5eea887a381b6be2ce38",
-  "changelog": "字母导航换了新样子：右边只显示 A–D、E–H 这样的段标签，字大而完整，不再被切掉。点一段的上半截到段首字母、下半截到段尾，拖动时大气泡会报出精确字母。",
+  "versionName": "1.4.56",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.56/ai-launcher-v1.4.56.apk",
+  "sha256": "ea1c0a355c7abffed288b47410fb54b0e236334dfbb0cb778b1a3f9d4b6ce1a3",
+  "changelog": "字母导航再精修：未读信封图标比例调回自然形状，不再显得太高；段标签换成更齐整的字体，字母宽窄一致。空间够时右边直接显示全部字母，空间不够时自动切回段标签，横竖屏同一套规则。",
   "forceUpdate": false,
   "prerelease": true
 }
