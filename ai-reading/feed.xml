@@ -7,7 +7,7 @@
     <language>zh-CN</language>
     <managingEditor>Bob Pan</managingEditor>
     <atom:link href="https://bobot.is-a.dev/ai-reading/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 04 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 06 Dec 2026 00:00:00 +0800</lastBuildDate>
     <item>
       <title>企业正在把用量转向大推理模型</title>
       <link>https://bobot.is-a.dev/ai-reading/demand-for-frontier-intelligence/</link>
@@ -37,6 +37,16 @@
       <author>Bob Pan</author>
       <category>企业 AI 采用</category>
       <category>组织变革</category>
+    </item>
+    <item>
+      <title>个人智能体进公司：微软先给每个智能体发了工牌</title>
+      <link>https://bobot.is-a.dev/ai-reading/microsoft-autopilot/</link>
+      <guid isPermaLink="true">https://bobot.is-a.dev/ai-reading/microsoft-autopilot/</guid>
+      <pubDate>Thu, 04 Dec 2026 00:00:00 +0800</pubDate>
+      <description>微软把 Autopilot 发给员工时最先解决的不是“它能干什么”，而是“它是谁、谁负责、能碰什么、什么时候停”。</description>
+      <author>Bob Pan</author>
+      <category>个人智能体</category>
+      <category>内部推广</category>
     </item>
     <item>
       <title>企业人工智能的 ROI 算账时刻：快了，但没变</title>

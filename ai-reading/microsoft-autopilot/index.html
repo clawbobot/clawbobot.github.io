@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="微软把 Autopilot 发给员工时最先解决的不是“它能干什么”，而是“它是谁、谁负责、能碰什么、什么时候停”。">
+  <meta name="author" content="Bob Pan">
+  <meta name="theme-color" content="#090a0f">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://bobot.is-a.dev/ai-reading/microsoft-autopilot/">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/favicon.png">
+  <link rel="alternate" type="application/rss+xml" title="企业 AI 转型简报" href="/ai-reading/feed.xml">
+  <meta property="og:title" content="个人智能体进公司：微软先给每个智能体发了工牌 | 企业 AI 转型简报">
+  <meta property="og:description" content="微软把 Autopilot 发给员工时最先解决的不是“它能干什么”，而是“它是谁、谁负责、能碰什么、什么时候停”。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://bobot.is-a.dev/ai-reading/microsoft-autopilot/">
+  <meta property="og:image" content="https://bobot.is-a.dev/assets/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="article:published_time" content="2026-12-06">
+  <meta property="article:author" content="Bob Pan">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="个人智能体进公司：微软先给每个智能体发了工牌 | 企业 AI 转型简报">
+  <meta name="twitter:description" content="微软把 Autopilot 发给员工时最先解决的不是“它能干什么”，而是“它是谁、谁负责、能碰什么、什么时候停”。">
+  <meta name="twitter:image" content="https://bobot.is-a.dev/assets/social-card.jpg">
+  <title>个人智能体进公司：微软先给每个智能体发了工牌 | 企业 AI 转型简报</title>
+  <script type="application/ld+json">{&quot;@context&quot;: &quot;https://schema.org&quot;, &quot;@type&quot;: &quot;BlogPosting&quot;, &quot;headline&quot;: &quot;个人智能体进公司：微软先给每个智能体发了工牌&quot;, &quot;author&quot;: {&quot;@type&quot;: &quot;Person&quot;, &quot;name&quot;: &quot;Bob Pan&quot;}, &quot;datePublished&quot;: &quot;2026-12-06&quot;, &quot;inLanguage&quot;: &quot;zh-CN&quot;, &quot;url&quot;: &quot;https://bobot.is-a.dev/ai-reading/microsoft-autopilot/&quot;, &quot;isBasedOn&quot;: {&quot;@type&quot;: &quot;TechArticle&quot;, &quot;url&quot;: &quot;https://www.microsoft.com/insidetrack/blog/launching-the-personal-agent-era-how-were-rolling-out-autopilot-at-microsoft&quot;, &quot;author&quot;: {&quot;@type&quot;: &quot;Organization&quot;, &quot;name&quot;: &quot;微软 Inside Track&quot;}}}</script>
+  <style>
+  :root {
+    --bg: #090a0f; --surface: #11131b; --surface-strong: #171a25; --border: #292d3d;
+    --text: #f1f3f8; --muted: #a0a7b8;
+    --purple: #8b7cff; --green: #48d6b0; --orange: #f97316; --red: #f87171;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text);
+    font-family: Inter, ui-sans-serif, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    line-height: 1.65; }
+  body.has-vote-bar { padding-bottom: 88px; }
+  .serif { font-family: "Noto Serif CJK SC", "Songti SC", "SimSun", serif; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1200px; width: calc(100% - 32px); margin: 0 auto; }
+
+  nav { border-bottom: 1px solid var(--border); background: rgba(9,10,15,.92); }
+  .nav-inner { max-width: 1200px; width: calc(100% - 32px); margin: 0 auto; height: 64px; display: flex; align-items: center; justify-content: space-between; }
+  .wordmark { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+  .wordmark b { color: var(--green); }
+  .wordmark small { display: block; font-size: 11px; font-weight: 500; color: var(--muted); letter-spacing: .14em; }
+  .nav-links { display: flex; gap: 26px; color: var(--muted); font-size: 14px; align-items: center; }
+  .nav-links a { color: var(--muted); }
+  .nav-links a:hover { color: var(--text); }
+  .nav-links a.active { color: var(--text); font-weight: 700; }
+  .btn { display: inline-block; padding: 9px 18px; border-radius: 9px; background: var(--purple); color: #fff !important; font-size: 14px; font-weight: 700; border: none; cursor: pointer; font-family: inherit; }
+  .btn:hover { background: #7567ef; }
+  .button { display: inline-flex; align-items: center; min-height: 44px; padding: 0.6rem 1.15rem; border: 1px solid var(--border); border-radius: 9px; background: var(--surface); color: var(--text); font-size: 0.92rem; font-weight: 700; transition: border-color 160ms ease, background 160ms ease; }
+  .button.primary { border-color: transparent; background: var(--purple); color: #fff; }
+  .button:hover { border-color: var(--purple); background: var(--surface-strong); }
+  .button.primary:hover { background: #7567ef; }
+
+  footer { border-top: 1px solid var(--border); padding: 26px 0 36px; color: var(--muted); font-size: 13px; margin-top: 40px; }
+  footer .f-top { display: flex; justify-content: space-between; gap: 40px; margin-bottom: 18px; }
+  footer b { color: var(--text); }
+  .tucked { border-top: 1px dashed var(--border); padding-top: 16px; display: flex; gap: 26px; align-items: baseline; flex-wrap: wrap; }
+  .tucked a { font-size: 13px; }
+  .tucked a:hover { color: var(--text); }
+
+  /* ── 栏目首页 ── */
+  .column-hero { padding: 56px 0 36px; max-width: 860px; }
+  .eyebrow { color: var(--green); font-size: 12px; font-weight: 800; letter-spacing: .16em; margin-bottom: 16px; }
+  .column-hero h1 { font-size: 40px; line-height: 1.3; letter-spacing: -0.01em; margin-bottom: 16px; }
+  .column-hero .lede { color: var(--muted); font-size: 16.5px; margin-bottom: 24px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  section.block { padding: 28px 0; border-top: 1px solid var(--border); }
+  .sec-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 8px; }
+  .sec-head h2 { font-size: 20px; letter-spacing: -0.01em; }
+  a.row { display: flex; align-items: baseline; gap: 18px; padding: 16px 0; border-top: 1px solid var(--border); }
+  a.row:first-of-type { border-top: none; }
+  a.row:hover h3 { color: var(--green); }
+  .row .date { color: var(--green); font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .row h3 { font-size: 18px; line-height: 1.45; }
+  .row .why { color: var(--muted); font-size: 13.5px; margin-top: 3px; }
+  .row .row-counts { color: var(--muted); font-size: 12.5px; margin-top: 6px; }
+  .row .src { margin-left: auto; color: var(--muted); font-size: 12.5px; white-space: nowrap; text-align: right; }
+  .badge-short { display: inline-block; background: rgba(249,115,22,0.16); color: var(--orange); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.08em; padding: 0.15rem 0.55rem; border-radius: 99px; margin-left: 0.5rem; vertical-align: 0.1rem; }
+
+  /* ── 订阅 ── */
+  .subscribe { margin-top: 8px; padding: 26px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); scroll-margin-top: 16px; }
+  .subscribe h3 { font-size: 19px; margin-bottom: 8px; }
+  .subscribe p { color: var(--muted); font-size: 14px; margin-bottom: 14px; }
+  .subscribe form { display: flex; gap: 10px; flex-wrap: wrap; }
+  .subscribe input[type="email"] { flex: 1; min-width: 220px; padding: 10px 14px; border-radius: 9px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font-size: 14px; font-family: inherit; }
+  .subscribe .note { font-size: 13px; margin: 10px 0 0; }
+
+  /* ── 文章页 ── */
+  .back-link { display: inline-block; margin: 28px 0 6px; color: var(--muted); font-size: 14px; font-weight: 700; }
+  .back-link:hover { color: var(--green); }
+  .article-body { max-width: 760px; font-size: 1.05rem; line-height: 1.85; }
+  .article-body .eyebrow { color: var(--green); font-size: 12px; font-weight: 800; letter-spacing: .16em; margin-bottom: 10px; }
+  .article-body h1 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); line-height: 1.3; letter-spacing: -0.01em; margin: 0 0 0.5rem; font-family: "Noto Serif CJK SC", "Songti SC", "SimSun", serif; }
+  .meta { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; color: var(--muted); font-size: 0.88rem; margin: 0.9rem 0 0; }
+  .meta a { color: var(--green); }
+  .meta a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+  .callout { padding: 1.1rem 1.35rem; border: 1px solid rgba(139,124,255,0.35); border-radius: 14px; background: rgba(139,124,255,0.08); margin: 1.5rem 0; font-size: 0.95rem; line-height: 1.7; }
+  .callout p { margin-bottom: 0; }
+  .article-body h2 { font-size: 1.5rem; margin: 3rem 0 1.1rem; padding-top: 1.6rem; border-top: 1px solid var(--border); letter-spacing: -0.01em; line-height: 1.35; font-family: "Noto Serif CJK SC", "Songti SC", "SimSun", serif; }
+  .article-body h3 { font-size: 1.18rem; margin: 2rem 0 0.75rem; line-height: 1.5; }
+  .article-body p { color: #dde1ea; margin-bottom: 1.05rem; font-size: 1.05rem; line-height: 1.85; }
+  .article-body p strong { color: var(--text); }
+  .article-body a { color: var(--green); }
+  .article-body a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+  .article-body ul, .article-body ol { color: #dde1ea; margin: 0 0 1.1rem; padding-left: 1.35rem; line-height: 1.8; }
+  .article-body li { margin-bottom: 0.6rem; }
+  .article-body li strong { color: var(--text); }
+  .article-body blockquote { margin: 1rem 0; padding: 0.9rem 1.2rem; border-left: 3px solid var(--purple); background: var(--surface); border-radius: 0 12px 12px 0; color: var(--muted); font-size: 0.95rem; }
+  .article-body blockquote p { color: var(--muted); margin-bottom: 0.5rem; }
+  .article-body blockquote p:last-child { margin-bottom: 0; }
+  .article-body table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin: 0.9rem 0 1.2rem; }
+  .article-body th, .article-body td { border: 1px solid var(--border); padding: 0.45rem 0.6rem; text-align: left; }
+  .article-body th { background: var(--surface-strong); }
+  .article-body code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.9em; background: var(--surface-strong); padding: 0.1em 0.35em; border-radius: 5px; }
+  .article-body pre { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.2rem; overflow-x: auto; margin: 0 0 1.1rem; }
+  .article-body pre code { background: none; padding: 0; }
+  .article-body hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
+  .num-head { font-size: 1.14rem !important; line-height: 1.6 !important; margin: 1.9rem 0 0.6rem !important; }
+  .lead-in { margin-top: 1.6rem !important; }
+  .lead { font-size: 1.17rem !important; line-height: 1.75 !important; color: var(--text) !important; border-left: 3px solid var(--green); padding-left: 1.1rem; margin: 1.4rem 0 !important; }
+  .lead strong { color: var(--text); }
+  .source-meta { list-style: none; padding: 1.1rem 1.3rem !important; margin: 1.4rem 0 !important; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); font-size: 0.92rem; line-height: 1.7; }
+  .source-meta li { margin-bottom: 0.35rem; color: var(--muted); }
+  .source-meta li:last-child { margin-bottom: 0; }
+  .source-meta strong { color: var(--text); }
+  .fig-head { font-size: 1.02rem; margin: 2.25rem 0 0.8rem; color: var(--text); }
+  figure { margin: 0 0 1rem; }
+  figure img { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 14px; background: #fff; }
+  figcaption { margin-top: 0.65rem; color: var(--muted); font-size: 0.85rem; line-height: 1.65; }
+  .fig-note { font-size: 0.9rem; color: var(--muted); line-height: 1.7; }
+  .verdict { margin: 2.5rem 0; padding: 1.5rem 1.75rem; border: 1px solid rgba(72,214,176,0.35); border-radius: 16px; background: linear-gradient(135deg, rgba(72,214,176,0.07), rgba(139,124,255,0.05)); }
+  .verdict h2 { border-top: none; padding-top: 0; margin: 0 0 0.9rem; font-size: 1.25rem; }
+  .verdict p { margin-bottom: 0.9rem; }
+  .verdict p:last-child { margin-bottom: 0; }
+  .article-nav { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+  .article-nav a { color: var(--green); font-weight: 700; font-size: 0.92rem; line-height: 1.5; }
+  .article-nav a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+  .article-nav .next { text-align: right; }
+  .related { margin-top: 2.5rem; }
+  .related h3 { font-size: 1.05rem; margin-bottom: 0.9rem; }
+  .related-list { list-style: none; padding: 0 !important; margin: 0; }
+  .related-list li { margin-bottom: 0.7rem; }
+  .related-list a { color: var(--green); font-weight: 700; }
+  .related-list a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+  .related-list .r-meta { color: var(--muted); font-size: 0.85rem; margin-left: 0.5rem; }
+
+  /* ── 赞 / 踩 ── */
+  .vote-row { display: flex; align-items: center; gap: 10px; margin: 4px 0 14px; }
+  .vote-btn { display: inline-flex; align-items: center; gap: 7px; padding: 8px 16px; border-radius: 99px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit; transition: border-color 160ms ease, background 160ms ease, color 160ms ease; }
+  .vote-btn:hover { border-color: var(--purple); }
+  .vote-btn .n { font-variant-numeric: tabular-nums; }
+  .vote-btn.on-like { background: rgba(72,214,176,0.14); border-color: var(--green); color: var(--green); }
+  .vote-btn.on-dislike { background: rgba(248,113,113,0.12); border-color: var(--red); color: var(--red); }
+  .vote-bar { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(14px + env(safe-area-inset-bottom, 0px)); z-index: 50;
+    display: flex; align-items: center; gap: 4px; padding: 6px;
+    background: rgba(17,19,27,.92); border: 1px solid var(--border); border-radius: 99px;
+    box-shadow: 0 10px 32px rgba(0,0,0,.45); backdrop-filter: blur(12px); }
+  .vote-bar button { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 8px 16px; border-radius: 99px; border: none; background: transparent; color: var(--muted); font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit; transition: background 160ms ease, color 160ms ease; }
+  .vote-bar button:hover { color: var(--text); background: var(--surface-strong); }
+  .vote-bar button .n { font-variant-numeric: tabular-nums; }
+  .vote-bar button.on-like { background: rgba(72,214,176,0.16); color: var(--green); }
+  .vote-bar button.on-dislike { background: rgba(248,113,113,0.14); color: var(--red); }
+  .vote-bar .sep { width: 1px; height: 22px; background: var(--border); }
+
+  /* ── 互动区 / 评论 ── */
+  .interaction { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); scroll-margin-top: 16px; }
+  .interaction > h3 { font-size: 1.2rem; margin-bottom: 1rem; }
+  .comments { margin-top: 2rem; }
+  .comments-title { font-size: 1.05rem; margin-bottom: 1rem; }
+  .comment-count { color: var(--muted); font-size: 0.9rem; font-weight: 600; }
+  .comment-form { display: grid; gap: 10px; margin-bottom: 1.4rem; }
+  .comment-form input[type="text"], .comment-form textarea {
+    width: 100%; padding: 11px 14px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); font-size: 15px; font-family: inherit; line-height: 1.6; }
+  .comment-form textarea { resize: vertical; min-height: 88px; }
+  .comment-form input:focus, .comment-form textarea:focus { outline: none; border-color: var(--purple); }
+  .comment-honeypot { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .comment-form-row { display: flex; align-items: center; gap: 14px; }
+  .comment-tip { color: var(--muted); font-size: 13px; }
+  .comment-form-row .btn { margin-left: auto; padding: 10px 22px; }
+  .comment-form-row .btn:disabled { opacity: .55; cursor: default; }
+  .comment-note { color: var(--red); font-size: 13px; min-height: 1em; }
+  .comment-list { display: grid; }
+  .comment-item { padding: 14px 0; border-top: 1px solid var(--border); }
+  .comment-item:first-child { border-top: none; padding-top: 2px; }
+  .comment-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 4px; }
+  .comment-name { font-weight: 700; font-size: 14px; }
+  .comment-time { color: var(--muted); font-size: 12px; }
+  .comment-text { color: #dde1ea; font-size: 15px; line-height: 1.7; white-space: pre-wrap; word-break: break-word; }
+  .comment-empty { color: var(--muted); font-size: 14px; padding: 6px 0 2px; }
+
+  @media (max-width: 760px) {
+    .nav-inner { height: auto; flex-wrap: wrap; padding: 12px 0; gap: 10px; }
+    .nav-links { gap: 14px; flex-wrap: wrap; font-size: 13px; }
+    .column-hero { padding: 36px 0 28px; }
+    .column-hero h1 { font-size: 29px; }
+    a.row { flex-wrap: wrap; gap: 6px; }
+    .row .src { margin-left: 0; text-align: left; }
+    .article-body { font-size: 1rem; }
+    .article-body p { font-size: 1rem; line-height: 1.8; }
+    .article-body h1 { font-size: 1.7rem; }
+    .article-body h2 { font-size: 1.3rem; margin-top: 2.4rem; }
+    .verdict { padding: 1.25rem; }
+    .article-nav { flex-direction: column; }
+    .article-nav .next { text-align: left; }
+    .vote-bar { left: 12px; right: 12px; transform: none; justify-content: space-between; }
+    .vote-bar button { flex: 1; justify-content: center; min-height: 44px; }
+    footer .f-top { flex-direction: column; gap: 8px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .button, .vote-btn, .vote-bar button { transition: none; }
+  }
+</style>
+</head>
+<body class="has-vote-bar">
+<nav>
+  <div class="nav-inner">
+    <a class="wordmark" href="/">企业 AI <b>转型简报</b><small>企业内部的人，怎么用 AI 做转型</small></a>
+    <div class="nav-links">
+      <a href="/ai-reading/">前沿速览</a><a class="active" href="/ai-reading/#articles">深度精读</a><a href="/ai-reading/">多方辩证</a><a href="/play-ai-school/">AI 学院</a><a href="/ai-reading/">播客</a>
+      <a class="btn" href="/ai-reading/#subscribe">订阅</a>
+    </div>
+  </div>
+</nav>
+<div class="wrap">
+  <a class="back-link" href="/ai-reading/">← 企业 AI 转型简报</a>
+  <div class="article-body">
+      <p class="eyebrow">企业 AI 转型简报 · 精读</p>
+      <div class="vote-row">
+        <button class="vote-btn" type="button" data-vote="like" aria-pressed="false" aria-label="赞">👍 赞 <span class="n">…</span></button>
+        <button class="vote-btn" type="button" data-vote="dislike" aria-pressed="false" aria-label="踩">👎 踩 <span class="n">…</span></button>
+      </div>
+      <h1>个人智能体进公司：微软先给每个智能体发了工牌</h1>
+      <p class="meta"><span>机构：微软 Inside Track</span><span>作者：Alex Fleck</span><span>原文发表：2026-11-19</span><span>精读发布：2026-12-06</span><span>约 9 分钟</span></p>
+      <p class="meta"><span>原文链接：<a href="https://www.microsoft.com/insidetrack/blog/launching-the-personal-agent-era-how-were-rolling-out-autopilot-at-microsoft">www.microsoft.com/insidetrack/blog/launching-the-personal-agent-era-how-were-rolling-out-autopilot-at-microsoft</a></span></p>
+      <div class="callout">
+        <p><strong>精读说明：</strong>本篇是对微软 Inside Track 文章《Launching the personal agent era: How we're rolling out Autopilot at Microsoft》的精读——提炼核心结论、给出对中国企业的借鉴与不同声音，不是全文翻译。原文几乎没有硬数字：没有采用率、没有生产力或 ROI 实测、没有时间节省数据。下文的表均为按原文文字整理的示意，不是数据图；凡原文只有定性表述的，都如实标注。全文翻译暂不对外发布。</p>
+      </div>
+<h2 id="lede">原文一句话</h2>
+<p>微软把个人智能体 Autopilot 发给员工时，最先解决的不是"它能干什么"，而是"它是谁、谁负责、能碰什么、什么时候停"——每个智能体在公司系统里是一个真实身份，有自己的账号、邮箱和存储空间，发起它的员工是它的上级。</p>
+<ul class="source-meta">
+<li><strong>标题</strong>：Launching the personal agent era: How we're rolling out Autopilot at Microsoft（《开启个人智能体时代：我们如何在微软推广 Autopilot》）</li>
+<li><strong>机构</strong>：微软 Inside Track（Microsoft Digital，微软内部 IT 组织的一手部署记录）</li>
+<li><strong>发布日期</strong>：2026 年 11 月 19 日</li>
+<li><strong>原文</strong>：https://www.microsoft.com/insidetrack/blog/launching-the-personal-agent-era-how-were-rolling-out-autopilot-at-microsoft/</li>
+</ul>
+<h2 id="findings">核心结论</h2>
+<p class="num-head"><strong>1. 推广方式：自愿试点，分阶段放开，节奏交给各组织自己。</strong></p>
+<p>微软几个月前从一小群员工的自愿部署开始，再分阶段扩大到全公司；各组织领导人按自己的计划、时间表和预算决定什么时候推。原文说试点期"需求超过了供给"（demand has outpaced access）——这是定性表述，没有给出人数或比例。</p>
+<p class="num-head"><strong>2. 三档分工：陪你干、替你干、像队友一样拥有工作。</strong></p>
+<table>
+<thead>
+<tr>
+<th>形态</th>
+<th>定位</th>
+<th>干什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copilot Chat</td>
+<td>陪你干活（Work with you）</td>
+<td>交互式推理，在日常工作流里陪跑</td>
+</tr>
+<tr>
+<td>Cowork</td>
+<td>替你干活（Work for you）</td>
+<td>执行你委派的、有明确范围的多步任务</td>
+</tr>
+<tr>
+<td>Autopilot</td>
+<td>像队友一样干活（Work as a teammate）</td>
+<td>持续拥有跨天、跨周的工作：盯优先级、协调日程、跟踪承诺、准备周期性更新、推进卡住的任务</td>
+</tr>
+</tbody>
+</table>
+<p>Autopilot 不是一个打开关闭的工具，而是常开的个人智能体：有自己的身份和生命周期，发起人离线时它照常工作；员工通过 Teams、Outlook 和 Copilot 应用找它，就像找同事一样，不用学新的交互方式。微软的判断是：委派变得像发消息一样容易之后，员工会把更多重复性的协调工作交出去，智能体慢慢从"用的东西"变成"一起工作的人"。</p>
+<p class="num-head"><strong>3. 身份模型：每个智能体是一个真实身份，发起人是它的上级。</strong></p>
+<p>这是全篇最重要的一条。每个 Autopilot 在微软租户里是真实身份：有自己的 Entra Agent ID、自己的 Outlook 邮箱、自己的 OneDrive；发起它的员工被登记为它的 manager，它在组织架构里显示为该员工的直接下属。</p>
+<p>微软的理由很直白：一个有邮箱、存储、记忆和工作资源访问权的常开智能体，不能按"一个应用"来管，必须按员工身份的严谨程度来管。独立身份带来四个可操作的结果：能区分员工本人的动作和智能体的动作；能保留审计记录；能单独封停智能体而不封停员工；能把智能体的退役和发起人的岗位变动、离职绑定。试点扩大中，他们还在补不活跃监测、归属、开通与注销的管控。</p>
+<p>身份同时是问责的落点。原文列了企业要回答的五个问题——这是什么智能体、谁对它负责、它能访问什么、它在干什么、什么时候该停——每一个答案都追溯到一个具名的人。负责智能体身份与访问管理的 Ramanan Hariharan 说："我们不希望自主权去掉责任心。每个智能体用户都必须对人负责。"</p>
+<p>还有一个细节值得抄：一对一场景里，Autopilot 可以用发起人的上下文；到了群聊等多人场景，它以自己的身份行事，只限于那个共享空间的上下文和更窄的工具集。微软说这样能防止私人信息串进多人对话，同时保留一对一时的便利。</p>
+<p class="num-head"><strong>4. 两级治理：模板批一次，实例各管各的。</strong></p>
+<p>产品或智能体模板是一个治理对象；每个员工的 Autopilot 是另一个独立的运营实例，有自己的身份和生命周期。规模化时管理员要在两级都有可见性：哪些模板批过了、现有多少实例、活跃还是不活跃、谁发起、有什么权限、要不要暂停、恢复或移除。</p>
+<p>微软的控制面由四方拼成：Agent 365 给 AI 管理员统一清单和即时处置能力，Entra 管身份开通与生命周期，Purview 管审计与数据保护，Defender 管安全监测。原文强调运营模式是协作式的，因为没有任何一个管理条线能独自拥有智能体的完整生命周期。</p>
+<p class="num-head"><strong>5. 权限：从零开始，挣来多少给多少。</strong></p>
+<p>试点期微软把访问当作"一个决定"，而不是"一种继承"。Autopilot 有自己的身份，所以初始权限为零：不会自动进发起人所在的群、不会自动拿到发起人的权限。需要什么资源，发起人或管理员逐项授予，就像对待新入职的团队成员；组织层面还可以叠加更高优先级的租户策略。群聊里它只限于该会议、频道或群的上下文和更窄的工具集。</p>
+<p>自主权是渐进的：员工可以先设复核关卡和窄权限，智能体表现可靠了再逐步放宽；管理员始终能观察活动、暂停或移除实例。微软的目标不是为自主而自主，而是"在可理解的边界内可靠地帮忙"——边界要同时对指挥它的员工，和对负责身份、数据、安全、成本与服务健康的团队都成立。</p>
+<p class="num-head"><strong>6. 员工实际拿它干什么：三类，都是重复、打断、拖长线的事。</strong></p>
+<ul>
+<li><strong>日常节奏</strong>：晨间简报（今日会议加准备链接、隔夜要处理的邮件、文档变更、临近截止日）、日终小结（今天计划了什么、什么还开着、明天三件优先事）、日历卫生（标记撞会、没议程的会、连开无间隙的会，并提出修法）。</li>
+<li><strong>沟通流</strong>：按节奏给收件箱分级（只浮出需要你回复或决策的，其余分组、标出紧急的）、按你的口吻起草回复供你批准（在你委派的范围内，它以自己的名义回复并署名 Autopilot）、跟踪未回复的线索和未兑现的承诺，以"你的 Autopilot"身份直接催办，归属清楚。</li>
+<li><strong>推进工作</strong>：主动准备周期性文档（预读材料、统计报告，按触发或排期）、端到端跑可重复的多步流程（如分诊升级事项、协调评审）、跨团队协调（拉对的人、共享上下文、让事情不停滞）。</li>
+</ul>
+<p>独立身份还带来三件普通工具做不到的事：同事可以直接给 Autopilot 发邮件、@ 它、跟它聊天问最新状态，不用经发起人转手；发起人休假时它留在对话里，在委派范围内回答常规问题；它能以参与者身份进会议，做笔记或在站会上代表发起人汇报状态。</p>
+<p class="num-head"><strong>7. 规模难点在身份量，不在模型。</strong></p>
+<p>试点规模下，临时的内部方案能撑住；到全公司规模，每个 Autopilot 都是一个要开通、保护、审计、复核、最终退役的身份，而且很快可能一人一个。微软正在测身份量对 Exchange、OneDrive、SharePoint、Teams 的冲击，并希望这些管控长进产品里，而不是靠各家 IT 自己搭。原文说得很坦白：试点期有些缺口是靠临时内部方案补的，这不是他们想带到每个员工身上、或让客户自己重搭的东西；判断一个缺口该进产品还是留给各组织的政策，正是"Customer Zero"（自己先当客户）的价值。部署指南要到 2027 年初才出。</p>
+<p>文末的 7 条行动清单：①每个个人智能体配具名发起人和明确业务目的；②模板治理与每个实例的生命周期分开；③从最小权限起步，场景需要才扩；④扩规模前先让 AI、身份、数据、安全、服务、财务六方管理员对齐；⑤扩之前先建模身份量（一人一个智能体身份对目录、邮箱、存储、协作服务意味着什么）；⑥把开通、不活跃复核、发起人变更、封停、恢复、退役都规划好；⑦用试点区分哪些管控进产品、哪些留给组织政策。</p>
+<h2 id="lessons">对中国企业的借鉴</h2>
+<p><strong>先发工牌，再谈能力。</strong> 这篇对内部推广最有用的，不是 Autopilot 的功能清单，而是顺序：身份、问责、权限、生命周期先于功能推广。国内企业推个人智能体时，常见的顺序是先发账号、先看活跃，最后才想审计和权限——微软的记录说明这个顺序在规模化时会反噬：没有独立身份，就分不清人和智能体的动作，出了事只能封人；没有具名发起人，就没有问责落点。</p>
+<p><strong>把微软的工具栈翻译成通用原则再用。</strong> Entra、Purview、Defender、Agent 365 是微软体系内的名字，非微软体系的企业照搬不了。能迁移的是四件事：统一清单（公司里有多少智能体、谁的、在干什么）、身份与生命周期（开通、变更、退役跟人事状态绑定）、审计与数据保护（动作可追溯、私人上下文不串进群聊）、安全监测（异常行为能被发现和封停）。用飞书、企业微信或自研平台的企业，逐项对照这四件事有没有落点，比对标产品名有用。</p>
+<p><strong>推广节奏学"自愿试点 + 组织自定"，别学"全员开通"。</strong> 微软没有一刀切：先自愿小群，再分阶段，节奏和预算交给各组织。需求超过供给时，稀缺本身是筛选器——先给真想用的人，用他们的真实场景校准权限和管控，再扩大。对内部推广来说，这比先定全员覆盖率目标、再倒逼使用更健康。</p>
+<p><strong>权限设计抄"零起步、逐项批、群聊收窄"。</strong> 智能体不继承发起人的权限，是这篇最反直觉也最值得抄的一条。继承权限省事，但等于把员工的全部访问权复制一份给一个常开程序。零起步的代价是开通时要逐项批，微软的解法是把授予做得像给新同事开权限一样常规化。群聊场景只给该空间上下文和更窄工具集，则是防私人信息串话的直接设计。</p>
+<p><strong>扩之前先算身份账。</strong> 一人一个智能体身份，意味着目录、邮箱、存储、协作系统的对象量翻倍。微软在扩之前先测这四个系统的承受力。国内企业如果智能体挂在协同平台上，同样要先问：平台的对象量、消息量、存储量按两倍算，撑不撑得住，成本怎么计。</p>
+<h2 id="debate">不同声音</h2>
+<p><strong>这是厂商自述，没有独立核实。</strong> 微软写自家产品、推自家部署，Inside Track 本质是官方博客。Autopilot 仍在 Frontier 预览阶段，未全面上市；部署指南要到 2027 年初。文中"员工开始像对待同事一样对待智能体""需求超过供给"都是定性观察，没有人数、比例或对照。</p>
+<p><strong>没有效果数据，价值在方法不在结果。</strong> 全篇没有采用率、没有生产力或 ROI 实测、没有时间节省数字。读者能学到的是治理与推广的方法，学不到"这样做到底值不值"。把这篇当部署方法论读是对的，当效果证据读就错了。</p>
+<p><strong>问责设计把负担压在发起人身上。</strong> 每个智能体对人负责，意味着发起人要为智能体的动作兜底。智能体常开、跨天工作、还能以自己的身份回复和催办，发起人实际上多了一个要监督的"下属"。监督成本有多高、出错时责任怎么界定，原文没有展开——这恰恰是员工愿不愿意真委派的关键。</p>
+<p><strong>身份量是成本，不只是技术问题。</strong> 一人一个身份意味着邮箱、存储、审计、监测的成本随人数线性增长，还要和财务对齐（7 条清单里专门点了财务管理员）。原文没给任何成本数字。企业在算个人智能体的账时，这部分经常被漏掉。</p>
+<p><strong>群聊收窄解决了一半问题。</strong> 多人场景只给共享空间上下文，能防私人信息串话；但智能体在一对一场景用发起人上下文起草、再以自己名义发到群里时，信息边界靠什么守，原文没有细说。</p>
+<section class="verdict"><h2 id="verdict">Bob 的判断</h2>
+<p>微软这篇真正的信号是：个人智能体的竞争点从模型能力转到了身份与治理。谁先把"智能体是谁、谁负责、能碰什么、怎么退役"做成产品，谁的智能体才敢进大公司。国内企业现在推内部 AI，多数还在发工具、看活跃；微软已经在给智能体办入职、定上级、走离职流程。差距不在模型，在组织准备。</p>
+<p>对正在建内部 AI 平台的团队，这篇可以当检查清单用：你的平台有没有智能体的统一清单？每个智能体有没有具名负责人？权限是继承的还是零起步的？员工离职时，他的智能体谁关？这四个问题答不上来，规模化推广就是在攒风险。</p>
+<p>（判断为编辑部拟稿，Bob 可改。）</p>
+</section><h2 id="source">原文链接与延伸阅读</h2>
+<ul>
+<li>原文：https://www.microsoft.com/insidetrack/blog/launching-the-personal-agent-era-how-were-rolling-out-autopilot-at-microsoft/</li>
+<li>推荐阅读人群：企业 CEO、CTO、AI 负责人，以及负责内部 AI 推广与治理的产品和工程团队。</li>
+</ul>
+      <div class="article-nav"><a href="/ai-reading/organizational-ai-gap/">← 上一篇：组织 AI 鸿沟：个人快了 10–100 倍，组织却跟不上</a><a class="next" href="/ai-reading/state-of-ai-2026/">下一篇：企业人工智能的 ROI 算账时刻：快了，但没变 →</a></div>
+      <div class="related">
+        <h3>相关文章</h3>
+        <ul class="related-list">
+<li><a href="/ai-reading/working-with-ai/">与 AI 一起工作：AI 落地的分水岭不是技术，是组织</a><span class="r-meta">Anthropic 研究院 · 2026-11-23</span></li>
+<li><a href="/ai-reading/organizational-ai-gap/">组织 AI 鸿沟：个人快了 10–100 倍，组织却跟不上</a><span class="r-meta">One Useful Thing · 2026-11-30</span></li>
+<li><a href="/ai-reading/state-of-ai-2026/">企业人工智能的 ROI 算账时刻：快了，但没变</a><span class="r-meta">德勤 AI 研究院 · 2026-10-29</span></li>
+<li><a href="/ai-reading/ai-changing-work/">AI 改变了工作，现在轮到组织改变</a><span class="r-meta">麦肯锡《McKinsey Quarterly》 · 2026-10-05</span></li>
+<li><a href="/ai-reading/winning-enterprise-ai/">赢得企业 AI 落地的公式：战略清晰度 + 落地应用</a><span class="r-meta">BCG · 2026-09-30</span></li>
+<li><a href="/ai-reading/demand-for-frontier-intelligence/">企业正在把用量转向大推理模型</a><span class="r-meta">OpenAI Economic Research · 2026-12-02</span></li>
+        </ul>
+      </div>
+      <section class="interaction" id="comments">
+        <h3>读完有什么想法？赞同、反对都可以留下来</h3>
+        <p><a class="button primary" href="mailto:jadetreer@gmail.com?subject=%E5%85%B3%E4%BA%8E%E3%80%8A%E4%B8%AA%E4%BA%BA%E6%99%BA%E8%83%BD%E4%BD%93%E8%BF%9B%E5%85%AC%E5%8F%B8%EF%BC%9A%E5%BE%AE%E8%BD%AF%E5%85%88%E7%BB%99%E6%AF%8F%E4%B8%AA%E6%99%BA%E8%83%BD%E4%BD%93%E5%8F%91%E4%BA%86%E5%B7%A5%E7%89%8C%E3%80%8B%E7%9A%84%E5%8F%8D%E9%A6%88&amp;body=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E5%AF%B9%E8%BF%99%E7%AF%87%E6%96%87%E7%AB%A0%E7%9A%84%E7%9C%8B%E6%B3%95%E6%98%AF%EF%BC%9A">有不同意见？直接写信给我</a></p>
+        <div class="comments">
+          <h4 class="comments-title">评论区 <span class="comment-count" id="comment-count"></span></h4>
+          <form class="comment-form" id="comment-form">
+            <input type="text" id="comment-name" placeholder="昵称（可选）" maxlength="20" autocomplete="nickname" aria-label="昵称（可选）">
+            <textarea id="comment-text" placeholder="写下你的看法…" maxlength="500" rows="3" aria-label="评论正文"></textarea>
+            <input type="text" id="comment-website" class="comment-honeypot" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="comment-form-row">
+              <span class="comment-tip">不用登录，填个昵称就能发</span>
+              <button type="submit" class="btn" id="comment-submit">发表评论</button>
+            </div>
+            <p class="comment-note" id="comment-note"></p>
+          </form>
+          <div class="comment-list" id="comment-list"></div>
+          <p class="comment-empty" id="comment-empty" hidden>还没有评论，来写第一条。</p>
+        </div>
+      </section>
+      <section class="subscribe" id="subscribe">
+      <h3 class="serif">订阅更新</h3>
+      <p>每周一期深度精读，前沿每周 2–3 期。RSS 第一时间更新；填邮箱后会打开你的邮件客户端发送一封订阅请求。</p>
+      <p><a class="button" href="/ai-reading/feed.xml">RSS 订阅</a></p>
+      <form id="subscribe-form">
+        <input type="email" name="email" required placeholder="你的邮箱" aria-label="邮箱">
+        <button class="button primary" type="submit">邮件订阅</button>
+      </form>
+      <p class="note" id="subscribe-note"></p>
+    </section>
+    <script>
+      // 邮件订阅：mailto 方案，收件箱 jadetreer@gmail.com。
+      const SUBSCRIBE_EMAIL = "jadetreer@gmail.com";
+      const subForm = document.getElementById("subscribe-form");
+      const subNote = document.getElementById("subscribe-note");
+      subForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const email = subForm.email.value.trim();
+        location.href = "mailto:" + SUBSCRIBE_EMAIL
+          + "?subject=" + encodeURIComponent("订阅企业 AI 转型简报")
+          + "&body=" + encodeURIComponent("请为以下邮箱订阅企业 AI 转型简报更新：" + email);
+        subNote.textContent = "正在打开邮件客户端，请发送这封订阅邮件完成订阅。";
+      });
+    </script>
+  </div>
+  <footer>
+    <div class="f-top">
+      <div><b>企业 AI 转型简报</b> · 企业内部的人，怎么用 AI 做转型<br>每周 1 篇精读 · 前沿 2–3 期 · 速览 1 期</div>
+      <div>Bob Pan · 企业 AI 协同<br>bobot.is-a.dev</div>
+    </div>
+    <div class="tucked">
+      <a href="https://github.com/clawbobot?tab=repositories">游戏与项目</a><a href="https://github.com/clawbobot/code-puppy-cn">Code Puppy CN（开源 AI 编程助手）</a><a href="/museum/">互动展览</a><a href="https://github.com/clawbobot">关于我</a>
+    </div>
+  </footer>
+<script data-goatcounter="https://bobot.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</div>
+<div class="vote-bar" role="group" aria-label="快速反馈">
+  <button type="button" data-vote="like" aria-pressed="false" aria-label="赞">👍 <span class="n">…</span></button>
+  <button type="button" data-vote="dislike" aria-pressed="false" aria-label="踩">👎 <span class="n">…</span></button>
+  <span class="sep"></span>
+  <button type="button" id="jump-comments" aria-label="去评论区">💬 评论</button>
+</div>
+<script>
+(function () {
+  var slug = "microsoft-autopilot";
+  var API = "https://ai-reading-likes.vercel.app/api/likes";
+  var KEY = "ai-reading-vote-" + slug;
+  var OLD_KEY = "ai-reading-liked-" + slug;
+  var state = { type: null, id: null };
+  try {
+    var saved = JSON.parse(localStorage.getItem(KEY) || "null");
+    if (saved && (saved.type === "like" || saved.type === "dislike")) state = saved;
+  } catch (e) {}
+  if (!state.type) {
+    try { if (localStorage.getItem(OLD_KEY)) state = { type: "like", id: null }; } catch (e) {}
+  }
+  var counts = { like: null, dislike: null };
+  var busy = false;
+  var buttons = Array.prototype.slice.call(document.querySelectorAll("[data-vote]"));
+  function render() {
+    buttons.forEach(function (btn) {
+      var t = btn.getAttribute("data-vote");
+      btn.classList.toggle("on-like", state.type === "like" && t === "like");
+      btn.classList.toggle("on-dislike", state.type === "dislike" && t === "dislike");
+      btn.setAttribute("aria-pressed", state.type === t ? "true" : "false");
+      var n = btn.querySelector(".n");
+      if (n) n.textContent = counts[t] === null ? "…" : counts[t];
+    });
+  }
+  function save() {
+    try {
+      if (state.type) localStorage.setItem(KEY, JSON.stringify(state));
+      else localStorage.removeItem(KEY);
+      localStorage.removeItem(OLD_KEY);
+    } catch (e) {}
+  }
+  render();
+  fetch(API + "?slug=" + encodeURIComponent(slug))
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      if (typeof d.likes === "number") counts.like = d.likes;
+      if (typeof d.dislikes === "number") counts.dislike = d.dislikes;
+      render();
+    })
+    .catch(function () { counts.like = counts.like || 0; counts.dislike = counts.dislike || 0; render(); });
+  buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      if (busy || counts.like === null) return;
+      var type = btn.getAttribute("data-vote");
+      var prevState = { type: state.type, id: state.id };
+      var prevCounts = { like: counts.like, dislike: counts.dislike };
+      var payload;
+      if (state.type === type) {
+        payload = { slug: slug, type: null, retractId: state.id };
+        counts[type] = Math.max(0, counts[type] - 1);
+        state = { type: null, id: null };
+      } else {
+        payload = { slug: slug, type: type, retractId: state.id };
+        if (state.type) counts[state.type] = Math.max(0, counts[state.type] - 1);
+        counts[type] += 1;
+        state = { type: type, id: null };
+      }
+      busy = true;
+      render(); save();
+      fetch(API, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      })
+        .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+        .then(function (d) {
+          if (typeof d.likes === "number") counts.like = d.likes;
+          if (typeof d.dislikes === "number") counts.dislike = d.dislikes;
+          state.id = d.id || null;
+          save(); render();
+        })
+        .catch(function () {
+          state = prevState; counts = prevCounts;
+          save(); render();
+        })
+        .then(function () { busy = false; });
+    });
+  });
+  var jump = document.getElementById("jump-comments");
+  if (jump) jump.addEventListener("click", function () {
+    var el = document.getElementById("comments");
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+})();
+</script>
+<script>
+(function () {
+  var slug = "microsoft-autopilot";
+  var API = "https://ai-reading-likes.vercel.app/api/comments";
+  var NAME_KEY = "ai-reading-comment-name";
+  var listEl = document.getElementById("comment-list");
+  var countEl = document.getElementById("comment-count");
+  var emptyEl = document.getElementById("comment-empty");
+  var form = document.getElementById("comment-form");
+  var nameInput = document.getElementById("comment-name");
+  var textInput = document.getElementById("comment-text");
+  var honeypot = document.getElementById("comment-website");
+  var submitBtn = document.getElementById("comment-submit");
+  var noteEl = document.getElementById("comment-note");
+  if (!listEl || !form) return;
+  var count = null;
+  try {
+    var savedName = localStorage.getItem(NAME_KEY);
+    if (savedName) nameInput.value = savedName;
+  } catch (e) {}
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function fmtTime(ts) {
+    var d = new Date(ts);
+    return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate())
+      + " " + pad(d.getHours()) + ":" + pad(d.getMinutes());
+  }
+  function setCount(n) {
+    count = n;
+    countEl.textContent = "（" + n + "）";
+    emptyEl.hidden = n !== 0;
+  }
+  function renderComment(c) {
+    var item = document.createElement("div");
+    item.className = "comment-item";
+    var head = document.createElement("div");
+    head.className = "comment-head";
+    var name = document.createElement("span");
+    name.className = "comment-name";
+    name.textContent = c.name || "匿名读者";
+    var time = document.createElement("span");
+    time.className = "comment-time";
+    time.textContent = c.ts ? fmtTime(c.ts) : "";
+    head.appendChild(name);
+    head.appendChild(time);
+    var text = document.createElement("div");
+    text.className = "comment-text";
+    text.textContent = c.text || "";
+    item.appendChild(head);
+    item.appendChild(text);
+    return item;
+  }
+  fetch(API + "?slug=" + encodeURIComponent(slug))
+    .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+    .then(function (d) {
+      listEl.textContent = "";
+      (d.comments || []).forEach(function (c) { listEl.appendChild(renderComment(c)); });
+      setCount(typeof d.count === "number" ? d.count : (d.comments || []).length);
+    })
+    .catch(function () {
+      countEl.textContent = "";
+      noteEl.textContent = "评论暂时加载不出来，稍后再试。";
+    });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var text = textInput.value.trim();
+    if (!text) { noteEl.textContent = "先写点什么再发表。"; textInput.focus(); return; }
+    var name = nameInput.value.trim();
+    submitBtn.disabled = true;
+    noteEl.textContent = "";
+    fetch(API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ slug: slug, name: name, text: text, website: honeypot.value })
+    })
+      .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+      .then(function (d) {
+        if (d.comment) listEl.appendChild(renderComment(d.comment));
+        setCount(typeof d.count === "number" ? d.count : (count || 0) + 1);
+        textInput.value = "";
+        try { if (name) localStorage.setItem(NAME_KEY, name); } catch (err) {}
+      })
+      .catch(function () { noteEl.textContent = "发表失败，请稍后再试。"; })
+      .then(function () { submitBtn.disabled = false; });
+  });
+})();
+</script>
+</body>
+</html>
