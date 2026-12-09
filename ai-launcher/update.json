@@ -1,9 +1,9 @@
 {
-  "versionCode": 604,
-  "versionName": "1.4.60",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.60/ai-launcher-v1.4.60.apk",
-  "sha256": "c459fd72ed9a0e3f5bad7732bac92835eb463ba0826c18800b7663c3d39202aa",
-  "changelog": "每日代码循环精简（3 项，无功能变化）：首页矩形坐标换算两处合一，picker 三个入口共用开应用中心逻辑，删首页与主屏未用 import 26 处。",
+  "versionCode": 605,
+  "versionName": "1.4.61",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.61/ai-launcher-v1.4.61.apk",
+  "sha256": "c1b64115c5f5767ea2fc067eebbc98b3b70d5a5daced3b0ab26f7bbf3a05018a",
+  "changelog": "每日代码循环精简（3 项，无功能变化）：建议应用行与兜底行共用行布局，应用与快捷方式图标共用位图兜底渲染，删程序坞与宠物区未用 import 28 处。",
   "forceUpdate": false,
   "prerelease": true
 }
