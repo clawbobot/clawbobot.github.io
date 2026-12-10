@@ -1,9 +1,9 @@
 {
-  "versionCode": 605,
-  "versionName": "1.4.61",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.61/ai-launcher-v1.4.61.apk",
-  "sha256": "c1b64115c5f5767ea2fc067eebbc98b3b70d5a5daced3b0ab26f7bbf3a05018a",
-  "changelog": "每日代码循环精简（3 项，无功能变化）：建议应用行与兜底行共用行布局，应用与快捷方式图标共用位图兜底渲染，删程序坞与宠物区未用 import 28 处。",
+  "versionCode": 606,
+  "versionName": "1.4.62",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.62/ai-launcher-v1.4.62.apk",
+  "sha256": "1f6f5329cd96075cadee8c6bc44a9f409a654c60e274d5607baf569affa4732d",
+  "changelog": "每日代码循环精简（3 项，无功能变化）：智能卡片三处大模型调用共用同一入口，设置页三处分隔线共用同一组件，删智能卡片区未用 import 4 处。",
   "forceUpdate": false,
   "prerelease": true
 }
