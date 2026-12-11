@@ -1,9 +1,9 @@
 {
-  "versionCode": 607,
-  "versionName": "1.4.63",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.63/ai-launcher-v1.4.63.apk",
-  "sha256": "fb2c5890d97e79def3683f4edc77ff650517518887358f546fdfcde08c22b599",
-  "changelog": "智能卡片会记住你的习惯了：处理过的同一件事一周内不再重复推，连续几次不理的同类卡会排到后面，临近截止的照常靠前；只记在这台手机上，不联网。设置里可以关掉「按我的习惯排卡片」。",
+  "versionCode": 608,
+  "versionName": "1.4.64",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.64/ai-launcher-v1.4.64.apk",
+  "sha256": "5c9d03f4e94d79851a7cdef89954ae5e3496911be67362d93515a569487abd93",
+  "changelog": "每日代码循环精简（3 项，无功能变化）：本机记忆三处字符串数组解码共用同一入口，应用使用统计十五处取存储共用同一入口，起床窗两处旧记录清理共用同一入口。",
   "forceUpdate": false,
   "prerelease": true
 }
