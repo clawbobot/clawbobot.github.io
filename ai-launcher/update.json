@@ -1,9 +1,9 @@
 {
-  "versionCode": 609,
-  "versionName": "1.4.65",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.65/ai-launcher-v1.4.65.apk",
-  "sha256": "2c565e9010e45ea49037f12d3a9731797561117065fa6475b1e3e3fb706ac961",
-  "changelog": "智能卡片滑动换了叠卡揭示：新卡在下层露边、随滑动长出来，松手跟手势力度走；斜着起手也能划，不再划不动。自动轮换更慢更柔。",
+  "versionCode": 610,
+  "versionName": "1.4.66",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.66/ai-launcher-v1.4.66.apk",
+  "sha256": "f423b887d0065cf75f2bd9ada71107ec6a29889bf6e144003b581c13d005a0b5",
+  "changelog": "今天/明天一览更清爽了：结论一句话讲清最值得注意的事，未读不再逐个复述桌面角标，今天天气不重复写，明天天气保留一行，正文不再挤。",
   "forceUpdate": false,
   "prerelease": true
 }
