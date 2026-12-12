@@ -1,8 +1,8 @@
 {
-  "versionCode": 611,
-  "versionName": "1.4.68",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.68/ai-launcher-v1.4.68.apk",
-  "sha256": "7b3c2455d1b08beba204f69211b58e341d19258ab379a33eee9677f521507fd1",
+  "versionCode": 613,
+  "versionName": "1.4.69",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.69/ai-launcher-v1.4.69.apk",
+  "sha256": "577af23b59ada559fb25d270f33c6979d9924df72a31f5a9ada59d39049968bd",
   "changelog": "智能卡片切换换了贴身分页：两张卡并排滑动、中间留一道缝，不再叠在一起透字，划起来干净利落。",
   "forceUpdate": false,
   "prerelease": true
