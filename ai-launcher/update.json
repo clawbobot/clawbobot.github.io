@@ -1,9 +1,9 @@
 {
-  "versionCode": 614,
-  "versionName": "1.4.70",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.70/ai-launcher-v1.4.70.apk",
-  "sha256": "0a450310b021f7ad032333f7526b56efcd59aa34f1f7cbe69378bca1a038c9dc",
-  "changelog": "横屏时程序坞改到右边竖着排，卡片占左边，空间用得更满；上滑升档、下滑降档和以前一样。",
+  "versionCode": 615,
+  "versionName": "1.4.71",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.71/ai-launcher-v1.4.71.apk",
+  "sha256": "3f2e26982d3d173940cb0420c857ba9486ecc67d0f5765fed3c3fffa5f5d6870",
+  "changelog": "设置页新增「隐私与权限」：每项能力读什么、存在哪，一处看清，旧的来源卡收掉了；还能一键清除本机记住的习惯。",
   "forceUpdate": false,
   "prerelease": true
 }
