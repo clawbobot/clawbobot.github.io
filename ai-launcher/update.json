@@ -1,9 +1,9 @@
 {
-  "versionCode": 618,
-  "versionName": "1.4.74",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.74/ai-launcher-v1.4.74.apk",
-  "sha256": "864e9b95d7edfc7ff87318554222331a8288f189230828ba0ddec3d97586ef21",
-  "changelog": "横屏时卡片改窄矮了，不再占大半个屏幕，壁纸透气些；竖屏不变。",
+  "versionCode": 619,
+  "versionName": "1.4.75",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.75/ai-launcher-v1.4.75.apk",
+  "sha256": "6cb207f78c105b556959531120de88115b16ece3688383dad1f80adc50ea9cc9",
+  "changelog": "程序坞可以左右滑了：左滑翻到 AI 应用页，把手变成了页指示器，金色那段就是 AI。",
   "forceUpdate": false,
   "prerelease": true
 }
