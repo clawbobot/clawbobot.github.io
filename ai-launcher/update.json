@@ -1,9 +1,9 @@
 {
-  "versionCode": 616,
-  "versionName": "1.4.72",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.72/ai-launcher-v1.4.72.apk",
-  "sha256": "cb33812fcd636f27b7bff337b6daa382c70f4371f4aae74177c86d9868b4cd73",
-  "changelog": "每日代码循环精简（3 项，无功能变化）：应用中心三处居中提示行改用同一套版式，字母导航图标的线条、程序坞把手条也各收成一处共用。",
+  "versionCode": 617,
+  "versionName": "1.4.73",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.73/ai-launcher-v1.4.73.apk",
+  "sha256": "b117a5764ce90db87dd8e59349ce9d258819e4071bc54ad079de8f08943ba374",
+  "changelog": "每日代码循环精简（3 项，无功能变化）：删掉首页一个没人用的设置入口参数，搜索框的圆角和占位文字、首页通知复核各收成一处共用。",
   "forceUpdate": false,
   "prerelease": true
 }
