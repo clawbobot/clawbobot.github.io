@@ -1,9 +1,9 @@
 {
-  "versionCode": 617,
-  "versionName": "1.4.73",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.73/ai-launcher-v1.4.73.apk",
-  "sha256": "b117a5764ce90db87dd8e59349ce9d258819e4071bc54ad079de8f08943ba374",
-  "changelog": "每日代码循环精简（3 项，无功能变化）：删掉首页一个没人用的设置入口参数，搜索框的圆角和占位文字、首页通知复核各收成一处共用。",
+  "versionCode": 618,
+  "versionName": "1.4.74",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.74/ai-launcher-v1.4.74.apk",
+  "sha256": "864e9b95d7edfc7ff87318554222331a8288f189230828ba0ddec3d97586ef21",
+  "changelog": "横屏时卡片改窄矮了，不再占大半个屏幕，壁纸透气些；竖屏不变。",
   "forceUpdate": false,
   "prerelease": true
 }
