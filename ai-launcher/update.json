@@ -1,9 +1,9 @@
 {
-  "versionCode": 624,
-  "versionName": "1.4.80",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.80/ai-launcher-v1.4.80.apk",
-  "sha256": "8c3b8653aad8d86ce92bcc806a2ca6323e5fc2af16dc51eb654066f4f086df3f",
-  "changelog": "程序坞内部上下空间对称了，图标组不再被上面的指示器带推偏，程序坞高度不变。",
+  "versionCode": 625,
+  "versionName": "1.4.81",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.81/ai-launcher-v1.4.81.apk",
+  "sha256": "c56c4edf8fffcd52f4a3402688345ce4c4f50f1a9fed343a2ae0e4bd2afc77ee",
+  "changelog": "AI 页会自己认应用了：声明了助手身份的应用自动进 AI 页，名单继续兜底。",
   "forceUpdate": false,
   "prerelease": true
 }
