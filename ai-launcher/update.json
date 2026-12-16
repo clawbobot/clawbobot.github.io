@@ -1,9 +1,9 @@
 {
-  "versionCode": 626,
-  "versionName": "1.4.82",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.82/ai-launcher-v1.4.82.apk",
-  "sha256": "221a6d62ed8b57c88069322488f39a04a39f0ac0c750392ade2c965c2d4d4bd3",
-  "changelog": "AI 页名单补上 Manus，装了会自动出现在 AI 页。",
+  "versionCode": 627,
+  "versionName": "1.4.83",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.83/ai-launcher-v1.4.83.apk",
+  "sha256": "acae030af8c2232d873e50a396d3427776f42f9c72ba03cc250fbe8494a52aea",
+  "changelog": "长按菜单不再弹两个了；加入/移出 AI 页和卸载并排一行，图标换成书签加减。",
   "forceUpdate": false,
   "prerelease": true
 }
