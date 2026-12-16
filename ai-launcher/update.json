@@ -1,9 +1,9 @@
 {
-  "versionCode": 621,
-  "versionName": "1.4.77",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.77/ai-launcher-v1.4.77.apk",
-  "sha256": "7c27cf6aeb08377082f8b4c596fb408ec55df7407b7835b551245a9ef28f54f7",
-  "changelog": "每日代码循环精简（3 项，无功能变化）：程序坞分页的偏移、长按菜单里加入或移出 AI 页的图标和文字、界面偏好的读取各收成一处共用。",
+  "versionCode": 622,
+  "versionName": "1.4.78",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.78/ai-launcher-v1.4.78.apk",
+  "sha256": "c65ccddedc5d0921531de9cb35456e3d1404e038915742f146990351bdc3bc1c",
+  "changelog": "AI 页名单补上 Muse，装了会自动出现在 AI 页。",
   "forceUpdate": false,
   "prerelease": true
 }
