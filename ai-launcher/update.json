@@ -1,9 +1,9 @@
 {
-  "versionCode": 620,
-  "versionName": "1.4.76",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.76/ai-launcher-v1.4.76.apk",
-  "sha256": "7003609026cd46387051df372eab55b9496300b235260792dad9b5abdd7ae962",
-  "changelog": "修好程序坞分页：AI 页能正常显示应用了，图标也不再被压扁。",
+  "versionCode": 621,
+  "versionName": "1.4.77",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.77/ai-launcher-v1.4.77.apk",
+  "sha256": "7c27cf6aeb08377082f8b4c596fb408ec55df7407b7835b551245a9ef28f54f7",
+  "changelog": "每日代码循环精简（3 项，无功能变化）：程序坞分页的偏移、长按菜单里加入或移出 AI 页的图标和文字、界面偏好的读取各收成一处共用。",
   "forceUpdate": false,
   "prerelease": true
 }
