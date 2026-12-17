@@ -1,9 +1,9 @@
 {
-  "versionCode": 639,
-  "versionName": "1.4.95",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.95/ai-launcher-v1.4.95.apk",
-  "sha256": "92225e68e2f4d5a28315cf9d367b318d1ed3b167b484f2e42621060cc4e250cf",
-  "changelog": "建议固定的应用图钉带光晕突出，去掉红点，底栏渐变过渡更柔和。",
+  "versionCode": 640,
+  "versionName": "1.4.96",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.96/ai-launcher-v1.4.96.apk",
+  "sha256": "6a96af4a043a22b63ef4b25f5b06fc72e0d3a4bf0771e8262b548aae4be3440b",
+  "changelog": "灯泡页列表上滑时底栏收起让位，回滑再回来。",
   "forceUpdate": false,
   "prerelease": true
 }
