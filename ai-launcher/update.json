@@ -1,9 +1,9 @@
 {
-  "versionCode": 633,
-  "versionName": "1.4.89",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.89/ai-launcher-v1.4.89.apk",
-  "sha256": "c4534fe8b7836a2fab34b173c52638b9f67da4e471e80ce4ab70ef3a54fd1e5c",
-  "changelog": "灯泡页标题不再被按钮挤掉，来源改叫自动认出来的。",
+  "versionCode": 634,
+  "versionName": "1.4.90",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.90/ai-launcher-v1.4.90.apk",
+  "sha256": "e2f232cba696557358f6e8ea9a1dabe9cd16b19cb24a6e9bb85856ed414fd85b",
+  "changelog": "灯泡页标题精炼到两行、删掉标题下说明，AI 应用来源分智能识别、声明为助手、你标记的。",
   "forceUpdate": false,
   "prerelease": true
 }
