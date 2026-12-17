@@ -1,9 +1,9 @@
 {
-  "versionCode": 631,
-  "versionName": "1.4.87",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.87/ai-launcher-v1.4.87.apk",
-  "sha256": "b114b7db07813a0bb538785c1df134e3a8caecc978c7a539b4ef96a8c3b55a6d",
-  "changelog": "每日代码循环精简（3 项，无功能变化）：账单和预约卡片的两种来源共用一套构建、删掉早已下线的划走残留、日历授权标记的读取收成一处共用。",
+  "versionCode": 632,
+  "versionName": "1.4.88",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.88/ai-launcher-v1.4.88.apk",
+  "sha256": "69b4776b2026c7b79b9473dc8d0e8eba7a73c65f6b6870be05f8ebf8e73cffe3",
+  "changelog": "AI 应用页改用灯泡点亮，点灯泡能看常用应用和 AI 应用说明；AI 应用都固定在程序坞上时不再多一页。",
   "forceUpdate": false,
   "prerelease": true
 }
