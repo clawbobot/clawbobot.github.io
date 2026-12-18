@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="智能体替人买东西时只认价格和评价、不认品牌，登录墙让每次运行都停下——渠道要先为智能体设计。">
+  <meta name="author" content="Bob Pan">
+  <meta name="theme-color" content="#090a0f">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://bobot.is-a.dev/ai-reading/a16z-b2a/">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/favicon.png">
+  <link rel="alternate" type="application/rss+xml" title="企业 AI 转型简报" href="/ai-reading/feed.xml">
+  <meta property="og:title" content="智能体开始替你买东西：它只认价格和评价，不认品牌 | 企业 AI 转型简报">
+  <meta property="og:description" content="智能体替人买东西时只认价格和评价、不认品牌，登录墙让每次运行都停下——渠道要先为智能体设计。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://bobot.is-a.dev/ai-reading/a16z-b2a/">
+  <meta property="og:image" content="https://bobot.is-a.dev/assets/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="article:published_time" content="2026-12-18">
+  <meta property="article:author" content="Bob Pan">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="智能体开始替你买东西：它只认价格和评价，不认品牌 | 企业 AI 转型简报">
+  <meta name="twitter:description" content="智能体替人买东西时只认价格和评价、不认品牌，登录墙让每次运行都停下——渠道要先为智能体设计。">
+  <meta name="twitter:image" content="https://bobot.is-a.dev/assets/social-card.jpg">
+  <title>智能体开始替你买东西：它只认价格和评价，不认品牌 | 企业 AI 转型简报</title>
+  <script type="application/ld+json">{&quot;@context&quot;: &quot;https://schema.org&quot;, &quot;@type&quot;: &quot;BlogPosting&quot;, &quot;headline&quot;: &quot;智能体开始替你买东西：它只认价格和评价，不认品牌&quot;, &quot;author&quot;: {&quot;@type&quot;: &quot;Person&quot;, &quot;name&quot;: &quot;Bob Pan&quot;}, &quot;datePublished&quot;: &quot;2026-12-18&quot;, &quot;inLanguage&quot;: &quot;zh-CN&quot;, &quot;url&quot;: &quot;https://bobot.is-a.dev/ai-reading/a16z-b2a/&quot;, &quot;isBasedOn&quot;: {&quot;@type&quot;: &quot;TechArticle&quot;, &quot;url&quot;: &quot;https://a16z.com/welcome-to-the-b2a-economy-how-agents-buy/&quot;, &quot;author&quot;: {&quot;@type&quot;: &quot;Organization&quot;, &quot;name&quot;: &quot;a16z&quot;}}}</script>
+  <style>
+  :root {
+    --bg: #090a0f; --surface: #11131b; --surface-strong: #171a25; --border: #292d3d;
+    --text: #f1f3f8; --muted: #a0a7b8;
+    --purple: #8b7cff; --green: #48d6b0; --orange: #f97316; --red: #f87171;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text);
+    font-family: Inter, ui-sans-serif, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    line-height: 1.65; }
+  body.has-vote-bar { padding-bottom: 88px; }
+  .serif { font-family: "Noto Serif CJK SC", "Songti SC", "SimSun", serif; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1200px; width: calc(100% - 32px); margin: 0 auto; }
+
+  nav { border-bottom: 1px solid var(--border); background: rgba(9,10,15,.92); }
+  .nav-inner { max-width: 1200px; width: calc(100% - 32px); margin: 0 auto; height: 64px; display: flex; align-items: center; justify-content: space-between; }
+  .wordmark { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+  .wordmark b { color: var(--green); }
+  .wordmark small { display: block; font-size: 11px; font-weight: 500; color: var(--muted); letter-spacing: .14em; }
+  .nav-links { display: flex; gap: 26px; color: var(--muted); font-size: 14px; align-items: center; }
+  .nav-links a { color: var(--muted); }
+  .nav-links a:hover { color: var(--text); }
+  .nav-links a.active { color: var(--text); font-weight: 700; }
+  .btn { display: inline-block; padding: 9px 18px; border-radius: 9px; background: var(--purple); color: #fff !important; font-size: 14px; font-weight: 700; border: none; cursor: pointer; font-family: inherit; }
+  .btn:hover { background: #7567ef; }
+  .button { display: inline-flex; align-items: center; min-height: 44px; padding: 0.6rem 1.15rem; border: 1px solid var(--border); border-radius: 9px; background: var(--surface); color: var(--text); font-size: 0.92rem; font-weight: 700; transition: border-color 160ms ease, background 160ms ease; }
+  .button.primary { border-color: transparent; background: var(--purple); color: #fff; }
+  .button:hover { border-color: var(--purple); background: var(--surface-strong); }
+  .button.primary:hover { background: #7567ef; }
+
+  footer { border-top: 1px solid var(--border); padding: 26px 0 36px; color: var(--muted); font-size: 13px; margin-top: 40px; }
+  footer .f-top { display: flex; justify-content: space-between; gap: 40px; margin-bottom: 18px; }
+  footer b { color: var(--text); }
+  .tucked { border-top: 1px dashed var(--border); padding-top: 16px; display: flex; gap: 26px; align-items: baseline; flex-wrap: wrap; }
+  .tucked a { font-size: 13px; }
+  .tucked a:hover { color: var(--text); }
+
+  /* ── 栏目首页 ── */
+  .column-hero { padding: 56px 0 36px; max-width: 860px; }
+  .eyebrow { color: var(--green); font-size: 12px; font-weight: 800; letter-spacing: .16em; margin-bottom: 16px; }
+  .column-hero h1 { font-size: 40px; line-height: 1.3; letter-spacing: -0.01em; margin-bottom: 16px; }
+  .column-hero .lede { color: var(--muted); font-size: 16.5px; margin-bottom: 24px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  section.block { padding: 28px 0; border-top: 1px solid var(--border); }
+  .sec-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 8px; }
+  .sec-head h2 { font-size: 20px; letter-spacing: -0.01em; }
+  a.row { display: flex; align-items: baseline; gap: 18px; padding: 16px 0; border-top: 1px solid var(--border); }
+  a.row:first-of-type { border-top: none; }
+  a.row:hover h3 { color: var(--green); }
+  .row .date { color: var(--green); font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .row h3 { font-size: 18px; line-height: 1.45; }
+  .row .why { color: var(--muted); font-size: 13.5px; margin-top: 3px; }
+  .row .row-counts { color: var(--muted); font-size: 12.5px; margin-top: 6px; }
+  .row .src { margin-left: auto; color: var(--muted); font-size: 12.5px; white-space: nowrap; text-align: right; }
+  .badge-short { display: inline-block; background: rgba(249,115,22,0.16); color: var(--orange); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.08em; padding: 0.15rem 0.55rem; border-radius: 99px; margin-left: 0.5rem; vertical-align: 0.1rem; }
+
+  /* ── 订阅 ── */
+  .subscribe { margin-top: 8px; padding: 26px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); scroll-margin-top: 16px; }
+  .subscribe h3 { font-size: 19px; margin-bottom: 8px; }
+  .subscribe p { color: var(--muted); font-size: 14px; margin-bottom: 14px; }
+  .subscribe form { display: flex; gap: 10px; flex-wrap: wrap; }
+  .subscribe input[type="email"] { flex: 1; min-width: 220px; padding: 10px 14px; border-radius: 9px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font-size: 14px; font-family: inherit; }
+  .subscribe .note { font-size: 13px; margin: 10px 0 0; }
+
+  /* ── 文章页 ── */
+  .back-link { display: inline-block; margin: 28px 0 6px; color: var(--muted); font-size: 14px; font-weight: 700; }
+  .back-link:hover { color: var(--green); }
+  .article-body { max-width: 760px; font-size: 1.05rem; line-height: 1.85; }
+  .article-body .eyebrow { color: var(--green); font-size: 12px; font-weight: 800; letter-spacing: .16em; margin-bottom: 10px; }
+  .article-body h1 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); line-height: 1.3; letter-spacing: -0.01em; margin: 0 0 0.5rem; font-family: "Noto Serif CJK SC", "Songti SC", "SimSun", serif; }
+  .meta { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; color: var(--muted); font-size: 0.88rem; margin: 0.9rem 0 0; }
+  .meta a { color: var(--green); }
+  .meta a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+  .callout { padding: 1.1rem 1.35rem; border: 1px solid rgba(139,124,255,0.35); border-radius: 14px; background: rgba(139,124,255,0.08); margin: 1.5rem 0; font-size: 0.95rem; line-height: 1.7; }
+  .callout p { margin-bottom: 0; }
+  .article-body h2 { font-size: 1.5rem; margin: 3rem 0 1.1rem; padding-top: 1.6rem; border-top: 1px solid var(--border); letter-spacing: -0.01em; line-height: 1.35; font-family: "Noto Serif CJK SC", "Songti SC", "SimSun", serif; }
+  .article-body h3 { font-size: 1.18rem; margin: 2rem 0 0.75rem; line-height: 1.5; }
+  .article-body p { color: #dde1ea; margin-bottom: 1.05rem; font-size: 1.05rem; line-height: 1.85; }
+  .article-body p strong { color: var(--text); }
+  .article-body a { color: var(--green); }
+  .article-body a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+  .article-body ul, .article-body ol { color: #dde1ea; margin: 0 0 1.1rem; padding-left: 1.35rem; line-height: 1.8; }
+  .article-body li { margin-bottom: 0.6rem; }
+  .article-body li strong { color: var(--text); }
+  .article-body blockquote { margin: 1rem 0; padding: 0.9rem 1.2rem; border-left: 3px solid var(--purple); background: var(--surface); border-radius: 0 12px 12px 0; color: var(--muted); font-size: 0.95rem; }
+  .article-body blockquote p { color: var(--muted); margin-bottom: 0.5rem; }
+  .article-body blockquote p:last-child { margin-bottom: 0; }
+  .article-body table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin: 0.9rem 0 1.2rem; }
+  .article-body th, .article-body td { border: 1px solid var(--border); padding: 0.45rem 0.6rem; text-align: left; }
+  .article-body th { background: var(--surface-strong); }
+  .article-body code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.9em; background: var(--surface-strong); padding: 0.1em 0.35em; border-radius: 5px; }
+  .article-body pre { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.2rem; overflow-x: auto; margin: 0 0 1.1rem; }
+  .article-body pre code { background: none; padding: 0; }
+  .article-body hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
+  .num-head { font-size: 1.14rem !important; line-height: 1.6 !important; margin: 1.9rem 0 0.6rem !important; }
+  .lead-in { margin-top: 1.6rem !important; }
+  .lead { font-size: 1.17rem !important; line-height: 1.75 !important; color: var(--text) !important; border-left: 3px solid var(--green); padding-left: 1.1rem; margin: 1.4rem 0 !important; }
+  .lead strong { color: var(--text); }
+  .source-meta { list-style: none; padding: 1.1rem 1.3rem !important; margin: 1.4rem 0 !important; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); font-size: 0.92rem; line-height: 1.7; }
+  .source-meta li { margin-bottom: 0.35rem; color: var(--muted); }
+  .source-meta li:last-child { margin-bottom: 0; }
+  .source-meta strong { color: var(--text); }
+  .fig-head { font-size: 1.02rem; margin: 2.25rem 0 0.8rem; color: var(--text); }
+  figure { margin: 0 0 1rem; }
+  figure img { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 14px; background: #fff; }
+  figcaption { margin-top: 0.65rem; color: var(--muted); font-size: 0.85rem; line-height: 1.65; }
+  .fig-note { font-size: 0.9rem; color: var(--muted); line-height: 1.7; }
+  .verdict { margin: 2.5rem 0; padding: 1.5rem 1.75rem; border: 1px solid rgba(72,214,176,0.35); border-radius: 16px; background: linear-gradient(135deg, rgba(72,214,176,0.07), rgba(139,124,255,0.05)); }
+  .verdict h2 { border-top: none; padding-top: 0; margin: 0 0 0.9rem; font-size: 1.25rem; }
+  .verdict p { margin-bottom: 0.9rem; }
+  .verdict p:last-child { margin-bottom: 0; }
+  .article-nav { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+  .article-nav a { color: var(--green); font-weight: 700; font-size: 0.92rem; line-height: 1.5; }
+  .article-nav a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+  .article-nav .next { text-align: right; }
+  .related { margin-top: 2.5rem; }
+  .related h3 { font-size: 1.05rem; margin-bottom: 0.9rem; }
+  .related-list { list-style: none; padding: 0 !important; margin: 0; }
+  .related-list li { margin-bottom: 0.7rem; }
+  .related-list a { color: var(--green); font-weight: 700; }
+  .related-list a:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+  .related-list .r-meta { color: var(--muted); font-size: 0.85rem; margin-left: 0.5rem; }
+
+  /* ── 赞 / 踩 ── */
+  .vote-row { display: flex; align-items: center; gap: 10px; margin: 4px 0 14px; }
+  .vote-btn { display: inline-flex; align-items: center; gap: 7px; padding: 8px 16px; border-radius: 99px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit; transition: border-color 160ms ease, background 160ms ease, color 160ms ease; }
+  .vote-btn:hover { border-color: var(--purple); }
+  .vote-btn .n { font-variant-numeric: tabular-nums; }
+  .vote-btn.on-like { background: rgba(72,214,176,0.14); border-color: var(--green); color: var(--green); }
+  .vote-btn.on-dislike { background: rgba(248,113,113,0.12); border-color: var(--red); color: var(--red); }
+  .vote-bar { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(14px + env(safe-area-inset-bottom, 0px)); z-index: 50;
+    display: flex; align-items: center; gap: 4px; padding: 6px;
+    background: rgba(17,19,27,.92); border: 1px solid var(--border); border-radius: 99px;
+    box-shadow: 0 10px 32px rgba(0,0,0,.45); backdrop-filter: blur(12px); }
+  .vote-bar button { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 8px 16px; border-radius: 99px; border: none; background: transparent; color: var(--muted); font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit; transition: background 160ms ease, color 160ms ease; }
+  .vote-bar button:hover { color: var(--text); background: var(--surface-strong); }
+  .vote-bar button .n { font-variant-numeric: tabular-nums; }
+  .vote-bar button.on-like { background: rgba(72,214,176,0.16); color: var(--green); }
+  .vote-bar button.on-dislike { background: rgba(248,113,113,0.14); color: var(--red); }
+  .vote-bar .sep { width: 1px; height: 22px; background: var(--border); }
+
+  /* ── 互动区 / 评论 ── */
+  .interaction { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); scroll-margin-top: 16px; }
+  .interaction > h3 { font-size: 1.2rem; margin-bottom: 1rem; }
+  .comments { margin-top: 2rem; }
+  .comments-title { font-size: 1.05rem; margin-bottom: 1rem; }
+  .comment-count { color: var(--muted); font-size: 0.9rem; font-weight: 600; }
+  .comment-form { display: grid; gap: 10px; margin-bottom: 1.4rem; }
+  .comment-form input[type="text"], .comment-form textarea {
+    width: 100%; padding: 11px 14px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); font-size: 15px; font-family: inherit; line-height: 1.6; }
+  .comment-form textarea { resize: vertical; min-height: 88px; }
+  .comment-form input:focus, .comment-form textarea:focus { outline: none; border-color: var(--purple); }
+  .comment-honeypot { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .comment-form-row { display: flex; align-items: center; gap: 14px; }
+  .comment-tip { color: var(--muted); font-size: 13px; }
+  .comment-form-row .btn { margin-left: auto; padding: 10px 22px; }
+  .comment-form-row .btn:disabled { opacity: .55; cursor: default; }
+  .comment-note { color: var(--red); font-size: 13px; min-height: 1em; }
+  .comment-list { display: grid; }
+  .comment-item { padding: 14px 0; border-top: 1px solid var(--border); }
+  .comment-item:first-child { border-top: none; padding-top: 2px; }
+  .comment-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 4px; }
+  .comment-name { font-weight: 700; font-size: 14px; }
+  .comment-time { color: var(--muted); font-size: 12px; }
+  .comment-text { color: #dde1ea; font-size: 15px; line-height: 1.7; white-space: pre-wrap; word-break: break-word; }
+  .comment-empty { color: var(--muted); font-size: 14px; padding: 6px 0 2px; }
+
+  @media (max-width: 760px) {
+    .nav-inner { height: auto; flex-wrap: wrap; padding: 12px 0; gap: 10px; }
+    .nav-links { gap: 14px; flex-wrap: wrap; font-size: 13px; }
+    .column-hero { padding: 36px 0 28px; }
+    .column-hero h1 { font-size: 29px; }
+    a.row { flex-wrap: wrap; gap: 6px; }
+    .row .src { margin-left: 0; text-align: left; }
+    .article-body { font-size: 1rem; }
+    .article-body p { font-size: 1rem; line-height: 1.8; }
+    .article-body h1 { font-size: 1.7rem; }
+    .article-body h2 { font-size: 1.3rem; margin-top: 2.4rem; }
+    .verdict { padding: 1.25rem; }
+    .article-nav { flex-direction: column; }
+    .article-nav .next { text-align: left; }
+    .vote-bar { left: 12px; right: 12px; transform: none; justify-content: space-between; }
+    .vote-bar button { flex: 1; justify-content: center; min-height: 44px; }
+    footer .f-top { flex-direction: column; gap: 8px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .button, .vote-btn, .vote-bar button { transition: none; }
+  }
+</style>
+</head>
+<body class="has-vote-bar">
+<nav>
+  <div class="nav-inner">
+    <a class="wordmark" href="/">企业 AI <b>转型简报</b><small>企业内部的人，怎么用 AI 做转型</small></a>
+    <div class="nav-links">
+      <a href="/ai-reading/">前沿速览</a><a class="active" href="/ai-reading/#articles">深度精读</a><a href="/ai-reading/">多方辩证</a><a href="/play-ai-school/">AI 学院</a><a href="/ai-reading/">播客</a>
+      <a class="btn" href="/ai-reading/#subscribe">订阅</a>
+    </div>
+  </div>
+</nav>
+<div class="wrap">
+  <a class="back-link" href="/ai-reading/">← 企业 AI 转型简报</a>
+  <div class="article-body">
+      <p class="eyebrow">企业 AI 转型简报 · 精读</p>
+      <div class="vote-row">
+        <button class="vote-btn" type="button" data-vote="like" aria-pressed="false" aria-label="赞">👍 赞 <span class="n">…</span></button>
+        <button class="vote-btn" type="button" data-vote="dislike" aria-pressed="false" aria-label="踩">👎 踩 <span class="n">…</span></button>
+      </div>
+      <h1>智能体开始替你买东西：它只认价格和评价，不认品牌</h1>
+      <p class="meta"><span>机构：a16z</span><span>作者：Olivia Moore、Justine Moore</span><span>原文发表：2026-11-23</span><span>精读发布：2026-12-18</span><span>约 9 分钟</span></p>
+      <p class="meta"><span>原文链接：<a href="https://a16z.com/welcome-to-the-b2a-economy-how-agents-buy/">a16z.com/welcome-to-the-b2a-economy-how-agents-buy/</a></span></p>
+      <div class="callout">
+        <p><strong>精读说明：</strong>本篇是对 a16z 两篇文章的精读——2026 年 11 月 10 日《Welcome to the B2A Economy》和 11 月 23 日续篇《Welcome to the B2A Economy: How Agents Buy》，提炼核心结论、给出对中国企业的借鉴与不同声音，不是全文翻译。先说清一个口子：第一篇开篇称智能体已占网络流量多数、写了过半新文章、生成了大部分上线代码，这三句在文中没有给出处，两家独立核查指出其流量图统计的是全部机器人流量、不是智能体流量，内容图显示的也是 AI 与人类写作量相当、不是 AI 占多数。下文不采用这三句，只采用文中标明来源的数字和第二篇的实测结果；实测各实验样本量不同，百分比不能互相拼算，原文已注明。全文翻译暂不对外发布。</p>
+      </div>
+<h2 id="lede">原文一句话</h2>
+<p>a16z 把「企业向智能体卖货」称为 B2A（Business to Agent）经济：当智能体替人发现、比较、选购甚至下单时，企业要争取的客户多了一个——它不看品牌故事，只算总价、查评价、试结账，登录墙一挡就走。</p>
+<ul class="source-meta">
+<li><strong>标题</strong>：Welcome to the B2A Economy（《欢迎来到 B2A 经济》）；续篇 Welcome to the B2A Economy: How Agents Buy（《智能体怎么买》）</li>
+<li><strong>机构</strong>：a16z（Andreessen Horowitz），作者 Olivia Moore、Justine Moore；续篇实测与 The Prompting Company 合作，消费数据来自 YipitData</li>
+<li><strong>发布日期</strong>：2026 年 11 月 10 日、11 月 23 日</li>
+<li><strong>原文</strong>：https://a16z.com/welcome-to-the-b2a-economy/ ；https://a16z.com/welcome-to-the-b2a-economy-how-agents-buy/</li>
+</ul>
+<h2 id="findings">核心结论</h2>
+<p class="num-head"><strong>1. 渠道在变，这一点有可核对的数字。</strong></p>
+<p>抛开开篇那三句无出处的话，第一篇里标明来源的增长数字是成立的：Shopify 报告 2026 年第一季度 AI 带来的店铺流量同比涨 8 倍、AI 搜索带来的订单涨近 13 倍；HUMAN Security 测得 2026 年 8 月到 10 月智能体浏览器流量涨 8 倍，其中 Muse 占约 60%、OpenAI 产品合计约 30%。编程是先行样本：2026 年 9 月 GitHub 上超过 40% 的 PR 由智能体起草，半年前是 17%；Stripe 的文档流量近 40%、CLI 请求 70% 来自智能体。a16z 的论点是：过去平台转移（Web、移动）都是「新能力 + 新分发」成对出现，AI 的能力跑在前面，分发刚开始变——智能体从回答问题走向完成任务后，会越来越多地替人决定用什么产品、订什么服务、钱花在哪。</p>
+<p class="num-head"><strong>2. 智能体的候选名单很短，而且高度重叠。</strong></p>
+<p>续篇实测了四个消费级智能体（Grok Bot、Muse、Instinct、Dots），2026 年 10 月 22 日至 11 月 8 日共 1,270 条提示、11,307 次完成的运行，覆盖实物商品和软件选型，另有 ChatGPT、Gemini、Perplexity 上 2,619 次购物请求作对照。结果：一个智能体选中的商品，有 73% 的概率至少被另一个智能体也选中；近四分之一的情况下，四个智能体选了同一款。名单为什么这么短：唯一公开研究日志的 Muse 几乎总是先搜自家商品目录、最多拉 50 个选项，真去浏览网页时平均只看 3 个商品页。进不了这份短名单，后面再好也没用；而进名单的办法不是做大而全，是在某个具体场景或人群上明显胜出——原文的例子是两款美发工具：泛泛地问，便宜的那款以 91% 胜出；用户一提「细软或染过的头发」，贵的那款胜率升到 51%；再提「每天都要用」，升到 88%。</p>
+<p class="num-head"><strong>3. 选购理由里，价格和评价说了算，品牌几乎不出现。</strong></p>
+<p>实测统计了智能体给出选择时引用的理由：价格占 43%，评价占 30%，品牌名在 Grok Bot 与 Muse 的 1,186 次单品选择中只出现 11 次，不到 1%。而且智能体算的是全口径成本——运费、订阅期限、退货政策、保修都算进去：同价时，86% 的测试里它选退货政策更好的那家。但「不认品牌」不等于「不认信任」：在 275 次真实店铺对比中，面对更便宜但更不可靠的卖家，智能体 72% 的时候推荐更贵、更可信的那家；折扣超过 50% 时它反而避开，觉得便宜得可疑。品牌的作用从「讲故事」变成了「可验证的信任信号」：退货条款、保修、评价的数量和评分。</p>
+<p class="num-head"><strong>4. 商品页是写给爬虫看的，不是写给人看的。</strong></p>
+<p>智能体的找货路径和普通大模型不同：先查它记住的用户偏好，再查内部目录和连接器，然后才上网搜；而且比大模型更常打开商品页本身。a16z 的结论是，智能体要确认三件事才会把你放进最终选项：这东西干什么、多少钱、有什么限制。原文举的正面例子是一家零售商，商品页顶部就摆齐价格、免邮、库存、评价数量和评分，还直接和传统零售价对比；反面例子是一款图像工具，智能体查到它没有通用 API 且基本禁止自动化使用，转头选了另一家把 API 和 MCP 接入路径写在明面上的。卖软件的企业同理：定价是否透明、有没有锁定期限，智能体都看得见——原文点名一家域名注册商，靠透明定价和无锁定，在智能体交易量上排到同类第一，压过规模大得多的对手。</p>
+<p class="num-head"><strong>5. 结账是最后一道墙，登录墙等于关门。</strong></p>
+<p>实测里，支持游客结账（免登录）的店铺，智能体在 81% 的运行中走到了结账表单末尾；要求登录账号的店铺，每一次运行都提前停下——有时是回头向用户要账号密码，有时直接换一家店。注意口径：81% 是「走到表单末尾」，不是完成付款。钱实际花在哪：YipitData 的刷卡数据（截至 2026 年 11 月 11 日）显示，智能体消费前 50 名商家中，近三分之一的支出去了聚合平台和交易市场，把带第三方市场的零售商算进来是 46%，再算上多品牌零售商是 55%；旅行是目前智能体支出最大的品类。也就是说，智能体偏爱「选项密、价格全、能直接订」的地方，单个品牌店要和聚合平台抢同一个智能体。</p>
+<table>
+<thead>
+<tr>
+<th>关键数字</th>
+<th>数值</th>
+<th>出处与口径</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>实测规模</td>
+<td>11,307 次运行、1,270 条提示、4 个智能体</td>
+<td>a16z 与 The Prompting Company，2026-10-22 至 11-08</td>
+</tr>
+<tr>
+<td>选品重叠</td>
+<td>一家选中、73% 概率另一家也选中；近 1/4 四家同选</td>
+<td>同上实测</td>
+</tr>
+<tr>
+<td>选购理由</td>
+<td>价格 43%、评价 30%、品牌名 &lt;1%（11/1,186）</td>
+<td>同上实测，品牌名为两家智能体的单品选择子集</td>
+</tr>
+<tr>
+<td>同价比退货</td>
+<td>86% 选退货政策更好的一家</td>
+<td>同上实测</td>
+</tr>
+<tr>
+<td>信任溢价</td>
+<td>275 次对比中 72% 选更贵但更可信的卖家</td>
+<td>同上实测</td>
+</tr>
+<tr>
+<td>结账</td>
+<td>游客结账 81% 走到表单末尾；要求登录则全部提前停下</td>
+<td>同上实测，「走到末尾」不等于完成付款</td>
+</tr>
+<tr>
+<td>流量增长</td>
+<td>Shopify AI 店铺流量同比 8 倍、AI 搜索订单近 13 倍</td>
+<td>Shopify 2026 年第一季度报告</td>
+</tr>
+<tr>
+<td>智能体流量</td>
+<td>2026 年 8–10 月涨 8 倍</td>
+<td>HUMAN Security</td>
+</tr>
+</tbody>
+</table>
+<h2 id="lessons">对中国企业的借鉴</h2>
+<p><strong>先把商品信息做成智能体读得懂的样子。</strong> 这是本篇最能直接动手的一条：价格（含运费和附加费）、库存、规格、适用场景、退货与保修条款，放在页面上层、写成结构化字段，而不是埋在图片、海报和营销文案里。智能体平均只看 3 个商品页，读不到总价就等于不存在。国内企业如果商品主要在平台内销售，对应动作是把平台的商品数据接口和 feeds 维护好——标题、类目、属性、价格口径一致，别让智能体在不同渠道读到互相矛盾的信息。</p>
+<p><strong>结账别先要账号。</strong> 要求登录的店在实测中全军覆没。对国内企业，这条不只是「加游客结账」：智能体代下单需要的是可授权的身份和支付通道（原文提到钱包令牌、一次性虚拟卡、用户在对话里批准付款等正在成形的方案）。在这些协议落地前，能做的是把「先看价、先下单、后注册」的路径留出来，注册和会员权益放在成交之后，而不是成交之前。</p>
+<p><strong>品牌打法要换一套证据。</strong> 品牌名在选购理由里不到 1%，但信任信号值 72% 的溢价选择。过去投在品牌曝光和页面氛围上的钱，在智能体渠道里要转投到可验证的东西上：评价的数量与真实性、退货政策的慷慨程度、保修条款、价格长期透明（不搞首年低价次年跳涨）。同时记住短名单逻辑：与其在泛需求里和所有人抢默认选项，不如在一个具体场景或人群上做到明显胜出——智能体的选择对场景细节极其敏感，这对中小品牌反而是机会。</p>
+<p><strong>在聚合平台和目录里「在场」，并把每个智能体当不同渠道经营。</strong> 近三分之一的智能体支出去了聚合平台；四个智能体的搜索系统、证据偏好、能进的店都不同（有的被某些大平台的反机器人机制全挡在外）。对国内企业，这意味着主流智能体入口（各家助手、搜索、电商平台的智能体）要逐个测：自己的商品在不在它的目录里、被引用时价格对不对、能不能走到结账。把这件事当渠道运营做，而不是当一次性的技术适配。</p>
+<p><strong>卖软件和服务的企业，这篇同样适用。</strong> 原文一半例子是软件选型：智能体选工具时看 API 是否开放、是否允许自动化、定价是否透明、文档是否可读。企业内部推广 AI 时也可以反过来用这条：员工的智能体以后会替他们选内部工具和外部服务，内部平台的接口、权限说明、成本口径写不清楚，智能体就绕开它。</p>
+<h2 id="debate">不同声音</h2>
+<p><strong>开篇三句没有出处，不要引用。</strong> 「智能体已占网络流量多数、写了过半新文章、生成了大部分上线代码」是第一篇的开篇句，文中没有给出处；两家独立核查（ibl.ai、i10x）指出，其流量图统计的是全部机器人流量而非智能体流量，内容图显示 AI 与人类写作量相当、不是 AI 占多数。本篇精读已把这三句剔除，只用标明来源的数字（Shopify、HUMAN Security、GitHub、Stripe 等五项经核查属实）。引用这篇文章时如果带上开篇句，等于把未经证实的说法一起传播。</p>
+<p><strong>做实测的一方，卖的正是「帮企业被智能体选中」的服务。</strong> The Prompting Company 的业务就是帮企业优化智能体可见度，a16z 在文末也明说看好「帮企业向智能体营销和销售」的创业公司、欢迎这类创始人联系。这不否定数据，但读者要知道：研究结论（企业需要为智能体优化）和研究者的生意是同一个方向，且结果未经独立复现。</p>
+<p><strong>口径限制原文写了，引用时别丢。</strong> 各实验样本量不同，百分比来自不同子集；YipitData 数据不含亚马逊、不区分 Muse 与 Instinct，商家排名只代表样本、不是商家总收入；81% 是走到结账表单末尾、不是完成购买；四个被测智能体都是 2026 年下半年刚上线的消费级产品，行为几个月内就可能变。把这篇当「当前快照」读是对的，当规律读就错了。</p>
+<p><strong>智能体偏好本身不稳定。</strong> 选品高度重叠，部分是因为大家看的目录和搜索源相近；场景多加一句话，胜负就能从 91% 翻到 88% 的反面。这意味着今天测出的「默认选项」和优化技巧，保质期可能很短，企业为此投入时要分清哪些是长期功课（信息结构化、结账通畅、信任信号），哪些是一时技巧。</p>
+<section class="verdict"><h2 id="verdict">Bob 的判断</h2>
+<p>渠道正在从「人逛店」变成「智能体比价下单」，这是这篇真正值得带走的判断。证据链里最硬的不是流量涨了多少倍，而是实测里那组对照：价格和评价决定选择、品牌名不到 1%、登录墙让每一次运行都停下。企业的商品信息和结账流程，过去是为人的眼睛和耐心设计的，现在要先为智能体的读取和算账设计——总价摆明、条款写清、不用登录就能走到付款前。做不到这三点，品牌再响也进不了那份只有 3 个页面的短名单。</p>
+<p>但另一半要泼冷水：「智能体已是网络流量多数」没有证据，是标题在带节奏。真实的进度是智能体流量几个月涨了 8 倍、订单开始出现、结账还经常卡住——这是早期信号，不是已成定局。企业的正确姿势是把长期功课先做（信息结构化、游客结账、评价和退货这些信任信号），把大投入留到自己的渠道数据证明智能体订单占比真的起来之后。别被标题催着跑，也别等到短名单里没有自己了才动手。</p>
+<p>（判断为编辑部拟稿，Bob 可改。）</p>
+</section><h2 id="source">原文链接与延伸阅读</h2>
+<ul>
+<li>原文一：https://a16z.com/welcome-to-the-b2a-economy/</li>
+<li>原文二：https://a16z.com/welcome-to-the-b2a-economy-how-agents-buy/</li>
+<li>推荐阅读人群：企业 CEO、CTO、AI 负责人，以及负责电商、渠道、产品与增长的团队；卖软件和服务的企业同样适用。</li>
+</ul>
+      <div class="article-nav"><a href="/ai-reading/organizational-ai-gap/">← 上一篇：组织 AI 鸿沟：个人快了 10–100 倍，组织却跟不上</a><a class="next" href="/ai-reading/microsoft-autopilot/">下一篇：个人智能体进公司：微软先给每个智能体发了工牌 →</a></div>
+      <div class="related">
+        <h3>相关文章</h3>
+        <ul class="related-list">
+<li><a href="/ai-reading/working-with-ai/">与 AI 一起工作：AI 落地的分水岭不是技术，是组织</a><span class="r-meta">Anthropic 研究院 · 2026-11-23</span></li>
+<li><a href="/ai-reading/organizational-ai-gap/">组织 AI 鸿沟：个人快了 10–100 倍，组织却跟不上</a><span class="r-meta">One Useful Thing · 2026-11-30</span></li>
+<li><a href="/ai-reading/microsoft-autopilot/">个人智能体进公司：微软先给每个智能体发了工牌</a><span class="r-meta">微软 Inside Track · 2026-11-19</span></li>
+<li><a href="/ai-reading/state-of-ai-2026/">企业人工智能的 ROI 算账时刻：快了，但没变</a><span class="r-meta">德勤 AI 研究院 · 2026-10-29</span></li>
+<li><a href="/ai-reading/ai-changing-work/">AI 改变了工作，现在轮到组织改变</a><span class="r-meta">麦肯锡《McKinsey Quarterly》 · 2026-10-05</span></li>
+<li><a href="/ai-reading/winning-enterprise-ai/">赢得企业 AI 落地的公式：战略清晰度 + 落地应用</a><span class="r-meta">BCG · 2026-09-30</span></li>
+<li><a href="/ai-reading/demand-for-frontier-intelligence/">企业正在把用量转向大推理模型</a><span class="r-meta">OpenAI Economic Research · 2026-12-02</span></li>
+        </ul>
+      </div>
+      <section class="interaction" id="comments">
+        <h3>读完有什么想法？赞同、反对都可以留下来</h3>
+        <p><a class="button primary" href="mailto:jadetreer@gmail.com?subject=%E5%85%B3%E4%BA%8E%E3%80%8A%E6%99%BA%E8%83%BD%E4%BD%93%E5%BC%80%E5%A7%8B%E6%9B%BF%E4%BD%A0%E4%B9%B0%E4%B8%9C%E8%A5%BF%EF%BC%9A%E5%AE%83%E5%8F%AA%E8%AE%A4%E4%BB%B7%E6%A0%BC%E5%92%8C%E8%AF%84%E4%BB%B7%EF%BC%8C%E4%B8%8D%E8%AE%A4%E5%93%81%E7%89%8C%E3%80%8B%E7%9A%84%E5%8F%8D%E9%A6%88&amp;body=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E5%AF%B9%E8%BF%99%E7%AF%87%E6%96%87%E7%AB%A0%E7%9A%84%E7%9C%8B%E6%B3%95%E6%98%AF%EF%BC%9A">有不同意见？直接写信给我</a></p>
+        <div class="comments">
+          <h4 class="comments-title">评论区 <span class="comment-count" id="comment-count"></span></h4>
+          <form class="comment-form" id="comment-form">
+            <input type="text" id="comment-name" placeholder="昵称（可选）" maxlength="20" autocomplete="nickname" aria-label="昵称（可选）">
+            <textarea id="comment-text" placeholder="写下你的看法…" maxlength="500" rows="3" aria-label="评论正文"></textarea>
+            <input type="text" id="comment-website" class="comment-honeypot" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="comment-form-row">
+              <span class="comment-tip">不用登录，填个昵称就能发</span>
+              <button type="submit" class="btn" id="comment-submit">发表评论</button>
+            </div>
+            <p class="comment-note" id="comment-note"></p>
+          </form>
+          <div class="comment-list" id="comment-list"></div>
+          <p class="comment-empty" id="comment-empty" hidden>还没有评论，来写第一条。</p>
+        </div>
+      </section>
+      <section class="subscribe" id="subscribe">
+      <h3 class="serif">订阅更新</h3>
+      <p>每周一期深度精读，前沿每周 2–3 期。RSS 第一时间更新；填邮箱后会打开你的邮件客户端发送一封订阅请求。</p>
+      <p><a class="button" href="/ai-reading/feed.xml">RSS 订阅</a></p>
+      <form id="subscribe-form">
+        <input type="email" name="email" required placeholder="你的邮箱" aria-label="邮箱">
+        <button class="button primary" type="submit">邮件订阅</button>
+      </form>
+      <p class="note" id="subscribe-note"></p>
+    </section>
+    <script>
+      // 邮件订阅：mailto 方案，收件箱 jadetreer@gmail.com。
+      const SUBSCRIBE_EMAIL = "jadetreer@gmail.com";
+      const subForm = document.getElementById("subscribe-form");
+      const subNote = document.getElementById("subscribe-note");
+      subForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const email = subForm.email.value.trim();
+        location.href = "mailto:" + SUBSCRIBE_EMAIL
+          + "?subject=" + encodeURIComponent("订阅企业 AI 转型简报")
+          + "&body=" + encodeURIComponent("请为以下邮箱订阅企业 AI 转型简报更新：" + email);
+        subNote.textContent = "正在打开邮件客户端，请发送这封订阅邮件完成订阅。";
+      });
+    </script>
+  </div>
+  <footer>
+    <div class="f-top">
+      <div><b>企业 AI 转型简报</b> · 企业内部的人，怎么用 AI 做转型<br>每周 1 篇精读 · 前沿 2–3 期 · 速览 1 期</div>
+      <div>Bob Pan · 企业 AI 协同<br>bobot.is-a.dev</div>
+    </div>
+    <div class="tucked">
+      <a href="https://github.com/clawbobot?tab=repositories">游戏与项目</a><a href="https://github.com/clawbobot/code-puppy-cn">Code Puppy CN（开源 AI 编程助手）</a><a href="/museum/">互动展览</a><a href="https://github.com/clawbobot">关于我</a>
+    </div>
+  </footer>
+<script data-goatcounter="https://bobot.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</div>
+<div class="vote-bar" role="group" aria-label="快速反馈">
+  <button type="button" data-vote="like" aria-pressed="false" aria-label="赞">👍 <span class="n">…</span></button>
+  <button type="button" data-vote="dislike" aria-pressed="false" aria-label="踩">👎 <span class="n">…</span></button>
+  <span class="sep"></span>
+  <button type="button" id="jump-comments" aria-label="去评论区">💬 评论</button>
+</div>
+<script>
+(function () {
+  var slug = "a16z-b2a";
+  var API = "https://ai-reading-likes.vercel.app/api/likes";
+  var KEY = "ai-reading-vote-" + slug;
+  var OLD_KEY = "ai-reading-liked-" + slug;
+  var state = { type: null, id: null };
+  try {
+    var saved = JSON.parse(localStorage.getItem(KEY) || "null");
+    if (saved && (saved.type === "like" || saved.type === "dislike")) state = saved;
+  } catch (e) {}
+  if (!state.type) {
+    try { if (localStorage.getItem(OLD_KEY)) state = { type: "like", id: null }; } catch (e) {}
+  }
+  var counts = { like: null, dislike: null };
+  var busy = false;
+  var buttons = Array.prototype.slice.call(document.querySelectorAll("[data-vote]"));
+  function render() {
+    buttons.forEach(function (btn) {
+      var t = btn.getAttribute("data-vote");
+      btn.classList.toggle("on-like", state.type === "like" && t === "like");
+      btn.classList.toggle("on-dislike", state.type === "dislike" && t === "dislike");
+      btn.setAttribute("aria-pressed", state.type === t ? "true" : "false");
+      var n = btn.querySelector(".n");
+      if (n) n.textContent = counts[t] === null ? "…" : counts[t];
+    });
+  }
+  function save() {
+    try {
+      if (state.type) localStorage.setItem(KEY, JSON.stringify(state));
+      else localStorage.removeItem(KEY);
+      localStorage.removeItem(OLD_KEY);
+    } catch (e) {}
+  }
+  render();
+  fetch(API + "?slug=" + encodeURIComponent(slug))
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      if (typeof d.likes === "number") counts.like = d.likes;
+      if (typeof d.dislikes === "number") counts.dislike = d.dislikes;
+      render();
+    })
+    .catch(function () { counts.like = counts.like || 0; counts.dislike = counts.dislike || 0; render(); });
+  buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      if (busy || counts.like === null) return;
+      var type = btn.getAttribute("data-vote");
+      var prevState = { type: state.type, id: state.id };
+      var prevCounts = { like: counts.like, dislike: counts.dislike };
+      var payload;
+      if (state.type === type) {
+        payload = { slug: slug, type: null, retractId: state.id };
+        counts[type] = Math.max(0, counts[type] - 1);
+        state = { type: null, id: null };
+      } else {
+        payload = { slug: slug, type: type, retractId: state.id };
+        if (state.type) counts[state.type] = Math.max(0, counts[state.type] - 1);
+        counts[type] += 1;
+        state = { type: type, id: null };
+      }
+      busy = true;
+      render(); save();
+      fetch(API, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      })
+        .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+        .then(function (d) {
+          if (typeof d.likes === "number") counts.like = d.likes;
+          if (typeof d.dislikes === "number") counts.dislike = d.dislikes;
+          state.id = d.id || null;
+          save(); render();
+        })
+        .catch(function () {
+          state = prevState; counts = prevCounts;
+          save(); render();
+        })
+        .then(function () { busy = false; });
+    });
+  });
+  var jump = document.getElementById("jump-comments");
+  if (jump) jump.addEventListener("click", function () {
+    var el = document.getElementById("comments");
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+})();
+</script>
+<script>
+(function () {
+  var slug = "a16z-b2a";
+  var API = "https://ai-reading-likes.vercel.app/api/comments";
+  var NAME_KEY = "ai-reading-comment-name";
+  var listEl = document.getElementById("comment-list");
+  var countEl = document.getElementById("comment-count");
+  var emptyEl = document.getElementById("comment-empty");
+  var form = document.getElementById("comment-form");
+  var nameInput = document.getElementById("comment-name");
+  var textInput = document.getElementById("comment-text");
+  var honeypot = document.getElementById("comment-website");
+  var submitBtn = document.getElementById("comment-submit");
+  var noteEl = document.getElementById("comment-note");
+  if (!listEl || !form) return;
+  var count = null;
+  try {
+    var savedName = localStorage.getItem(NAME_KEY);
+    if (savedName) nameInput.value = savedName;
+  } catch (e) {}
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function fmtTime(ts) {
+    var d = new Date(ts);
+    return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate())
+      + " " + pad(d.getHours()) + ":" + pad(d.getMinutes());
+  }
+  function setCount(n) {
+    count = n;
+    countEl.textContent = "（" + n + "）";
+    emptyEl.hidden = n !== 0;
+  }
+  function renderComment(c) {
+    var item = document.createElement("div");
+    item.className = "comment-item";
+    var head = document.createElement("div");
+    head.className = "comment-head";
+    var name = document.createElement("span");
+    name.className = "comment-name";
+    name.textContent = c.name || "匿名读者";
+    var time = document.createElement("span");
+    time.className = "comment-time";
+    time.textContent = c.ts ? fmtTime(c.ts) : "";
+    head.appendChild(name);
+    head.appendChild(time);
+    var text = document.createElement("div");
+    text.className = "comment-text";
+    text.textContent = c.text || "";
+    item.appendChild(head);
+    item.appendChild(text);
+    return item;
+  }
+  fetch(API + "?slug=" + encodeURIComponent(slug))
+    .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+    .then(function (d) {
+      listEl.textContent = "";
+      (d.comments || []).forEach(function (c) { listEl.appendChild(renderComment(c)); });
+      setCount(typeof d.count === "number" ? d.count : (d.comments || []).length);
+    })
+    .catch(function () {
+      countEl.textContent = "";
+      noteEl.textContent = "评论暂时加载不出来，稍后再试。";
+    });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var text = textInput.value.trim();
+    if (!text) { noteEl.textContent = "先写点什么再发表。"; textInput.focus(); return; }
+    var name = nameInput.value.trim();
+    submitBtn.disabled = true;
+    noteEl.textContent = "";
+    fetch(API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ slug: slug, name: name, text: text, website: honeypot.value })
+    })
+      .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+      .then(function (d) {
+        if (d.comment) listEl.appendChild(renderComment(d.comment));
+        setCount(typeof d.count === "number" ? d.count : (count || 0) + 1);
+        textInput.value = "";
+        try { if (name) localStorage.setItem(NAME_KEY, name); } catch (err) {}
+      })
+      .catch(function () { noteEl.textContent = "发表失败，请稍后再试。"; })
+      .then(function () { submitBtn.disabled = false; });
+  });
+})();
+</script>
+</body>
+</html>
