@@ -1,9 +1,9 @@
 {
-  "versionCode": 644,
-  "versionName": "1.4.100",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.100/ai-launcher-v1.4.100.apk",
-  "sha256": "ad6756d4f053e9d28a2f0a3c985696fe679a824aff0280674f9bccbbd72e301c",
-  "changelog": "灯泡页加智能整理建议，规则打底、大模型补充。",
+  "versionCode": 645,
+  "versionName": "1.4.101",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.101/ai-launcher-v1.4.101.apk",
+  "sha256": "3e75b58966a2ff7f01c8c37ba65604faa7078702fa8624299587aba43984b0b6",
+  "changelog": "每日代码循环精简（3 项，无功能变化）：删掉只写不读的电池状态、角标探针无读者的公开流、零引用的动效令牌。",
   "forceUpdate": false,
   "prerelease": true
 }
