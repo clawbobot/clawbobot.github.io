@@ -1,9 +1,9 @@
 {
   "versionCode": 646,
-  "versionName": "1.4.102",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.102/ai-launcher-v1.4.102.apk",
-  "sha256": "faee99adad804c55872f2c7fe698755f429f268ecb80134cabdeb2de61d8a147",
-  "changelog": "账单卡金额显示修好了：复盘卡片不再出现「应还 [金额]」这样的占位符，应还金额会正常显示；其他卡片也不会再漏出这类占位标记。",
+  "versionName": "1.4.103",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.103/ai-launcher-v1.4.103.apk",
+  "sha256": "dae31a49261666c2d401e3e2b56c89afc8c6d1570e923674eb3f9924cffab8c6",
+  "changelog": "置顶的应用有了未读消息时，未读行图标右下角会带个小图钉，一眼能看出它也是置顶的。",
   "forceUpdate": false,
   "prerelease": true
 }
