@@ -1,8 +1,8 @@
 {
-  "versionCode": 646,
+  "versionCode": 647,
   "versionName": "1.4.103",
   "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.103/ai-launcher-v1.4.103.apk",
-  "sha256": "dae31a49261666c2d401e3e2b56c89afc8c6d1570e923674eb3f9924cffab8c6",
+  "sha256": "9739ad7c7cb6b45ea28ebcb42138707f43ff1de5e02d1de5bcdc8f8cb317fd9e",
   "changelog": "置顶的应用有了未读消息时，未读行图标右下角会带个小图钉，一眼能看出它也是置顶的。",
   "forceUpdate": false,
   "prerelease": true
