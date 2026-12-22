@@ -1,9 +1,9 @@
 {
-  "versionCode": 648,
-  "versionName": "1.4.104",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.104/ai-launcher-v1.4.104.apk",
-  "sha256": "065e90d1d364c270107a09e7f6def6e47400cbcab729c5392aac88874d114ce6",
-  "changelog": "每日代码循环精简（3 项，无功能变化）：置顶判定与未读角标数各收成一处共用、删掉角标三处冗余的显隐包裹。",
+  "versionCode": 649,
+  "versionName": "1.4.105",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.105/ai-launcher-v1.4.105.apk",
+  "sha256": "fe7a3d00d1ccb0887ebd32ab660505fdb31f62ff5210d1da879a61559a2841af",
+  "changelog": "每日代码循环精简（3 项，无功能变化）：首页 picker 出现条件、意图胶囊可执行能力集、首页手势仲裁卡片矩形各收成一处共用。",
   "forceUpdate": false,
   "prerelease": true
 }
