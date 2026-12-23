@@ -1,9 +1,9 @@
 {
-  "versionCode": 659,
-  "versionName": "1.4.115",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.115/ai-launcher-v1.4.115.apk",
-  "sha256": "77f807130904e036564aed5d45430f7e83ba92993822c732c8a2980720245c47",
-  "changelog": "快速滑动时顶栏图标轨不再错乱，组标字母和应用图标左对齐了。",
+  "versionCode": 660,
+  "versionName": "1.4.116",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.116/ai-launcher-v1.4.116.apk",
+  "sha256": "559d9538febde7e6a1ce5239ece74179f9489794142afb03dbf1cdbf680941d5",
+  "changelog": "字母导航竖屏恢复全字母，系统字体放大也不再收起来。",
   "forceUpdate": false,
   "prerelease": true
 }
