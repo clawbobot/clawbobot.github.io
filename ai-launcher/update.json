@@ -1,9 +1,9 @@
 {
-  "versionCode": 655,
-  "versionName": "1.4.111",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.111/ai-launcher-v1.4.111.apk",
-  "sha256": "d7d0acb987a372fd7b7ab46b8f47011add1c8d35239d4f545b8b232e3775a6e3",
-  "changelog": "全部应用页换了杂志排版：没了大标题，组标小字配金线，字母导航挪到拇指顺手的位置，打开时还有轻轻的入场动效。",
+  "versionCode": 656,
+  "versionName": "1.4.112",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.112/ai-launcher-v1.4.112.apk",
+  "sha256": "e4363316dec917f2a7c43dd27db82212e4aa6944f09e039549092e33217d6ac0",
+  "changelog": "全部应用页的吸顶栏固定下来了：滚上去的应用一个个收进顶栏，字母和图标排成一条来路；字母导航竖屏恢复全字母。",
   "forceUpdate": false,
   "prerelease": true
 }
