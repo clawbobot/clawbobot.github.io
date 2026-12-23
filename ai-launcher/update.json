@@ -1,9 +1,9 @@
 {
-  "versionCode": 650,
-  "versionName": "1.4.106",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.106/ai-launcher-v1.4.106.apk",
-  "sha256": "83f26579ae15665a3001b5d37ef14ea913e63ad18510ed5740318baadc539293",
-  "changelog": "浅色壁纸上首页的时钟和结论句不再是看不见的白字了，会自动换成深色字；深色壁纸保持白字不变。",
+  "versionCode": 651,
+  "versionName": "1.4.107",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.107/ai-launcher-v1.4.107.apk",
+  "sha256": "016eea614ad23c162fffded28d94291a522a5c4bfa631ab0afd7a0788bc8e98e",
+  "changelog": "每日代码循环精简（3 项，无功能变化）：程序坞置顶判定、两类建议行尾图标、建议抑制集合各收成一处共用。",
   "forceUpdate": false,
   "prerelease": true
 }
