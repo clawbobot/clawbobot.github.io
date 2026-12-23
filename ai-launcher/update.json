@@ -1,9 +1,9 @@
 {
-  "versionCode": 657,
-  "versionName": "1.4.113",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.113/ai-launcher-v1.4.113.apk",
-  "sha256": "c7e8e84f0249eb3bf3107a01379ceda813860ed5fcd14b2f2ef66c6ed50dd3d6",
-  "changelog": "未读通知的长内容能看全了：停留一下预览会慢慢横向滚动，通知全文也取进来了。",
+  "versionCode": 658,
+  "versionName": "1.4.114",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.114/ai-launcher-v1.4.114.apk",
+  "sha256": "9331939d70d8a40999ae2b6db43acd9ce3348d1b8603c7c6f4700ec908e3e041",
+  "changelog": "顶栏图标轨安静了：宽度统一、点图标能打开应用、动画不再抢眼，左边缘和下方应用对齐。",
   "forceUpdate": false,
   "prerelease": true
 }
