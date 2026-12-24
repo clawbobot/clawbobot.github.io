@@ -1,9 +1,9 @@
 {
-  "versionCode": 664,
-  "versionName": "1.4.120",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.120/ai-launcher-v1.4.120.apk",
-  "sha256": "b6be0efdb77f0fa4eb5399b8b3f258b8be226ff4edbb3e9a97adff492218cf44",
-  "changelog": "字母导航滑动时聚焦字母始终在中间，列表滑进吸顶栏时有渐变过渡了。",
+  "versionCode": 665,
+  "versionName": "1.4.121",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.121/ai-launcher-v1.4.121.apk",
+  "sha256": "9c1f8c9ff946fbed6475f2ea21d06672018ec054402def107e2e98703cfdc361",
+  "changelog": "应用中心搜索沉到底部了，有事时上方会出现下一步小签，点一下直达。",
   "forceUpdate": false,
   "prerelease": true
 }
