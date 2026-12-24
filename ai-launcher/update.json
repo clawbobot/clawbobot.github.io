@@ -1,9 +1,9 @@
 {
-  "versionCode": 667,
-  "versionName": "1.4.123",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.123/ai-launcher-v1.4.123.apk",
-  "sha256": "6a0277a917355e59d9c8044fc339f050da058a5932ec6dce10300318c46f47e7",
-  "changelog": "应用中心列表恢复了。",
+  "versionCode": 668,
+  "versionName": "1.4.124",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.124/ai-launcher-v1.4.124.apk",
+  "sha256": "191031d305ceb7fa172cb6df13b1368136d9d59b1f756b69859d8ed9aaa65f48",
+  "changelog": "应用中心列表恢复了，顶部不再重复显示时间。",
   "forceUpdate": false,
   "prerelease": true
 }
