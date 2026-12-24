@@ -1,9 +1,9 @@
 {
-  "versionCode": 662,
-  "versionName": "1.4.118",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.118/ai-launcher-v1.4.118.apk",
-  "sha256": "74bbb4c226b10fce99cca7818691717092ee9a037bca76e7756765a12cd96b86",
-  "changelog": "字母导航滑动时更清晰了：其他字母退后，中间气泡报当前字母。",
+  "versionCode": 663,
+  "versionName": "1.4.119",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.119/ai-launcher-v1.4.119.apk",
+  "sha256": "842e2fddb3d2dc0e7249b60c364fb1296289a668868428e14d95822f0ffa4e80",
+  "changelog": "每日代码循环精简（3 项，无功能变化）：智能卡片日历换算、隐私行读取/保存两行、关于区启动失败提示各收成一处共用。",
   "forceUpdate": false,
   "prerelease": true
 }
