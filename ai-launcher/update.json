@@ -1,9 +1,9 @@
 {
-  "versionCode": 660,
-  "versionName": "1.4.116",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.116/ai-launcher-v1.4.116.apk",
-  "sha256": "559d9538febde7e6a1ce5239ece74179f9489794142afb03dbf1cdbf680941d5",
-  "changelog": "字母导航竖屏恢复全字母，系统字体放大也不再收起来。",
+  "versionCode": 661,
+  "versionName": "1.4.117",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.117/ai-launcher-v1.4.117.apk",
+  "sha256": "d122f35d89cae843f58e3d4330e50de08bd59c52450268ba7faf6e99e1437c5a",
+  "changelog": "字母导航竖屏强制全字母，不再折叠。",
   "forceUpdate": false,
   "prerelease": true
 }
