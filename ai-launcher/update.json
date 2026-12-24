@@ -1,9 +1,9 @@
 {
-  "versionCode": 665,
-  "versionName": "1.4.121",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.121/ai-launcher-v1.4.121.apk",
-  "sha256": "9c1f8c9ff946fbed6475f2ea21d06672018ec054402def107e2e98703cfdc361",
-  "changelog": "应用中心搜索沉到底部了，有事时上方会出现下一步小签，点一下直达。",
+  "versionCode": 666,
+  "versionName": "1.4.122",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.122/ai-launcher-v1.4.122.apk",
+  "sha256": "018e3e05045684d7fe3719249cfc6510f393b24428271a31fd380f2edfb27663",
+  "changelog": "修好了应用中心列表空白的问题。",
   "forceUpdate": false,
   "prerelease": true
 }
