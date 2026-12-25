@@ -1,9 +1,9 @@
 {
-  "versionCode": 670,
-  "versionName": "1.4.126",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.126/ai-launcher-v1.4.126.apk",
-  "sha256": "1f13f29c5d585fad754eefd839ec51095a0288f4c3eb2dc2009ee5b7d7d419ef",
-  "changelog": "上滑找应用时底部栏会收成搜索钮，下滑恢复；小签变小了。",
+  "versionCode": 671,
+  "versionName": "1.4.127",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.127/ai-launcher-v1.4.127.apk",
+  "sha256": "8179514651d40f8365686123e4419a5463b5c51c1d20ccdf2aefb253f246143c",
+  "changelog": "每日代码循环精简（3 项，无功能变化）：模型响应提取、SHA-256 哈希、复盘存储取偏好各收成一处共用。",
   "forceUpdate": false,
   "prerelease": true
 }
