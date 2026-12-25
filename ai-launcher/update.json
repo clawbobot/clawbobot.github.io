@@ -1,9 +1,9 @@
 {
-  "versionCode": 671,
-  "versionName": "1.4.127",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.127/ai-launcher-v1.4.127.apk",
-  "sha256": "8179514651d40f8365686123e4419a5463b5c51c1d20ccdf2aefb253f246143c",
-  "changelog": "每日代码循环精简（3 项，无功能变化）：模型响应提取、SHA-256 哈希、复盘存储取偏好各收成一处共用。",
+  "versionCode": 672,
+  "versionName": "1.4.128",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.128/ai-launcher-v1.4.128.apk",
+  "sha256": "b2a593fe2ea02271932800dc7d7a04520a404a5762a940494bba8012f4a355cd",
+  "changelog": "应用中心整体收拾了一遍：顶部合并、未读折叠、底部更小更安静。",
   "forceUpdate": false,
   "prerelease": true
 }
