@@ -1,9 +1,9 @@
 {
-  "versionCode": 675,
-  "versionName": "1.4.131",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.131/ai-launcher-v1.4.131.apk",
-  "sha256": "36b59e69b8ea0b51c2d8d3357aca09bd25d67feb672312d9cb4424d9e239ecb9",
-  "changelog": "滑动后顶部总览和底部托盘会收起来让空间，下次进来再展开。",
+  "versionCode": 676,
+  "versionName": "1.4.132",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.132/ai-launcher-v1.4.132.apk",
+  "sha256": "5266b982eb33b61534c94a14889ee8c3bfa2d0dc91b7f2a895405bb72f1f2027",
+  "changelog": "应用中心更安静了：顶部不再报未读总数，字母统一颜色，搜索收成图标，有把握的建议才会出现，设置在顶部右侧。",
   "forceUpdate": false,
   "prerelease": true
 }
