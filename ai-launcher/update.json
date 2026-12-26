@@ -1,9 +1,9 @@
 {
-  "versionCode": 677,
-  "versionName": "1.4.133",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.133/ai-launcher-v1.4.133.apk",
-  "sha256": "ebc369b6ba857e4c7041d05c55546b778bae1b941d944b39dfa545f69d7fe621",
-  "changelog": "搜索时输入框贴着键盘，像键盘自己的一部分。",
+  "versionCode": 678,
+  "versionName": "1.4.134",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.134/ai-launcher-v1.4.134.apk",
+  "sha256": "7a7c9378f89c6fc335d528d815121d2224edb32b999c7600e1244bafcffce985",
+  "changelog": "应用中心顶部多了动词签：聊、看、听、付、做，点一下只看这一类。",
   "forceUpdate": false,
   "prerelease": true
 }
