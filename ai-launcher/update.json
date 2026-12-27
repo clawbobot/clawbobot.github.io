@@ -1,9 +1,9 @@
 {
-  "versionCode": 684,
-  "versionName": "1.4.140",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.140/ai-launcher-v1.4.140.apk",
-  "sha256": "45dd4f7f72cdd0251efc092307fc3c4de89b3254bf6b9df9e761da3742807e5e",
-  "changelog": "搜聊天和点聊签一个样了，长按卡标签也轻了。",
+  "versionCode": 685,
+  "versionName": "1.4.141",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.141/ai-launcher-v1.4.141.apk",
+  "sha256": "b8365966841fc077378a787cb3a83ebbf17680e9a8035bcaaeeda75ee3e95d7f",
+  "changelog": "返回一层层退，不再跳过应用中心。",
   "forceUpdate": false,
   "prerelease": true
 }
