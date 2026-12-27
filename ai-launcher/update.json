@@ -1,9 +1,9 @@
 {
-  "versionCode": 686,
-  "versionName": "1.4.142",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.142/ai-launcher-v1.4.142.apk",
-  "sha256": "81cde6c18202bf6c4d6a6dd9fa2a554592fca3c43c0931f41db5a1756cc54fab",
-  "changelog": "信封跟着一起推，字母导航变细了。",
+  "versionCode": 687,
+  "versionName": "1.4.143",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.143/ai-launcher-v1.4.143.apk",
+  "sha256": "ba7ea18ef972ffa61f98be7f32e65edb4903e065cfed9b9ac780c51184ad8a08",
+  "changelog": "应用中心打开不再崩了。",
   "forceUpdate": false,
   "prerelease": true
 }
