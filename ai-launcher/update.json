@@ -1,9 +1,9 @@
 {
-  "versionCode": 682,
-  "versionName": "1.4.138",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.138/ai-launcher-v1.4.138.apk",
-  "sha256": "058685d5fc7d25b8cb28c72b50f2e5c78026621d173453b4cdcad331a58fa6cc",
-  "changelog": "修了点 AI 崩溃、签的灰框和返回清空，长按里 AI 和分类并到一排。",
+  "versionCode": 683,
+  "versionName": "1.4.139",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.139/ai-launcher-v1.4.139.apk",
+  "sha256": "4363046675112fe7ecfac304411ff6ab0d49e0a93ca79f015d420038fb8c5eaf",
+  "changelog": "签上不再挂未读数，长按卡精简了，搜索返回一步到位。",
   "forceUpdate": false,
   "prerelease": true
 }
