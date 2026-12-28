@@ -1,9 +1,9 @@
 {
-  "versionCode": 696,
-  "versionName": "1.4.152",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.152/ai-launcher-v1.4.152.apk",
-  "sha256": "69f1bd8ba91b4797f6c02b28308d33ac45f3cc97d252d4fbe51ce2dd4c3319b8",
-  "changelog": "横屏顶部滚动区更宽，搜索框避开状态栏，筛选后应用铺得更满。",
+  "versionCode": 697,
+  "versionName": "1.5.0",
+  "apkUrl": "https://bobot.is-a.dev/ai-launcher/releases/ai-launcher-v1.5.0.apk",
+  "sha256": "58c77d4d452ea3717c3d910f7457db6fdd35f5899c1210328f451e5b52ef8c44",
+  "changelog": "正式版：应用中心底部分类签与搜索合一，搜「聊天」和点聊签一个样；横屏按左右手分工重排，签全露不挡应用、搜索框固定右上；字母导航更细更清晰，返回一层层退。对比上一正式版 v1.4.0，应用中心整体重做了一遍。",
   "forceUpdate": false,
-  "prerelease": true
+  "prerelease": false
 }
