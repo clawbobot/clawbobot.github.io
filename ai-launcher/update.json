@@ -1,9 +1,9 @@
 {
-  "versionCode": 695,
-  "versionName": "1.4.151",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.151/ai-launcher-v1.4.151.apk",
-  "sha256": "c6e1107d7f95610e0fe780f24feacccc28241e791b8a36884e8539c57b9f8aad",
-  "changelog": "横屏分类签全露不挡应用，搜索框固定右上了。",
+  "versionCode": 696,
+  "versionName": "1.4.152",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.4.152/ai-launcher-v1.4.152.apk",
+  "sha256": "69f1bd8ba91b4797f6c02b28308d33ac45f3cc97d252d4fbe51ce2dd4c3319b8",
+  "changelog": "横屏顶部滚动区更宽，搜索框避开状态栏，筛选后应用铺得更满。",
   "forceUpdate": false,
   "prerelease": true
 }
