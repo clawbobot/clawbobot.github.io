@@ -1,9 +1,9 @@
 {
-  "versionCode": 699,
-  "versionName": "1.5.2",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.2/ai-launcher-v1.5.2.apk",
-  "sha256": "c41262f919b08826db5520248b6dba14046797f5306bd0bf7e2f1602301c7da2",
-  "changelog": "内部整理了一轮，删掉没用的代码。",
+  "versionCode": 700,
+  "versionName": "1.5.3",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.3/ai-launcher-v1.5.3.apk",
+  "sha256": "35581c7bd25eb8b22c72d10bc2b4b299a72106e665a38a49b4ec79e65ca790e6",
+  "changelog": "新增多任务浮窗：贴在屏幕右缘，点按唤起最近任务，向左滑切到上一个应用。在设置「桌面」区打开。",
   "forceUpdate": false,
   "prerelease": true
 }
