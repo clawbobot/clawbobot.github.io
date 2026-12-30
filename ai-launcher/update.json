@@ -1,8 +1,8 @@
 {
-  "versionCode": 698,
-  "versionName": "1.5.1",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.1/ai-launcher-v1.5.1.apk",
-  "sha256": "549121c91da326c043ce733961f604dfe4380f1d641966d75de2c6fbb96edd89",
+  "versionCode": 699,
+  "versionName": "1.5.2",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.2/ai-launcher-v1.5.2.apk",
+  "sha256": "c41262f919b08826db5520248b6dba14046797f5306bd0bf7e2f1602301c7da2",
   "changelog": "内部整理了一轮，删掉没用的代码。",
   "forceUpdate": false,
   "prerelease": true
