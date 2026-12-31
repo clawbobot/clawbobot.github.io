@@ -1,9 +1,9 @@
 {
-  "versionCode": 705,
-  "versionName": "1.5.8",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.8/ai-launcher-v1.5.8.apk",
-  "sha256": "301da903782c0d34cebf70a0b1fa5b9fd78294ecfe40935ab97929f35f0c4e90",
-  "changelog": "更新通道拆开了：正式版只走网站下载、测试版单独一个通道，不再互相冲掉；多任务手势改沿底部横滑触发避开系统上滑，面板合并成一套、按住点选，触发有震动和横线反馈。",
+  "versionCode": 706,
+  "versionName": "1.5.9",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.9/ai-launcher-v1.5.9.apk",
+  "sha256": "2324465c2ada8f37f1f462ce9b06b922b2a4953eeaaf2ac7b4470bcd78a5f6c9",
+  "changelog": "长按卡片重新设置：卸载行删掉，入口收进头行垃圾桶并拉开间距防误触，卸载失效修好了；程序坞长按卡收窄只露四个分类、其余左滑，快捷菜单文字长时卡片撑开多露分类。",
   "forceUpdate": false,
   "prerelease": true
 }
