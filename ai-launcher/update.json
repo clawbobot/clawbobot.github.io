@@ -1,9 +1,9 @@
 {
-  "versionCode": 702,
-  "versionName": "1.5.5",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.5/ai-launcher-v1.5.5.apk",
-  "sha256": "c44db1ce894ee29a5472a166b06349b4dfff37a676afc9c95c275aca9dc121b6",
-  "changelog": "多任务浮窗底部横线改常驻：开关开着就永远固定在底部显示，不再有时消失；窗口被系统摘掉会自动补回来。",
+  "versionCode": 703,
+  "versionName": "1.5.6",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.6/ai-launcher-v1.5.6.apk",
+  "sha256": "18809e1685c413bc0be8c3eb3491b7f25589700a9096e70acdbb413453834873",
+  "changelog": "内部整理了一轮，删掉没用的代码。",
   "forceUpdate": false,
   "prerelease": true
 }
