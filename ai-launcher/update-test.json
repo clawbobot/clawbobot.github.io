@@ -1,0 +1,9 @@
+{
+  "versionCode": 705,
+  "versionName": "1.5.8",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.8/ai-launcher-v1.5.8.apk",
+  "sha256": "301da903782c0d34cebf70a0b1fa5b9fd78294ecfe40935ab97929f35f0c4e90",
+  "changelog": "更新通道拆开了：正式版只走网站下载、测试版单独一个通道，不再互相冲掉；多任务手势改沿底部横滑触发避开系统上滑，面板合并成一套、按住点选，触发有震动和横线反馈。",
+  "forceUpdate": false,
+  "prerelease": true
+}
