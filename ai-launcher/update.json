@@ -1,9 +1,9 @@
 {
-  "versionCode": 701,
-  "versionName": "1.5.4",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.4/ai-launcher-v1.5.4.apk",
-  "sha256": "c14d3a0a9c350730e7736a7b9792bd6e30a9f246d8dbe5a7e4ae29715f9ccbab",
-  "changelog": "多任务浮窗改到底部横线：盖住系统手势条，左右快甩在三个应用间切换，慢拖展开点选，点按看最近任务；授权改成开关下展开两项状态、自动依次引导。",
+  "versionCode": 702,
+  "versionName": "1.5.5",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.5/ai-launcher-v1.5.5.apk",
+  "sha256": "c44db1ce894ee29a5472a166b06349b4dfff37a676afc9c95c275aca9dc121b6",
+  "changelog": "多任务浮窗底部横线改常驻：开关开着就永远固定在底部显示，不再有时消失；窗口被系统摘掉会自动补回来。",
   "forceUpdate": false,
   "prerelease": true
 }
