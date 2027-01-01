@@ -1,9 +1,9 @@
 {
-  "versionCode": 706,
-  "versionName": "1.5.9",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.9/ai-launcher-v1.5.9.apk",
-  "sha256": "2324465c2ada8f37f1f462ce9b06b922b2a4953eeaaf2ac7b4470bcd78a5f6c9",
-  "changelog": "长按卡片重新设置：卸载行删掉，入口收进头行垃圾桶并拉开间距防误触，卸载失效修好了；程序坞长按卡收窄只露四个分类、其余左滑，快捷菜单文字长时卡片撑开多露分类。",
+  "versionCode": 707,
+  "versionName": "1.5.10",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.10/ai-launcher-v1.5.10.apk",
+  "sha256": "fbf08269b5c9507d5cce2324ed9541d46d0719e51b40234f0d9a5b1779ece17a",
+  "changelog": "内部精简：删掉几处已经用不上的旧代码，更新与深链的解析多了自动检查，说明文档与现状对齐；界面和用法都不变。",
   "forceUpdate": false,
   "prerelease": true
 }
