@@ -1,9 +1,9 @@
 {
-  "versionCode": 708,
-  "versionName": "1.5.11",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.11/ai-launcher-v1.5.11.apk",
-  "sha256": "89840f87372e28a5ce50ea63befabe4e6c761c1c96fc6de6509d02c7784a9169",
-  "changelog": "字母导航安静下来了：不再整列波浪和中央气泡，只有手指附近几个字母轻轻动；上下滑动时无关元素弱化，按住字母只显示这个字母的应用、落在中上位置，松手一起回显恢复。",
+  "versionCode": 709,
+  "versionName": "1.5.12",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.12/ai-launcher-v1.5.12.apk",
+  "sha256": "061c97d6b178c7eecb5990760c47f0d9ebd9ee298d7914536e20d3537de85ccd",
+  "changelog": "字母导航大波浪回来了，波峰严格贴着手指走、逐帧跟手；点按、滑动、列表滚动共用同一套聚焦过渡，不再各走一套，和波浪无关的元素位置全不动、只轻轻弱化。",
   "forceUpdate": false,
   "prerelease": true
 }
