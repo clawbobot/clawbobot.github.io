@@ -1,9 +1,9 @@
 {
-  "versionCode": 707,
-  "versionName": "1.5.10",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.10/ai-launcher-v1.5.10.apk",
-  "sha256": "fbf08269b5c9507d5cce2324ed9541d46d0719e51b40234f0d9a5b1779ece17a",
-  "changelog": "内部精简：删掉几处已经用不上的旧代码，更新与深链的解析多了自动检查，说明文档与现状对齐；界面和用法都不变。",
+  "versionCode": 708,
+  "versionName": "1.5.11",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.11/ai-launcher-v1.5.11.apk",
+  "sha256": "89840f87372e28a5ce50ea63befabe4e6c761c1c96fc6de6509d02c7784a9169",
+  "changelog": "字母导航安静下来了：不再整列波浪和中央气泡，只有手指附近几个字母轻轻动；上下滑动时无关元素弱化，按住字母只显示这个字母的应用、落在中上位置，松手一起回显恢复。",
   "forceUpdate": false,
   "prerelease": true
 }
