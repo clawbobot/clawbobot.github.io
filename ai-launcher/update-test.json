@@ -1,9 +1,9 @@
 {
   "versionCode": 710,
   "versionName": "1.5.13",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.13/ai-launcher-v1.5.13.apk",
-  "sha256": "62281ba781c76ce840ac0749b1daa9ac6a0e76c9ddcb1006f3491595e4dbcb29",
-  "changelog": "字母导航滑动跨组不再闪了，选中组组头和字母列顶部的房子图标对齐在同一条线上，视线落点更稳。",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.14/ai-launcher-v1.5.14.apk",
+  "sha256": "63624aba6eda2babac26fbb4797ee9f5f99130080d1c6f52372cb3d02e24fddd",
+  "changelog": "点选字母时底部筛选和搜索会收起来，只剩选中的应用组；顶部置顶轨迹跟随滚动连续入轨，动效更丝滑。",
   "forceUpdate": false,
   "prerelease": true
 }
