@@ -1,9 +1,9 @@
 {
-  "versionCode": 712,
-  "versionName": "1.5.15",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.15/ai-launcher-v1.5.15.apk",
-  "sha256": "7af9aaefa5449207d97c842251e27886116e44a724741f68600e56bf54db1977",
-  "changelog": "内部精简：删掉几处已经用不上的旧代码，字母导航横竖屏共用同一套装配；界面和用法都不变。",
+  "versionCode": 713,
+  "versionName": "1.5.16",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.16/ai-launcher-v1.5.16.apk",
+  "sha256": "b82cf9a0cdbdccda25f0c07ed5d088365f491c22c5045029e6ee32bd8a0ae1ac",
+  "changelog": "分类筛选只在第一次进应用中心时展开，之后收进搜索按钮，点搜索再展开；筛选签的左右滑引导用过一次就不再演。",
   "forceUpdate": false,
   "prerelease": true
 }
