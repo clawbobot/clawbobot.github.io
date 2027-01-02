@@ -1,9 +1,9 @@
 {
-  "versionCode": 711,
-  "versionName": "1.5.14",
-  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.14/ai-launcher-v1.5.14.apk",
-  "sha256": "63624aba6eda2babac26fbb4797ee9f5f99130080d1c6f52372cb3d02e24fddd",
-  "changelog": "点选字母时底部筛选和搜索会收起来，只剩选中的应用组；顶部置顶轨迹跟随滚动连续入轨，动效更丝滑。",
+  "versionCode": 712,
+  "versionName": "1.5.15",
+  "apkUrl": "https://github.com/0xbobot/ai-launcher/releases/download/v1.5.15/ai-launcher-v1.5.15.apk",
+  "sha256": "7af9aaefa5449207d97c842251e27886116e44a724741f68600e56bf54db1977",
+  "changelog": "内部精简：删掉几处已经用不上的旧代码，字母导航横竖屏共用同一套装配；界面和用法都不变。",
   "forceUpdate": false,
   "prerelease": true
 }
